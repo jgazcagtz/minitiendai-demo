@@ -1,0 +1,315 @@
+{
+  "id": "whatsapp-catalog-to-store",
+  "publishedAt": "2026-09-26",
+  "updatedAt": "2026-09-26",
+  "reviewedAt": "2026-09-26",
+  "category": "online-sales",
+  "author": { "name": "MiniTiendAI", "url": "/kb.html" },
+  "relatedIds": ["product-catalog-conversion", "whatsapp-stock-confirmation"],
+  "starter": { "topic": "catalog", "templateId": "fashion-women", "method": "ai", "storeType": "store" },
+  "translations": {
+    "es": {
+      "slug": "de-catalogo-whatsapp-a-tienda-online",
+      "title": "De catálogo de WhatsApp a tienda online con carrito: guía de migración",
+      "description": "Cómo convertir tu catálogo de WhatsApp en una tienda online con carrito sin empezar de cero: reutiliza fotos y precios, ordena categorías y recibe pedidos más claros.",
+      "summary": "El catálogo de WhatsApp sirve para enseñar productos, pero obliga al cliente a escribir cada artículo y a ti a reconstruir cada pedido. Una tienda con carrito conserva tu catálogo y tu chat, y cambia el inicio de la conversación: el cliente llega con su selección hecha.",
+      "cta": "Convertir mi catálogo en tienda",
+      "sections": [
+        {
+          "heading": "Por qué el catálogo de WhatsApp se queda corto",
+          "paragraphs": [
+            "El catálogo de WhatsApp cumple su función: muestra productos y precios en el chat donde ya conversas. Sus límites aparecen cuando el catálogo crece. El cliente no puede acumular productos en una selección; cada artículo se pide escribiéndolo, y si quiere cinco cosas son cinco líneas de mensaje, con riesgo de errores y malentendidos.",
+            "También depende de que tú tengas el chat abierto: fuera de horario, el interés se enfría sin respuesta. Y cuando el catálogo cambia, mantener fotos y precios actualizados dentro del chat se vuelve un trabajo manual que se atrasa."
+          ]
+        },
+        {
+          "heading": "Qué cambia con una tienda con carrito",
+          "paragraphs": [
+            "Una tienda ligera con carrito no reemplaza tu WhatsApp: lo ordena. El cliente entra al enlace, navega por categorías, acumula productos y cantidades en el carrito y, al terminar, el mensaje llega a tu chat con el resumen completo: artículos, cantidades, precios mostrados y notas.",
+            "Para ti cambia el inicio de cada conversación: en lugar de reconstruir el pedido pregunta por pregunta, confirmas disponibilidad, calculas la entrega y cierras. Para el cliente cambia la fricción: ve todo el catálogo sin preguntar, elige sin escribir listas y el mensaje se arma solo."
+          ],
+          "bullets": [
+            "El cliente llega con la selección hecha, no con una lista a medias",
+            "El resumen del pedido llega estructurado a tu WhatsApp",
+            "Menos errores de transcripción y menos preguntas repetidas",
+            "Tu catálogo se ve también fuera de horario de atención"
+          ]
+        },
+        {
+          "heading": "Migra tu catálogo sin empezar de cero",
+          "paragraphs": [
+            "La migración no requiere rehacer el trabajo: reutiliza lo que ya tienes. Las fotos que usas en el catálogo de chat sirven igual en la tienda; los precios ya los tienes calculados; y las preguntas que más recibes te dicen qué descripciones necesitas completar.",
+            "El orden recomendado: exporta o lista tus productos con nombre, precio y foto; crea la tienda describiendo tu negocio para recibir una base con IA; sustituye los ejemplos por tu lista real; y agrupa en categorías según cómo compran tus clientes. Empieza con los 10 a 20 productos que más vendes; el resto se agrega después."
+          ],
+          "bullets": [
+            "Lista de productos: nombre, precio, foto",
+            "Base de tienda generada con IA y corregida a mano",
+            "Categorías por intención de compra, no por proveedor",
+            "Arranque con los productos de mayor rotación"
+          ],
+          "links": [
+            { "href": "/blog/crear-catalogo-productos-que-convierte/", "label": "Cómo armar un catálogo que convierte" },
+            { "href": "/kb.html#help-create-first-store", "label": "Pasos para crear la tienda" }
+          ]
+        },
+        {
+          "heading": "Fotos y descripciones: el mismo material, mejor presentado",
+          "paragraphs": [
+            "Las fotos del catálogo de chat suelen estar tomadas con el teléfono y eso es suficiente si cumplen tres condiciones: luz uniforme, fondo sin distracciones y el producto completo en el encuadre. En la tienda además conviene mantener proporciones parecidas entre fotos para que la cuadrícula se vea ordenada.",
+            "Las descripciones son donde ganas más tiempo ahorrado: cada duda que respondes hoy por mensaje (tallas, ingredientes, compatibilidad, tiempo de preparación) puede quedar escrita en la ficha del producto. Cada respuesta escrita una vez deja de escribirse mil veces."
+          ]
+        },
+        {
+          "heading": "Pedidos claros: el resumen que llega a tu chat",
+          "paragraphs": [
+            "Configura tu número de WhatsApp con código de país y prueba el flujo completo desde otro teléfono: agrega productos, escribe una nota, envía el pedido y revisa que el mensaje contenga todo lo que necesitas para responder en una sola pasada. Deja claro en la tienda que el pedido se confirma cuando tú revisas disponibilidad y calculas la entrega.",
+            "Ese aviso es importante: el envío del mensaje expresa intención, no confirmación. Cuando el cliente lo sabe de antemano, la conversación empieza con expectativas correctas y sin fricción por totales que cambian."
+          ]
+        },
+        {
+          "heading": "Conserva tu operación: entrega y cobro como hoy",
+          "paragraphs": [
+            "Migrar a tienda no obliga a cambiar tu logística ni tu cobro. Si entregas en el barrio, indica la zona y el costo. Si cobras por transferencia o efectivo contra entrega, dilo en la tienda. Si usas enlaces de pago de un proveedor, puedes seguir usándolos.",
+            "Cuando la operación crezca, puedes evaluar los pagos integrados opcionales (1% por pago confirmado más la tarifa del proveedor, en piloto en México con cuentas verificadas), pero el primer paso no requiere ningún cambio en cómo cobras hoy."
+          ],
+          "links": [
+            { "href": "/blog/controlar-stock-confirmar-pedidos-whatsapp/", "label": "Cómo controlar stock al confirmar pedidos" },
+            { "href": "/tiendas", "label": "Ver tiendas reales de negocios como el tuyo" }
+          ]
+        },
+        {
+          "heading": "Anuncia la tienda donde ya conversas",
+          "paragraphs": [
+            "La tienda no sustituye tu catálogo de chat: lo complementa. Cambia el enlace del catálogo por el enlace de la tienda en tu biografía, estados y mensajes de bienvenida. Los primeros días, responde cada pregunta de producto con la ficha correspondiente: así el cliente aprende que ahí está la información completa.",
+            "Migra en una semana: lunes y martes arma el catálogo, miércoles prueba el pedido desde otro teléfono, jueves publica y comparte, viernes revisa las primeras preguntas y corrige descripciones. Al final de la semana tienes una tienda funcionando sin haber dejado de responder tu chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Tengo que dejar de usar mi catálogo de WhatsApp?",
+          "answer": "No. La tienda complementa el chat: puedes mantener el catálogo para quien prefiera conversar y compartir el enlace de la tienda para quien ya sabe lo que busca. Con el tiempo, la mayoría de los pedidos suele llegar ya estructurada desde la tienda."
+        },
+        {
+          "question": "¿El pedido de la tienda ya llega confirmado?",
+          "answer": "No. El mensaje del carrito expresa la intención del cliente con productos, cantidades y notas. Tú confirmas disponibilidad, calculas la entrega y compartes el total final en la conversación. Conviene avisarlo en la tienda para alinear expectativas."
+        },
+        {
+          "question": "¿Cuánto cuesta pasar mi catálogo a una tienda?",
+          "answer": "En MiniTiendAI puedes crear y publicar sin mensualidad, con hasta dos negocios por cuenta gratuita, y los pedidos por WhatsApp no tienen comisión de la plataforma. El trabajo principal es organizar tu lista de productos con fotos y precios, que en gran parte ya tienes."
+        },
+        {
+          "question": "¿Puedo migrar si vendo muchos productos sin foto?",
+          "answer": "Sí, pero empieza con los que sí tienen foto o una foto fácil de tomar. Una tienda con 15 productos bien presentados vende más que una con 80 fichas a medias. El resto del catálogo se agrega por tandas."
+        }
+      ],
+      "answer": "Pasar de catálogo de WhatsApp a tienda con carrito es reutilizar tus fotos y precios en un enlace navegable donde el cliente arma su selección y tu recibes el pedido estructurado en el chat; la operación de entrega y cobro sigue igual, y la migración puede hacerse en una semana con los productos de mayor rotación.",
+      "sources": [
+        { "href": "https://faq.whatsapp.com/", "label": "Ayuda oficial de WhatsApp Business (catálogos y números comerciales)" },
+        { "href": "/kb.html", "label": "Centro de ayuda de MiniTiendAI" }
+      ]
+    },
+    "en": {
+      "slug": "whatsapp-catalog-to-online-store",
+      "title": "From WhatsApp catalog to online store with a cart: a migration guide",
+      "description": "How to turn your WhatsApp catalog into an online store with a cart without starting over: reuse photos and prices, organize categories, and receive clearer orders.",
+      "summary": "A WhatsApp catalog is good for showing products, but it makes the customer type every item and makes you rebuild every order. A store with a cart keeps your catalog and your chat, and changes where the conversation starts: the customer arrives with their selection already made.",
+      "cta": "Turn my catalog into a store",
+      "sections": [
+        {
+          "heading": "Why a WhatsApp catalog stops being enough",
+          "paragraphs": [
+            "A WhatsApp catalog does its job: it shows products and prices inside the chat where you already talk to customers. Its limits show up as the catalog grows. Customers cannot accumulate products in a selection; every item is requested by typing it, and wanting five things means five message lines, with transcription errors and misunderstandings along the way.",
+            "It also depends on you having the chat open: outside business hours, interest cools with no reply. And when the catalog changes, keeping photos and prices updated inside the chat becomes manual work that falls behind."
+          ]
+        },
+        {
+          "heading": "What changes with a store that has a cart",
+          "paragraphs": [
+            "A lightweight store with a cart does not replace your WhatsApp: it organizes it. The customer opens the link, browses categories, accumulates products and quantities in the cart, and at the end the message arrives in your chat with the full summary: items, quantities, displayed prices, and notes.",
+            "For you, the start of every conversation changes: instead of rebuilding the order question by question, you confirm availability, calculate delivery, and close. For the customer, friction drops: they see the whole catalog without asking, choose without typing lists, and the message assembles itself."
+          ],
+          "bullets": [
+            "Customers arrive with their selection made, not a half-typed list",
+            "The order summary arrives structured in your WhatsApp",
+            "Fewer transcription errors and fewer repeated questions",
+            "Your catalog is visible outside business hours too"
+          ]
+        },
+        {
+          "heading": "Migrate your catalog without starting over",
+          "paragraphs": [
+            "Migration does not mean redoing the work: reuse what you have. The photos from your chat catalog work the same in the store; prices are already calculated; and the questions you hear most tell you which descriptions to complete.",
+            "Recommended order: export or list your products with name, price, and photo; create the store by describing your business to receive an AI-drafted base; replace the samples with your real list; and group products into categories the way customers shop. Start with the 10 to 20 products that sell most; the rest can be added later."
+          ],
+          "bullets": [
+            "Product list: name, price, photo",
+            "AI-generated store base corrected by hand",
+            "Categories by shopping intent, not by supplier",
+            "Start with your highest-turnover products"
+          ],
+          "links": [
+            { "href": "/en/blog/build-product-catalog-that-converts/", "label": "How to build a catalog that converts" },
+            { "href": "/en/kb.html#help-create-first-store", "label": "Steps to create the store" }
+          ]
+        },
+        {
+          "heading": "Photos and descriptions: the same material, better presented",
+          "paragraphs": [
+            "Photos from a chat catalog are usually phone shots, and that is enough if they meet three conditions: even light, a background without distractions, and the complete product in frame. In a store, it also helps to keep similar proportions across photos so the grid looks orderly.",
+            "Descriptions are where you save the most time: every question you answer by message today (sizes, ingredients, compatibility, preparation time) can be written into the product page. Every answer written once stops being typed a thousand times."
+          ]
+        },
+        {
+          "heading": "Clear orders: the summary that lands in your chat",
+          "paragraphs": [
+            "Set up your WhatsApp number with the country code and test the full flow from another phone: add products, write a note, send the order, and check that the message contains everything you need to respond in a single pass. State clearly on the store that the order is confirmed when you review availability and calculate delivery.",
+            "That notice matters: sending the message expresses intent, not confirmation. When the customer knows this beforehand, the conversation starts with correct expectations and no friction over totals that change."
+          ]
+        },
+        {
+          "heading": "Keep your operation: delivery and charging as today",
+          "paragraphs": [
+            "Moving to a store does not force you to change logistics or payments. If you deliver around the neighborhood, state the zone and the cost. If you charge by transfer or cash on delivery, say so on the store. If you use payment links from a provider, you can keep using them.",
+            "As the operation grows, you can evaluate optional integrated payments (1% per confirmed payment plus the provider fee, in a Mexico pilot with verified accounts), but the first step requires no change in how you charge today."
+          ],
+          "links": [
+            { "href": "/en/blog/stock-control-confirm-whatsapp-orders/", "label": "How to control stock while confirming orders" },
+            { "href": "/tiendas", "label": "See real stores from businesses like yours" }
+          ]
+        },
+        {
+          "heading": "Announce the store where you already talk",
+          "paragraphs": [
+            "The store does not replace your chat catalog: it complements it. Swap the catalog link for the store link in your bio, statuses, and welcome messages. During the first days, answer every product question with the matching product page: customers learn that the complete information lives there.",
+            "Migrate in one week: Monday and Tuesday build the catalog, Wednesday test the order from another phone, Thursday publish and share, Friday review the first questions and fix descriptions. By the end of the week you have a store running without having stopped answering your chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do I have to stop using my WhatsApp catalog?",
+          "answer": "No. The store complements the chat: you can keep the catalog for customers who prefer to talk and share the store link for those who already know what they want. Over time, most orders tend to arrive already structured from the store."
+        },
+        {
+          "question": "Does an order from the store arrive confirmed?",
+          "answer": "No. The cart message expresses the customer's intent with products, quantities, and notes. You confirm availability, calculate delivery, and share the final total in the conversation. It is worth stating this on the store to align expectations."
+        },
+        {
+          "question": "How much does it cost to move my catalog to a store?",
+          "answer": "On MiniTiendAI you can create and publish with no subscription, with up to two businesses on a free account, and WhatsApp orders carry no platform commission. The main work is organizing your product list with photos and prices, which you largely already have."
+        },
+        {
+          "question": "Can I migrate if I sell many products without photos?",
+          "answer": "Yes, but start with the ones that have photos or are easy to photograph. A store with 15 well-presented products sells more than one with 80 half-finished pages. The rest of the catalog gets added in batches."
+        }
+      ],
+      "answer": "Moving from a WhatsApp catalog to a store with a cart means reusing your photos and prices in a browsable link where the customer builds their selection and you receive the structured order in your chat; delivery and charging keep working as today, and the migration can be done in a week with your best-selling products.",
+      "sources": [
+        { "href": "https://faq.whatsapp.com/", "label": "Official WhatsApp Business help (catalogs and business numbers)" },
+        { "href": "/en/kb.html", "label": "MiniTiendAI help center" }
+      ]
+    },
+    "pt": {
+      "slug": "do-catalogo-whatsapp-para-loja-online",
+      "title": "Do catálogo do WhatsApp para loja online com carrinho: guia de migração",
+      "description": "Como transformar seu catálogo do WhatsApp em uma loja online com carrinho sem começar do zero: reaproveite fotos e preços, organize categorias e receba pedidos mais claros.",
+      "summary": "O catálogo do WhatsApp serve para mostrar produtos, mas obriga o cliente a digitar cada item e você a reconstruir cada pedido. Uma loja com carrinho mantém seu catálogo e seu chat, e muda o início da conversa: o cliente chega com a seleção pronta.",
+      "cta": "Transformar meu catálogo em loja",
+      "sections": [
+        {
+          "heading": "Por que o catálogo do WhatsApp fica pequeno",
+          "paragraphs": [
+            "O catálogo do WhatsApp cumpre sua função: mostra produtos e preços no chat onde você já conversa. Os limites aparecem quando o catálogo cresce. O cliente não consegue acumular produtos em uma seleção; cada item é pedido digitando, e se ele quer cinco coisas são cinco linhas de mensagem, com risco de erros e mal-entendidos.",
+            "Também depende de você estar com o chat aberto: fora do horário, o interesse esfria sem resposta. E quando o catálogo muda, manter fotos e preços atualizados dentro do chat vira um trabalho manual que atrasa."
+          ]
+        },
+        {
+          "heading": "O que muda com uma loja com carrinho",
+          "paragraphs": [
+            "Uma loja leve com carrinho não substitui o seu WhatsApp: ela organiza. O cliente abre o link, navega pelas categorias, acumula produtos e quantidades no carrinho e, no fim, a mensagem chega no seu chat com o resumo completo: itens, quantidades, preços exibidos e observações.",
+            "Para você muda o início de cada conversa: em vez de reconstruir o pedido pergunta por pergunta, você confirma a disponibilidade, calcula a entrega e fecha. Para o cliente muda a fricção: ele vê o catálogo inteiro sem perguntar, escolhe sem digitar listas e a mensagem se monta sozinha."
+          ],
+          "bullets": [
+            "O cliente chega com a seleção pronta, não com uma lista pela metade",
+            "O resumo do pedido chega estruturado no seu WhatsApp",
+            "Menos erros de transcrição e menos perguntas repetidas",
+            "Seu catálogo fica visível também fora do horário de atendimento"
+          ]
+        },
+        {
+          "heading": "Migre seu catálogo sem começar do zero",
+          "paragraphs": [
+            "A migração não exige refazer o trabalho: reaproveite o que você já tem. As fotos do catálogo do chat servem igual na loja; os preços já estão calculados; e as perguntas que mais recebe indicam quais descrições completar.",
+            "A ordem recomendada: exporte ou liste seus produtos com nome, preço e foto; crie a loja descrevendo seu negócio para receber uma base com IA; substitua os exemplos pela sua lista real; e agrupe em categorias conforme seus clientes compram. Comece com os 10 a 20 produtos mais vendidos; o resto entra depois."
+          ],
+          "bullets": [
+            "Lista de produtos: nome, preço, foto",
+            "Base de loja gerada com IA e corrigida à mão",
+            "Categorias por intenção de compra, não por fornecedor",
+            "Arranque com os produtos de maior giro"
+          ],
+          "links": [
+            { "href": "/pt/blog/criar-catalogo-produtos-que-converte/", "label": "Como montar um catálogo que converte" },
+            { "href": "/pt/kb.html#help-create-first-store", "label": "Passos para criar a loja" }
+          ]
+        },
+        {
+          "heading": "Fotos e descrições: o mesmo material, melhor apresentado",
+          "paragraphs": [
+            "As fotos do catálogo do chat costumam ser feitas com o celular e isso é suficiente se cumprirem três condições: luz uniforme, fundo sem distrações e o produto completo no enquadramento. Na loja, também convém manter proporções parecidas entre fotos para a grade ficar organizada.",
+            "As descrições são onde você ganha mais tempo economizado: cada dúvida que responde hoje por mensagem (tamanhos, ingredientes, compatibilidade, tempo de preparo) pode ficar escrita na página do produto. Cada resposta escrita uma vez deixa de ser digitada mil vezes."
+          ]
+        },
+        {
+          "heading": "Pedidos claros: o resumo que chega no seu chat",
+          "paragraphs": [
+            "Configure seu número de WhatsApp com código do país e teste o fluxo completo em outro celular: adicione produtos, escreva uma observação, envie o pedido e confira se a mensagem contém tudo o que você precisa para responder de uma vez. Deixe claro na loja que o pedido é confirmado quando você confere a disponibilidade e calcula a entrega.",
+            "Esse aviso importa: o envio da mensagem expressa intenção, não confirmação. Quando o cliente já sabe disso, a conversa começa com expectativas corretas e sem atrito por totais que mudam."
+          ]
+        },
+        {
+          "heading": "Mantenha sua operação: entrega e recebimento como hoje",
+          "paragraphs": [
+            "Migrar para a loja não obriga a mudar sua logística nem seu recebimento. Se entrega no bairro, informe a região e o custo. Se recebe por transferência ou dinheiro na entrega, diga isso na loja. Se usa links de pagamento de um provedor, pode continuar usando.",
+            "Quando a operação crescer, você pode avaliar os pagamentos integrados opcionais (1% por pagamento confirmado mais a tarifa do provedor, em piloto no México para contas verificadas), mas o primeiro passo não exige nenhuma mudança na forma como você recebe hoje."
+          ],
+          "links": [
+            { "href": "/pt/blog/controlar-estoque-confirmar-pedidos-whatsapp/", "label": "Como controlar o estoque ao confirmar pedidos" },
+            { "href": "/tiendas", "label": "Ver lojas reais de negócios como o seu" }
+          ]
+        },
+        {
+          "heading": "Divulgue a loja onde você já conversa",
+          "paragraphs": [
+            "A loja não substitui seu catálogo do chat: ela complementa. Troque o link do catálogo pelo link da loja na sua biografia, nos status e nas mensagens de boas-vindas. Nos primeiros dias, responda cada pergunta de produto com a página correspondente: o cliente aprende que ali está a informação completa.",
+            "Migre em uma semana: segunda e terça monte o catálogo, quarta teste o pedido em outro celular, quinta publique e divulgue, sexta revise as primeiras perguntas e corrija descrições. No fim da semana você tem uma loja funcionando sem ter parado de responder o chat."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Preciso parar de usar meu catálogo do WhatsApp?",
+          "answer": "Não. A loja complementa o chat: você pode manter o catálogo para quem prefere conversar e divulgar o link da loja para quem já sabe o que quer. Com o tempo, a maioria dos pedidos costuma chegar já estruturada pela loja."
+        },
+        {
+          "question": "O pedido da loja já chega confirmado?",
+          "answer": "Não. A mensagem do carrinho expressa a intenção do cliente com produtos, quantidades e observações. Você confirma a disponibilidade, calcula a entrega e informa o total final na conversa. Vale avisar isso na loja para alinhar expectativas."
+        },
+        {
+          "question": "Quanto custa levar meu catálogo para uma loja?",
+          "answer": "No MiniTiendAI você pode criar e publicar sem mensalidade, com até dois negócios por conta gratuita, e os pedidos pelo WhatsApp não têm comissão da plataforma. O trabalho principal é organizar sua lista de produtos com fotos e preços, que em grande parte você já tem."
+        },
+        {
+          "question": "Consigo migrar se vendo muitos produtos sem foto?",
+          "answer": "Sim, mas comece pelos que têm foto ou são fáceis de fotografar. Uma loja com 15 produtos bem apresentados vende mais que uma com 80 páginas pela metade. O resto do catálogo entra em etapas."
+        }
+      ],
+      "answer": "Sair do catálogo do WhatsApp para uma loja com carrinho é reaproveitar suas fotos e preços em um link navegável onde o cliente monta a seleção e você recebe o pedido estruturado no chat; a operação de entrega e recebimento segue igual, e a migração pode ser feita em uma semana com os produtos de maior giro.",
+      "sources": [
+        { "href": "https://faq.whatsapp.com/", "label": "Ajuda oficial do WhatsApp Business (catálogos e números comerciais)" },
+        { "href": "/pt/kb.html", "label": "Central de ajuda do MiniTiendAI" }
+      ]
+    }
+  }
+}

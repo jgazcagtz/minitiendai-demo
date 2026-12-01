@@ -1,0 +1,536 @@
+/* Dashboard — Support section, contact tiles, CTA buttons */
+
+/* =========================================
+   CTA Button Group + Inline WhatsApp Buttons
+   Used inside upgrade/inquiry CTAs and the support section.
+   ========================================= */
+.cta-button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  margin-top: var(--space-1);
+  position: relative;
+  z-index: var(--z-content);
+}
+
+.cta-button-group .btn {
+  white-space: nowrap;
+}
+
+.btn-whatsapp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) 1.4rem;
+  background: var(--gradient-whatsapp);
+  color: var(--text-on-dark);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+  transition: var(--transition-base);
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-whatsapp-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+}
+
+@media (hover: hover) {
+  .btn-whatsapp-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(37, 211, 102, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    color: var(--text-on-dark);
+    text-decoration: none;
+  }
+
+  .btn-whatsapp-cta:hover::before {
+    opacity: 1;
+  }
+}
+
+.btn-whatsapp-cta:active {
+  transform: translateY(0);
+}
+
+.btn-whatsapp-cta i {
+  font-size: var(--text-base);
+}
+
+.btn-whatsapp-cta.btn-small {
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+}
+
+/* Light button on dark hero (support hero) */
+.btn-light-on-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) 1.4rem;
+  background: var(--bg-surface);
+  color: var(--primary-color);
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-base);
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.18);
+}
+
+@media (hover: hover) {
+  .btn-light-on-dark:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+    color: var(--primary-dark);
+  }
+}
+
+/* Email-style soft secondary button */
+.btn-email-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) 1.4rem;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-on-dark);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  transition: var(--transition-base);
+}
+
+@media (hover: hover) {
+  .btn-email-cta:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--text-on-dark);
+    transform: translateY(-2px);
+  }
+}
+
+/* Soft outline used inside white modals */
+.btn-outline-soft {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.6rem var(--space-4);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+@media (hover: hover) {
+  .btn-outline-soft:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    background: var(--primary-color-light);
+    transform: translateY(-1px);
+  }
+}
+
+/* =========================================
+   Support Hero Card (vibrant gradient hero)
+   ========================================= */
+.support-hero-card {
+  position: relative;
+  background: linear-gradient(135deg, var(--primary-color) 0%, #c471ed 50%, var(--secondary-color) 100%);
+  border-radius: var(--radius-xl);
+  padding: var(--space-7) var(--space-7);
+  margin-bottom: var(--space-6);
+  color: var(--text-on-dark);
+  overflow: hidden;
+  box-shadow: 0 24px 50px -16px rgba(255, 46, 99, 0.4),
+    0 8px 24px -8px rgba(99, 102, 241, 0.35);
+  isolation: isolate;
+}
+
+.support-hero-glow {
+  position: absolute;
+  top: -60%;
+  right: -10%;
+  width: 380px;
+  height: 380px;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.32) 0%, transparent 65%);
+  border-radius: var(--radius-full);
+  z-index: var(--z-base);
+  pointer-events: none;
+  animation: ctaGlowFloat 12s ease-in-out infinite alternate;
+}
+
+.support-hero-glow--alt {
+  top: auto;
+  right: auto;
+  bottom: -50%;
+  left: -10%;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.28) 0%, transparent 65%);
+  animation-direction: alternate-reverse;
+}
+
+.support-hero-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  position: relative;
+  z-index: var(--z-content);
+}
+
+.support-hero-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(255, 255, 255, 0.32);
+  flex-shrink: 0;
+}
+
+.support-hero-icon i {
+  font-size: var(--text-2xl);
+  color: var(--text-on-dark);
+}
+
+.support-hero-text {
+  flex: 1;
+  min-width: 220px;
+}
+
+.support-hero-text h3 {
+  margin: 0 0 var(--space-2) 0;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--text-on-dark);
+  letter-spacing: -0.02em;
+}
+
+.support-hero-text p {
+  margin: 0;
+  opacity: 0.94;
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.support-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+/* =========================================
+   Alternative Contact Tiles
+   ========================================= */
+.alt-contact-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  margin-bottom: var(--space-6);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.alt-contact-title {
+  margin: 0 0 var(--space-4) 0;
+  color: var(--text-primary);
+  font-size: var(--text-base);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.alt-contact-title i {
+  color: var(--primary-color);
+}
+
+.alt-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-4);
+}
+
+.alt-contact-tile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: linear-gradient(135deg, var(--bg-muted) 0%, var(--bg-surface) 100%);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.alt-contact-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 46, 99, 0.04), rgba(99, 102, 241, 0.04));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .alt-contact-tile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.1);
+    border-color: var(--primary-color);
+  }
+
+  .alt-contact-tile:hover::before {
+    opacity: 1;
+  }
+
+  .alt-contact-tile--whatsapp:hover {
+    border-color: var(--whatsapp-color);
+    box-shadow: 0 10px 28px rgba(37, 211, 102, 0.22);
+  }
+}
+
+.alt-contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: var(--text-lg);
+  color: var(--text-on-dark);
+  position: relative;
+  z-index: var(--z-content);
+}
+
+.alt-contact-icon--whatsapp {
+  background: var(--gradient-whatsapp);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.32);
+}
+
+.alt-contact-icon--email {
+  background: var(--gradient-aurora);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.3);
+}
+
+.alt-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  position: relative;
+  z-index: var(--z-content);
+}
+
+.alt-contact-label {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.alt-contact-value {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.alt-contact-tile--whatsapp .alt-contact-value {
+  color: var(--whatsapp-dark);
+}
+
+.alt-contact-note {
+  margin: var(--space-4) 0 0 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  text-align: center;
+  padding: var(--space-3) var(--space-4);
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.08), rgba(255, 46, 99, 0.06));
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(251, 191, 36, 0.2);
+}
+
+.alt-contact-note i {
+  color: var(--accent-amber);
+}
+
+.alt-contact-note strong {
+  color: var(--text-primary);
+}
+
+/* =========================================
+   Domain modal action group (per option)
+   ========================================= */
+.domain-option-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* =========================================
+   Account data rights
+   ========================================= */
+.account-data-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-5);
+  padding: var(--space-6);
+  margin-bottom: var(--space-6);
+  background: linear-gradient(135deg, var(--bg-surface) 0%, var(--primary-color-light) 145%);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.account-data-card__icon {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-lg);
+  color: var(--text-on-dark);
+  background: var(--primary-gradient);
+  box-shadow: 0 10px 24px rgba(255, 49, 49, 0.22);
+  font-size: var(--text-lg);
+}
+
+.account-data-card__eyebrow {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--primary-color);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.account-data-card h3 {
+  margin: 0 0 var(--space-2);
+  color: var(--text-primary);
+  font-size: var(--text-xl);
+}
+
+.account-data-card__content > p {
+  margin: 0;
+  max-width: 72ch;
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+}
+
+.account-data-card__notice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-top: var(--space-3) !important;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: rgba(245, 158, 11, 0.1);
+  background: color-mix(in srgb, var(--accent-amber) 10%, transparent);
+  color: var(--text-primary) !important;
+  font-size: var(--text-sm);
+}
+
+.account-data-card__notice i {
+  margin-top: 0.15em;
+  color: var(--accent-amber);
+}
+
+.account-data-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.account-data-card__privacy-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  color: var(--primary-color);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.account-data-card__privacy-link:hover {
+  color: var(--primary-dark);
+}
+
+.account-data-card__status {
+  min-height: 1.4em;
+  margin-top: var(--space-3) !important;
+  font-size: var(--text-sm);
+}
+
+.account-data-card__status.is-error {
+  color: var(--error-color) !important;
+}
+
+.account-data-card__status.is-success {
+  color: var(--success-color) !important;
+}
+
+@media (max-width: 640px) {
+  .account-data-card {
+    grid-template-columns: 1fr;
+    padding: var(--space-5);
+  }
+
+  .account-data-card__actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .account-data-card__actions .btn,
+  .account-data-card__privacy-link {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .account-data-card *,
+  .account-data-card *::before,
+  .account-data-card *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Support ticket cards (injected markup) — hover replaces the removed
+   inline onmouseover/onmouseout shadow (ui-audit 2026-10-17 Phase 1). */
+.support-ticket-card:hover {
+  box-shadow: var(--shadow-md);
+}

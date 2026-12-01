@@ -1,0 +1,182 @@
+{
+  "checkedAt": "2026-09-12T21:26:33.331Z",
+  "vercel": {
+    "teamId": "team_J377dyMMrmOFlda51Kxwbwzj",
+    "teamSlug": "jorges-projects-d707efc3",
+    "plan": "pro",
+    "sandboxProjectName": "minitiendai-payments-sandbox",
+    "sandboxProjectId": "prj_7OWADvV6z3XVxrtxqC2gIpUXtVte",
+    "sandboxProjectCreated": true,
+    "deployment": {
+      "checkedAt": "2026-09-12T21:26:33.331Z",
+      "id": "dpl_9inVASz9jPUDE4GWGvkvxPfQGjqu",
+      "projectId": "prj_7OWADvV6z3XVxrtxqC2gIpUXtVte",
+      "state": "READY",
+      "environment": "preview",
+      "url": "minitiendai-payments-sandbox-3e5mj1bau-jorges-projects-d707efc3.vercel.app",
+      "alias": "sandbox.minitiendai.com",
+      "canaryReceipt": "output/sandbox-canary-1789248267451-a7f8f96b.json",
+      "canaryPassed": true,
+      "cleanupCompleted": true,
+      "sourceSha": "37376acb392543da554e8961a91b9e87633ffff3"
+    },
+    "deploymentStatus": "READY",
+    "rejectedImplicitProductionDeployment": "dpl_DYzoRS4j4dMPKb5n2CFDNGe4RH9w",
+    "requiredDeploymentTarget": "preview",
+    "configuredDomains": [
+      "sandbox.minitiendai.com",
+      "minitiendai-payments-sandbox.vercel.app"
+    ],
+    "configuredDomainsVerified": true,
+    "sandboxEnvironmentConfigured": true,
+    "previewEnvironmentVariableCount": 14,
+    "deploymentProtection": "all_except_custom_domains",
+    "deploymentProtectionPreserved": true,
+    "intendedEnvironment": "preview",
+    "intendedOrigin": "https://sandbox.minitiendai.com"
+  },
+  "firebase": {
+    "intendedProjectId": "mimetic-kit-433601-u5",
+    "existingCloudProjectSelected": true,
+    "existingCloudProjectNumber": "998220748491",
+    "originalCloudProjectDisplayName": "My Project 59059",
+    "displayName": "MiniTiendAI Payments Sandbox",
+    "existingCloudProjectCreatedAt": "2024-08-25T01:27:18.396706Z",
+    "selectionAuthorization": "Owner authorized finding and reusing an unused existing project; coordinator selected this project after read-only GCP, Firebase, and console checks.",
+    "firebaseProvisioningStatus": "provisioned",
+    "webAppId": "1:998220748491:web:6a3a8e8c19e25323396d4e",
+    "originalRequestedProjectId": "minitiendai-payments-sandbox",
+    "originalRequestedProjectCreated": false,
+    "plan": "Spark",
+    "billingEnabled": false,
+    "creationErrorCode": 8,
+    "creationError": "The project cannot be created because you have exceeded your allotted project quota.",
+    "operation": "operations/create_project.global.5270113163023981222",
+    "errorObservedAt": "2026-09-12T18:14:06.114Z",
+    "preProvisioningSelectionAudit": {
+      "checkedAt": "2026-09-12T20:50:41.762Z",
+      "billingEnabled": false,
+      "billingAccountLinked": false,
+      "signedInAccountIsSoleOwner": true,
+      "serviceAccounts": 0,
+      "apiKeys": 0,
+      "oauthClientsObservedInConsole": 0,
+      "storageBuckets": 0,
+      "bigQueryDatasets": 0,
+      "bigQueryJobs": 0,
+      "cloudSqlInstances": 0,
+      "pubsubTopics": 0,
+      "appEngine": "NOT_FOUND",
+      "cloudRunFunctionsComputeSecretManager": "SERVICE_DISABLED; resource absence not independently verified",
+      "firebaseAndHosting": "NOT_FOUND",
+      "firebaseAuth": "CONFIGURATION_NOT_FOUND",
+      "firestore": "SERVICE_DISABLED",
+      "setupTraces": [
+        "maps-backend.googleapis.com enabled",
+        "sheets.googleapis.com enabled"
+      ],
+      "recentActivity": "No API request metric series or logs returned from 2026-08-13 through the audit cutoff.",
+      "historicalLimit": "Five older audit pages returned no entries but still had continuation; never-used status is not proven.",
+      "cloudAssetInventory": "Unavailable: API disabled on the Firebase CLI quota consumer project.",
+      "evidencePath": "output/sandbox-mimetic-gcp-audit.json"
+    },
+    "auth": {
+      "emailPasswordEnabled": true,
+      "passwordRequired": true,
+      "authorizedDomains": [
+        "localhost",
+        "mimetic-kit-433601-u5.firebaseapp.com",
+        "mimetic-kit-433601-u5.web.app",
+        "sandbox.minitiendai.com"
+      ]
+    },
+    "firestore": {
+      "database": "(default)",
+      "location": "nam5",
+      "type": "FIRESTORE_NATIVE",
+      "edition": "STANDARD",
+      "freeTier": true,
+      "indexCount": 13,
+      "allIndexesReady": true,
+      "rulesSha256": "f1c443a0623cd319bab34375b756e98ba0277ce4b8eccffb45b5404273f6c2c8",
+      "automaticTtlEnabled": false
+    },
+    "runtimeServiceAccount": "minitiendai-payments-runtime@mimetic-kit-433601-u5.iam.gserviceaccount.com",
+    "runtimeRoles": [
+      "roles/datastore.user"
+    ],
+    "serviceCredentialCreated": true,
+    "credentialStoredPrivately": true,
+    "productionCredentialCopied": false,
+    "storageProvisioned": false,
+    "billingChanged": false
+  },
+  "dns": {
+    "zone": "minitiendai.com",
+    "authoritativeNameservers": [
+      "ns1.vercel-dns.com",
+      "ns2.vercel-dns.com"
+    ],
+    "recordsChanged": false
+  },
+  "production": {
+    "vercelProjectId": "prj_mno29oTn1ONM3kzAHMrfOtYbaMVX",
+    "firebaseProjectId": "minitiendai",
+    "paymentEnvironmentInitializedByReleaseCoordinator": true,
+    "paymentMode": "live",
+    "paymentOrigin": "https://minitiendai.com",
+    "allProvidersEnabled": false,
+    "allProvidersLiveApproved": false,
+    "paymentSecretsInitialized": true,
+    "releasedSha": "2e99bd1ee2fe433619bfd1fd83548418dd6ab64b",
+    "deploymentId": "dpl_CuUzikwfspj5N3vT4SAnpJWR3wpW",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://ministoreai-buhzm0x2m-jorges-projects-d707efc3.vercel.app",
+    "ciConclusion": "success",
+    "ciUrl": "https://github.com/jgazcagtz/ministoreai/actions/runs/34717489261",
+    "deploymentPerformedBySandboxTask": false
+  },
+  "validation": {
+    "sandboxCanary": "passed",
+    "sandboxCanaryId": "sandbox-canary-1789247630793-544eeac3",
+    "sandboxCanaryChecksPassed": 8,
+    "sandboxCanaryCleanupCompleted": true,
+    "sandboxCanaryProductionDatastoreAccessDenied": true,
+    "providerTestCredentialsInstalled": false,
+    "providerTransactionVerified": false,
+    "apiCanary": {
+      "passed": true,
+      "checks": 11,
+      "cleanupCompleted": true,
+      "finishedAt": "2026-09-12T21:24:45.493Z",
+      "evidence": "output/sandbox-canary-1789248267451-a7f8f96b.json"
+    },
+    "localFocusedTests": {
+      "passed": 21,
+      "suites": 4
+    },
+    "reconciliation": {
+      "unauthenticatedStatus": 401,
+      "authenticatedStatus": 200,
+      "paymentLedgerEmpty": true,
+      "evidence": "output/payment-sandbox-reconcile-canary.json"
+    }
+  },
+  "mercadoPago": {
+    "parentApplicationId": "4396394347262430",
+    "testApplicationId": "6754269538462771",
+    "testCredentialsActivatedByOwner": true,
+    "testCredentialsInstalled": false,
+    "platformApprovalVerified": false
+  },
+  "evidence": [
+    "output/payment-sandbox-provision-status.json",
+    "output/payment-sandbox-auth-status.json",
+    "output/payment-sandbox-runtime-status.json",
+    "output/payment-sandbox-firestore-status.json",
+    "output/payment-sandbox-vercel-status.json",
+    "output/payment-followup-production-deployment.json",
+    "output/payment-followup-ci.json",
+    "output/sandbox-canary-1789247630793-544eeac3.json"
+  ]
+}

@@ -1,0 +1,1051 @@
+/* Dashboard — Orders (table, grid, cards, detail, status badges, enhancements) */
+
+/* =========================================
+   CTA Cards (Premium)
+   ========================================= */
+.upgrade-cta-card {
+  background: linear-gradient(135deg, #1a1340 0%, #2d1b69 35%, #1e1a4d 100%);
+  border-radius: var(--radius-xl);
+  padding: var(--space-12);
+  color: var(--text-on-dark);
+  display: flex;
+  gap: var(--space-8);
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 24px 60px -16px rgba(99, 102, 241, 0.5),
+    0 8px 24px -8px rgba(255, 46, 99, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  margin-bottom: var(--space-12);
+  isolation: isolate;
+}
+
+.upgrade-cta-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(255, 46, 99, 0.32) 0%, rgba(255, 159, 67, 0.18) 35%, transparent 70%);
+  border-radius: var(--radius-full);
+  z-index: var(--z-base);
+  filter: blur(2px);
+  animation: ctaGlowFloat 12s ease-in-out infinite alternate;
+}
+
+.upgrade-cta-card::after {
+  content: '';
+  position: absolute;
+  bottom: -40%;
+  left: -10%;
+  width: 380px;
+  height: 380px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.32) 0%, rgba(6, 182, 212, 0.16) 40%, transparent 70%);
+  border-radius: var(--radius-full);
+  z-index: var(--z-base);
+  filter: blur(2px);
+  animation: ctaGlowFloat 14s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes ctaGlowFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate(20px, -20px) scale(1.1);
+  }
+}
+
+.upgrade-cta-content {
+  position: relative;
+  z-index: var(--z-content);
+  flex: 1;
+}
+
+.upgrade-cta-icon {
+  font-size: var(--text-5xl);
+  color: var(--text-on-dark);
+  background: linear-gradient(135deg, var(--accent-amber) 0%, #ff9f43 60%, var(--primary-color) 100%);
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: var(--z-content);
+  box-shadow:
+    0 12px 28px rgba(255, 46, 99, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.18) inset,
+    0 -4px 14px rgba(255, 159, 67, 0.4) inset;
+  flex-shrink: 0;
+}
+
+.upgrade-cta-content h3 {
+  color: var(--text-on-dark);
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-2);
+}
+
+.upgrade-cta-content p {
+  color: var(--text-muted);
+  font-size: var(--text-lg);
+  max-width: 600px;
+  margin-bottom: var(--space-8);
+}
+
+/* =========================================
+   Orders Table Styling
+   ========================================= */
+.orders-list {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.order-item {
+  padding: var(--space-6);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+@media (hover: hover) {
+  .order-item:hover {
+    background: var(--bg-body);
+  }
+}
+
+/* NOTE: Status badge styles consolidated below in the Status Badges section (~line 3967) */
+
+/* .orders-toolbar, .search-box — earlier definitions merged into blocks below */
+
+.filter-group {
+  margin-right: var(--space-4);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px var(--space-5);
+  color: var(--text-tertiary);
+}
+
+.empty-state i {
+  font-size: var(--text-6xl);
+  margin-bottom: var(--space-5);
+  opacity: 0.5;
+}
+
+/* =========================================
+   Compact orders summary (one strip, no trend arrows)
+   ========================================= */
+.orders-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: var(--space-2);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.orders-summary-item {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: var(--space-1) var(--space-3);
+  border-left: 3px solid var(--border-color);
+  border-radius: var(--radius-xs);
+}
+
+.orders-summary-item--pending { border-left-color: var(--warning-color); }
+.orders-summary-item--processing { border-left-color: var(--info-color); }
+.orders-summary-item--completed { border-left-color: var(--success-color); }
+.orders-summary-item--total { border-left-color: var(--secondary-color); }
+.orders-summary-item--revenue { border-left-color: var(--primary-color); }
+
+.orders-summary-value {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.orders-summary-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 640px) {
+  .orders-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-1);
+  }
+
+  .orders-summary-item--revenue {
+    grid-column: 1 / -1;
+  }
+}
+
+/* =========================================
+   Orders Table Styling (Refined)
+   ========================================= */
+.orders-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  background: var(--bg-surface);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  margin-bottom: var(--space-8);
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--bg-muted);
+  padding: 0.6rem var(--space-4);
+  border-radius: var(--radius-md);
+  width: 300px;
+  border: 1px solid transparent;
+  transition: var(--transition-base);
+}
+
+.search-box:focus-within {
+  background: var(--bg-surface);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--primary-color) 10%, transparent);
+}
+
+.search-box i {
+  color: var(--text-tertiary);
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+  width: 100%;
+  font-size: var(--text-sm);
+}
+
+/* Clear button rendered by js/dashboard.js inside the search box (inline
+   display toggling lives there, so only sizing lives here). */
+.search-box .search-clear {
+  flex: 0 0 auto;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--control-min-size);
+  height: var(--control-min-size);
+  margin-right: calc(var(--space-2) * -1);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.search-box .search-clear:hover {
+  color: var(--primary-color);
+  background: var(--primary-bg-subtle);
+}
+
+.search-box .search-clear:focus-visible {
+  outline: 3px solid var(--primary-light);
+  outline-offset: 2px;
+}
+
+
+.view-toggle {
+  display: flex;
+  background: var(--bg-muted);
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  gap: var(--space-1);
+}
+
+.view-btn {
+  min-height: var(--control-min-size);
+  min-width: var(--control-min-size);
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  color: var(--text-tertiary);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (hover: hover) {
+  .view-btn:hover {
+    color: var(--primary-color);
+    background: var(--bg-muted);
+  }
+}
+
+.view-btn.active {
+  background: var(--bg-surface);
+  color: var(--primary-color);
+  box-shadow: var(--shadow-sm);
+  font-weight: 600;
+}
+
+
+.filter-select {
+  min-height: var(--control-min-size);
+  padding: 0.6rem var(--space-8) 0.6rem var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  cursor: pointer;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (hover: hover) {
+  .filter-select:hover {
+    border-color: var(--text-tertiary);
+    background-color: var(--bg-body);
+  }
+}
+
+/* Orders Table */
+.orders-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.orders-table th {
+  background: var(--bg-body);
+  padding: var(--space-4) var(--space-6);
+  text-align: left;
+  font-weight: 700;
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.orders-table th:first-child {
+  border-top-left-radius: var(--radius-lg);
+}
+
+.orders-table th:last-child {
+  border-top-right-radius: var(--radius-lg);
+}
+
+.orders-table td {
+  padding: var(--space-5) var(--space-6);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+  transition: background 0.2s;
+}
+
+.orders-table tr:last-child td:first-child {
+  border-bottom-left-radius: var(--radius-lg);
+}
+
+.orders-table tr:last-child td:last-child {
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+@media (hover: hover) {
+  .orders-table tr:hover td {
+    background: var(--bg-body);
+  }
+}
+
+/* =========================================
+   Order Cards (Grid View)
+   ========================================= */
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* Scoped to the list container: bare [data-view] also matches the toolbar's
+   view-toggle buttons and would turn them into grid tracks. The min() bound
+   keeps cards inside narrow viewports (320px screens have ~278px of content
+   width) instead of forcing a 300px floor that crops content. */
+.orders-list[data-view="grid"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: var(--space-6);
+}
+
+.orders-list[data-view="list"] {
+  display: block;
+}
+
+/* Horizontal-scroll wrapper rendered by js/dashboard-orders.js for list views. */
+.orders-table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+/* .order-card, .order-card-header, .order-card-body, .order-card-footer,
+   .status-badge (and variants), .order-actions, .order-checkbox
+   — earlier definitions merged into blocks below */
+
+.order-id {
+  font-weight: 700;
+  font-family: var(--font-primary);
+  color: var(--text-primary);
+  font-size: var(--text-base);
+}
+
+.order-date {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.customer-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.customer-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--primary-gradient);
+  color: var(--text-on-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: var(--text-base);
+}
+
+.customer-details h4 {
+  font-size: var(--text-sm);
+  margin-bottom: 2px;
+  color: var(--text-primary);
+}
+
+.customer-details p {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.order-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px dashed var(--border-color);
+  flex-wrap: wrap;
+}
+
+.order-summary .order-total {
+  overflow-wrap: anywhere;
+}
+
+.order-items-count {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.order-total {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* =========================================
+   Order Cards - Enhanced Customer Info
+   ========================================= */
+
+/* WhatsApp Contact Button in Order Cards */
+/* .btn-whatsapp — earlier definition merged into block below */
+
+.btn-whatsapp i {
+  font-size: var(--text-base);
+}
+
+/* Order card action buttons */
+.order-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.order-actions .btn-icon {
+  width: var(--control-min-size, 44px);
+  height: var(--control-min-size, 44px);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+@media (hover: hover) {
+  .order-actions .btn-icon:hover {
+    background: var(--primary-color);
+    color: var(--text-on-dark);
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+  }
+}
+
+/* Customer phone display in order cards */
+.customer-phone {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: 2px;
+}
+
+.customer-phone i {
+  color: var(--whatsapp-color);
+  font-size: var(--text-xs);
+}
+
+/* Items count in order cards */
+.items-count {
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  margin-top: var(--space-1);
+}
+
+/* Order card customer notes preview */
+.customer-notes {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.customer-notes i {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Order card enhancements (merged) */
+.order-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+@media (hover: hover) {
+  .order-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: color-mix(in oklch, var(--primary-color) 20%, transparent);
+  }
+}
+
+.order-card.selected {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--primary-color) 10%, transparent);
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-body);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Long order numbers, business names and dates must wrap inside the card
+   instead of overflowing the narrow (320px) grid column. */
+.order-card-header .order-id,
+.order-card-header .order-date,
+.customer-details,
+.customer-details h4 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.order-card-header .order-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-align: right;
+}
+
+.order-card-header .order-id {
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--primary-color);
+}
+
+.order-card-header .order-date {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.order-card-body {
+  padding: var(--space-4);
+  flex: 1;
+}
+
+.order-card-body .customer-info {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.order-card-body .customer-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--primary-gradient);
+  color: var(--text-on-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--text-lg);
+  flex-shrink: 0;
+}
+
+.order-card-body .customer-details h4 {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.order-card-body .order-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-3);
+  border-top: 1px dashed var(--border-color);
+  margin-top: var(--space-3);
+}
+
+.order-total {
+  font-weight: 700;
+  font-size: var(--text-lg);
+  color: var(--text-primary);
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-body);
+  border-top: 1px solid var(--border-color);
+}
+
+.order-checkbox {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: var(--z-above);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.order-checkbox input[type="checkbox"] {
+  /* 18px widget inside a 44px padded hit area. */
+  box-sizing: content-box;
+  width: 18px;
+  height: 18px;
+  padding: 13px;
+  cursor: pointer;
+  accent-color: var(--primary-color);
+}
+
+/* Status badges */
+.status-badge {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.status-badge.pending {
+  background: rgba(234, 88, 12, 0.1);
+  color: var(--status-pending-text);
+  border: 1px solid var(--status-pending-border);
+}
+
+.status-badge.processing {
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--status-processing-text);
+  border: 1px solid var(--status-processing-border);
+}
+
+.status-badge.completed {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success-color);
+  border: 1px solid var(--status-completed-border);
+}
+
+.status-badge.cancelled {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--error-color);
+  border: 1px solid var(--status-cancelled-border);
+}
+
+/* Delivered is terminal like completed, with a distinct "handed over" tone */
+.status-badge.delivered {
+  background: rgba(5, 150, 105, 0.1);
+  color: var(--success-color);
+  border: 1px solid var(--status-completed-border);
+}
+
+/* =========================================
+   Order Management Improvements
+   ========================================= */
+
+/* Pending order pulse animation for new orders */
+.order-card.pending-pulse {
+  animation: orderPulse 2s ease-in-out infinite;
+  will-change: box-shadow;
+}
+
+@keyframes orderPulse {
+
+  0%,
+  100% {
+    box-shadow: var(--shadow-sm);
+  }
+
+  50% {
+    box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.2), var(--shadow-md);
+  }
+}
+
+/* Status badge improvements for order detail modal */
+.order-status {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.order-status.pending {
+  background: linear-gradient(135deg, var(--status-pending-bg) 0%, var(--status-pending-border) 100%);
+  color: var(--status-pending-text);
+  border: 1px solid color-mix(in srgb, var(--status-pending-border) 80%, transparent);
+}
+
+.order-status.processing {
+  background: linear-gradient(135deg, var(--status-processing-bg) 0%, var(--status-processing-border) 100%);
+  color: var(--status-processing-text);
+  border: 1px solid color-mix(in srgb, var(--status-processing-border) 80%, transparent);
+}
+
+.order-status.completed {
+  background: linear-gradient(135deg, var(--status-completed-bg) 0%, var(--status-completed-border) 100%);
+  color: var(--success-dark);
+  border: 1px solid color-mix(in srgb, var(--status-completed-border) 80%, transparent);
+}
+
+.order-status.cancelled {
+  background: linear-gradient(135deg, var(--status-cancelled-bg) 0%, var(--status-cancelled-border) 100%);
+  color: var(--error-dark);
+  border: 1px solid color-mix(in srgb, var(--status-cancelled-border) 80%, transparent);
+}
+
+/* Order detail modal improvements */
+.order-detail-modal-content {
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* WhatsApp button styling */
+.btn-whatsapp {
+  background: var(--whatsapp-color);
+  border-color: var(--whatsapp-color);
+  color: var(--text-on-dark);
+}
+
+@media (hover: hover) {
+  .btn-whatsapp:hover {
+    background: var(--whatsapp-dark);
+    border-color: var(--whatsapp-dark);
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+  }
+}
+
+/* Order card checkbox visibility on hover */
+@media (hover: hover) {
+  .order-card:hover .order-checkbox {
+    opacity: 1;
+  }
+}
+
+.order-card.selected .order-checkbox {
+  opacity: 1;
+}
+
+/* Edit order modal styling */
+#edit-order-modal .modal-content {
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+
+#edit-order-modal .form-group {
+  margin-bottom: var(--space-5);
+}
+
+#edit-order-modal label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+#edit-order-modal input,
+#edit-order-modal textarea,
+#edit-order-modal select {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#edit-order-modal input:focus-visible,
+#edit-order-modal textarea:focus-visible,
+#edit-order-modal select:focus-visible {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--secondary-color) 10%, transparent);
+}
+
+/* =========================================
+   Pagination (P0 — base styles were missing)
+   ========================================= */
+.orders-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  margin-top: var(--space-4);
+}
+
+.pagination-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.6rem var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: var(--transition-base);
+  box-shadow: var(--shadow-sm);
+  font-family: inherit;
+}
+
+@media (hover: hover) {
+  .pagination-btn:hover:not(:disabled) {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    background: color-mix(in oklch, var(--primary-color) 5%, transparent);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-btn i {
+  font-size: var(--text-sm);
+}
+
+.pagination-info {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* =========================================
+   Disabled States
+   ========================================= */
+.view-btn:disabled,
+.view-btn[aria-disabled="true"],
+.filter-select:disabled,
+.filter-select[aria-disabled="true"],
+.order-checkbox:disabled,
+.order-checkbox[aria-disabled="true"],
+.pagination-btn:disabled,
+.pagination-btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+  filter: grayscale(30%);
+}
+
+/* =========================================
+   Reduced Motion Preferences
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .order-card.pending-pulse {
+    animation: none;
+  }
+
+  #edit-order-modal .modal-content {
+    animation: none;
+  }
+
+  .upgrade-cta-card::before,
+  .upgrade-cta-card::after {
+    animation: none;
+  }
+}
+
+/* =========================================
+   Push Notification Prompt (orders section)
+   ========================================= */
+.push-orders-prompt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: var(--space-4) 0 var(--space-6);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid color-mix(in srgb, var(--primary-color, #ff3131) 35%, var(--border-color));
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--primary-color, #ff3131) 7%, var(--bg-surface));
+}
+
+.push-orders-prompt[hidden] {
+  display: none;
+}
+
+.push-orders-prompt-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--primary-gradient, linear-gradient(135deg, #ff3131, #ff6b6b));
+  color: #fff;
+  font-size: var(--text-lg);
+}
+
+.push-orders-prompt-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.push-orders-prompt-copy strong {
+  display: block;
+  color: var(--text-primary);
+  font-size: var(--text-base);
+  margin-bottom: var(--space-1);
+}
+
+.push-orders-prompt-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.push-orders-prompt-actions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+@media (max-width: 640px) {
+  .push-orders-prompt {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .push-orders-prompt-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .push-orders-prompt:not([hidden]) {
+    animation: push-prompt-fade-in 0.25s ease-out;
+  }
+
+  @keyframes push-prompt-fade-in {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}

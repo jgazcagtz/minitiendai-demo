@@ -1,0 +1,190 @@
+/* MiniTiendAI — Dashboard Premium section (W0 omnichannel sprint).
+   Plan status, benefits list and the $999 MXN/year price card. */
+
+.premium-status-card {
+  margin-bottom: var(--space-5);
+}
+
+.premium-status {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color, #e2e8f0);
+  background: var(--bg-card, #ffffff);
+}
+
+.premium-status > i {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.premium-status h3 {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-lg, 18px);
+}
+
+.premium-status p {
+  margin: 0;
+  color: var(--text-secondary, #718096);
+}
+
+.premium-status--active > i { color: var(--success-color, #10b981); }
+.premium-status--active { border-color: var(--success-color, #10b981); }
+
+.premium-status--free > i { color: var(--warning-color, #f59e0b); }
+
+.premium-status--nostore > i { color: var(--text-secondary, #718096); }
+
+.premium-benefits-card,
+.premium-price-card {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.premium-benefits-card h3 {
+  margin: 0 0 var(--space-4);
+}
+
+.premium-benefits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.premium-benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  color: var(--text-primary, #1a202c);
+}
+
+.premium-benefits-list i {
+  color: var(--primary-color, #667eea);
+  margin-top: 3px;
+  min-width: 18px;
+}
+
+.premium-price-card {
+  text-align: center;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.06), rgba(118, 75, 162, 0.06));
+}
+
+.premium-price-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.premium-price-value {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.premium-price-period {
+  color: var(--text-secondary, #718096);
+}
+
+.premium-price-equivalents {
+  max-width: 560px;
+  margin: 0 auto var(--space-4);
+  color: var(--text-secondary, #718096);
+  font-size: var(--text-sm, 14px);
+}
+
+.premium-price-note {
+  margin: var(--space-3) auto 0;
+  color: var(--text-secondary, #718096);
+  font-size: var(--text-xs, 12px);
+}
+
+.premium-price-card #premium-checkout-btn[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .premium-price-value { font-size: 32px; }
+  .premium-benefits-list { gap: var(--space-2); }
+}
+
+/* W14: Telegram buyer-agent card inside the Premium section. */
+.premium-agent-card {
+  background: var(--bg-card, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.premium-agent-card h3 {
+  margin: 0 0 var(--space-2);
+}
+
+.premium-agent-card p {
+  color: var(--text-secondary, #718096);
+  font-size: var(--text-sm, 14px);
+}
+
+.premium-agent-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.premium-agent-row code {
+  font-size: 0.8rem;
+  background: var(--bg-muted, #f7fafc);
+  padding: 6px 10px;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 200px;
+}
+
+/* W15: WhatsApp (Twilio BYO) onboarding card. */
+#premium-whatsapp-card .form-group {
+  margin-bottom: var(--space-3, 12px);
+  max-width: 420px;
+}
+
+#premium-whatsapp-card input {
+  width: 100%;
+  min-height: var(--control-min-size, 44px);
+  padding: 8px 12px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: var(--radius-md, 10px);
+  background: var(--bg-body, #fff);
+  color: var(--text-color, #1a202c);
+}
+
+.premium-wa-status {
+  color: var(--success-color, #10b981);
+  font-size: var(--text-sm, 14px);
+  margin-top: var(--space-3, 12px);
+}
+
+#premium-wa-webhook-note {
+  margin-top: var(--space-3, 12px);
+  font-size: var(--text-sm, 14px);
+  color: var(--text-secondary, #718096);
+}
+
+/* W11: premium insights card inside the analytics section. */
+.analytics-insights-body {
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.analytics-insights-body p,
+.analytics-insights-body ul {
+  margin: 0 0 var(--space-2, 8px);
+}

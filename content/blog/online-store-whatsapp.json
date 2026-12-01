@@ -1,0 +1,449 @@
+{
+  "id": "online-store-whatsapp",
+  "publishedAt": "2026-08-25",
+  "updatedAt": "2026-09-05",
+  "category": "store-creation",
+  "translations": {
+    "es": {
+      "slug": "crear-tienda-online-pedidos-whatsapp",
+      "title": "Cómo crear una tienda online y recibir pedidos por WhatsApp",
+      "description": "Guía paso a paso para organizar tu catálogo, publicar una tienda fácil de usar y convertir carritos en pedidos claros por WhatsApp.",
+      "summary": "Una tienda pequeña puede empezar con un catálogo ordenado, información completa y un flujo de pedido que facilite la conversación sin reemplazar el trato humano.",
+      "cta": "Crear mi tienda online",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-es.png",
+            "alt": "Catálogo de la demostración de abarrotes de MiniTiendAI con productos, precios y existencias de ejemplo.",
+            "caption": "Captura real de la interfaz de demostración de abarrotes de MiniTiendAI, utilizada como ilustración. Los precios y las existencias son datos de ejemplo; no representan resultados de un comercio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Crea y publica tu primera tienda en MiniTiendAI",
+          "paragraphs": [
+            "En la página de inicio, elige Crear gratis con IA. Describe productos, ciudad y cliente ideal; la IA prepara una base que debes revisar. Guarda la tienda con tu cuenta y abre Store Studio para editar el diseño. En Productos, sustituye precios, imágenes y existencias de ejemplo por información real. Configura tu WhatsApp comercial, revisa la vista previa y publica desde Publicar. Abre el enlace en otro teléfono: agrega dos productos, cambia una cantidad y verifica que el resumen recibido sea correcto antes de compartirlo."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-create-first-store",
+              "label": "Ver los pasos en el centro de ayuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=es",
+              "label": "Probar la demostración"
+            }
+          ]
+        },
+        {
+          "heading": "Define qué venderás y cómo podrás entregarlo",
+          "paragraphs": [
+            "Antes de abrir el editor de una tienda, toma decisiones básicas de operación. Elige los productos que realmente están disponibles, la zona donde puedes entregar, los días de atención y los métodos de pago que aceptarás. Comenzar con un catálogo corto y confiable suele funcionar mejor que publicar todas tus ideas y después explicar por mensaje cuáles no están listas.",
+            "Piensa también qué información necesitas recibir para completar un pedido: nombre, dirección o punto de entrega, horario, variantes y notas. Si vendes productos personalizados, indica cuánto tarda la preparación y en qué momento confirmas el diseño. Si manejas alimentos, especifica tamaños, ingredientes relevantes y condiciones de conservación. Una tienda clara reduce preguntas repetidas, pero no debe prometer disponibilidad automática si tú todavía la confirmas manualmente."
+          ],
+          "bullets": [
+            "Lista inicial de productos disponibles",
+            "Cobertura, costos y horarios de entrega",
+            "Métodos y momento de pago",
+            "Política de cambios, cancelaciones y anticipos"
+          ]
+        },
+        {
+          "heading": "Organiza un catálogo que se entienda en segundos",
+          "paragraphs": [
+            "Agrupa los productos según la forma en que compra tu cliente, no según tu inventario interno. Una tienda de cuidado personal puede usar categorías como rostro, cuerpo y regalos; un restaurante puede separar desayunos, platos fuertes, bebidas y extras. Evita categorías con un solo producto si no ayudan a navegar y nombres genéricos como “varios”."
+          ],
+          "bullets": [
+            "Categorías basadas en la intención de compra",
+            "Nombres específicos y fáciles de buscar",
+            "Precios y variantes sin ambigüedad",
+            "Disponibilidad revisada con frecuencia"
+          ]
+        },
+        {
+          "heading": "Usa fotos y descripciones para responder dudas reales",
+          "paragraphs": [
+            "Una buena foto no necesita un estudio costoso. Busca luz uniforme, un fondo sin distracciones y un encuadre que muestre el producto completo. Mantén una proporción parecida entre imágenes para que el catálogo se vea ordenado. Cuando el tamaño no sea evidente, agrega una referencia visual o medidas exactas. No uses una imagen que muestre accesorios incluidos si en realidad se venden por separado.",
+            "La descripción debe complementar la foto. En lugar de llenar espacio con adjetivos, incluye detalles que ayuden a elegir: material, capacidad, ingredientes, cuidados, compatibilidad o tiempo de preparación. Escribe en frases cortas y coloca primero la información más importante. Si existen restricciones, alérgenos o condiciones especiales, indícalos con claridad. La meta no es eliminar todas las conversaciones, sino permitir que el mensaje empiece con una decisión más avanzada."
+          ],
+          "bullets": [
+            "Una imagen principal nítida y honesta",
+            "Medidas o cantidad cuando sean relevantes",
+            "Beneficio concreto y especificaciones útiles",
+            "Avisos necesarios antes de comprar"
+          ]
+        },
+        {
+          "heading": "Configura la identidad y los datos de confianza",
+          "paragraphs": [
+            "El diseño debe ayudar a reconocer tu negocio y leer el catálogo. Elige colores con buen contraste, una tipografía legible y una portada que explique en una frase qué vendes. No necesitas llenar cada espacio con promociones. En una pantalla pequeña, el nombre del negocio, la propuesta, las categorías y el botón para avanzar deben competir lo menos posible.",
+            "Completa los datos que permiten evaluar la compra: ciudad o área de servicio, horario de respuesta, tiempo estimado de preparación y un canal de contacto vigente. Si cuentas con redes sociales, usa solo los perfiles activos. Incluye políticas breves y comprensibles sobre entregas, cambios, devoluciones y privacidad. No publiques datos personales innecesarios. Cuando operas desde casa, puedes comunicar zonas de entrega o puntos acordados sin mostrar una dirección privada en la página pública."
+          ],
+          "bullets": [
+            "Nombre, propuesta y estilo coherentes",
+            "Texto legible en móvil y escritorio",
+            "Datos de contacto y horarios actuales",
+            "Condiciones comerciales fáciles de encontrar"
+          ]
+        },
+        {
+          "heading": "Diseña un pedido de WhatsApp fácil de confirmar",
+          "paragraphs": [
+            "El carrito sirve para que la persona elija productos y cantidades antes de iniciar la conversación. El mensaje preparado debería incluir artículos, variantes, cantidades, precios mostrados, subtotal y notas que el cliente haya escrito. También conviene identificar el nombre de la tienda. Un resumen ordenado evita reconstruir el pedido línea por línea y deja un punto de partida que ambas partes pueden revisar.",
+            "WhatsApp sigue siendo una conversación, no una confirmación automática de inventario, pago o entrega. Explica cerca del botón que el negocio revisará disponibilidad, total final y condiciones. Si el envío depende de la ubicación, no presentes un total como definitivo sin incluirlo. Usa el número comercial correcto con código de país y prueba el enlace. No agregues a la persona a listas promocionales por haber pedido; solicita un consentimiento separado para futuras comunicaciones."
+          ],
+          "bullets": [
+            "Productos, variantes y cantidades",
+            "Precios visibles y notas del cliente",
+            "Aviso de confirmación manual",
+            "Número comercial probado con código de país"
+          ]
+        },
+        {
+          "heading": "Prueba toda la ruta desde un teléfono",
+          "paragraphs": [
+            "Antes de compartir el enlace, recorre la tienda como alguien que nunca ha visto tu negocio. Abre la página desde un teléfono, cambia de categoría, revisa varias fichas, agrega y elimina productos y modifica cantidades. Confirma que el texto no se corte, que los botones sean fáciles de tocar y que el carrito conserve la selección mientras navegas."
+          ],
+          "bullets": [
+            "Navegación y lectura en pantalla pequeña",
+            "Carrito, cantidades y eliminación de artículos",
+            "Contacto y mensaje completo en WhatsApp",
+            "Prueba externa sin explicaciones"
+          ]
+        },
+        {
+          "heading": "Opera la tienda con una rutina sencilla",
+          "paragraphs": [
+            "Define una respuesta para cada pedido: saluda, confirma artículos y disponibilidad, calcula entrega, comparte el total, explica el pago y fija el tiempo estimado. No necesitas sonar como un robot; una estructura consistente evita omisiones. Asigna un estado interno sencillo —nuevo, confirmado, en preparación, listo, entregado o cancelado— para que ninguna conversación se pierda entre mensajes.",
+            "Actualiza el catálogo cuando cambien precios, horarios o existencias. Registra las preguntas que se repiten y mejora la descripción correspondiente. También observa qué productos se agregan juntos, cuáles reciben visitas pero no pedidos y qué motivos de cancelación aparecen. Esas señales pueden orientar combos, fotos o condiciones, pero evita sacar conclusiones de pocos casos. Revisa resultados por periodos y cambia una cosa a la vez para saber si mejoró el flujo."
+          ],
+          "bullets": [
+            "Plantilla flexible para confirmar pedidos",
+            "Estado visible para cada conversación",
+            "Catálogo alineado con la operación real",
+            "Revisión periódica de dudas y cancelaciones"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Necesito una cuenta de WhatsApp Business?",
+          "answer": "No es indispensable para abrir un enlace de pedido, pero una cuenta orientada al negocio puede ayudarte a separar conversaciones y usar herramientas de atención disponibles en tu región. En cualquier caso, utiliza un número que revises, completa la información comercial y protege el acceso al dispositivo."
+        },
+        {
+          "question": "¿Un pedido enviado por WhatsApp ya está confirmado?",
+          "answer": "No necesariamente. El mensaje expresa la intención del cliente. Confirma disponibilidad, entrega, total y pago antes de comprometer el pedido. Explica este paso en la tienda para evitar que una persona interprete el envío del mensaje como aceptación automática."
+        },
+        {
+          "question": "¿Cuántos productos debo publicar al empezar?",
+          "answer": "Publica los que puedas mantener actualizados y entregar de forma consistente. Para muchos negocios pequeños, una selección enfocada facilita las fotos, las descripciones y la operación. Amplía el catálogo cuando ya conozcas las preguntas, tiempos y combinaciones de compra más comunes."
+        }
+      ],
+      "answer": "Una tienda pequeña puede empezar con un catálogo ordenado, información completa y un flujo de pedido que facilite la conversación sin reemplazar el trato humano.",
+      "sources": [
+        {
+          "href": "/kb.html#help-create-first-store",
+          "label": "Guía de MiniTiendAI revisada con el flujo del producto"
+        }
+      ]
+    },
+    "en": {
+      "slug": "create-online-store-whatsapp-orders",
+      "title": "How to create an online store and receive WhatsApp orders",
+      "description": "A step-by-step guide to organizing your catalog, publishing an easy-to-use storefront, and turning carts into clear WhatsApp orders.",
+      "summary": "A small store can begin with a focused catalog, complete information, and an order flow that makes the conversation easier without removing the human touch.",
+      "cta": "Create my online store",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-en.png",
+            "alt": "MiniTiendAI grocery demo catalog with sample products, prices and stock.",
+            "caption": "Actual screenshot of the MiniTiendAI grocery demo interface, used as an illustration. Prices and stock are sample data and do not represent merchant results.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Create and publish your first MiniTiendAI store",
+          "paragraphs": [
+            "On the homepage, choose the free AI creator. Describe your products, city and intended customers; AI prepares a draft for you to review. Save the store with your account and open Store Studio to edit the design. In Products, replace sample prices, pictures and stock with real information. Set your business WhatsApp number, review the preview and publish from Publish. Open the link on another phone: add two products, change a quantity and check that the resulting message is correct before sharing it."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-create-first-store",
+              "label": "See the steps in the help center"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=en",
+              "label": "Try the demonstration"
+            }
+          ]
+        },
+        {
+          "heading": "Define what you can sell and fulfill",
+          "paragraphs": [
+            "Make a few operational decisions before opening a store editor. Choose the products that are actually available, where you can deliver, when you respond, and which payment methods you accept. A short, dependable catalog is usually more useful than publishing every idea and explaining later which items are not ready.",
+            "List the information required to complete an order: customer name, delivery address or pickup point, preferred time, product options, and special notes. If you sell personalized goods, state the production time and when the customer approves the design. For food, include practical details such as portions, relevant ingredients, and storage. A clear storefront reduces repetitive questions, but it should not imply automatic availability when you still confirm stock manually."
+          ],
+          "bullets": [
+            "An initial list of available products",
+            "Delivery areas, fees, and time windows",
+            "Accepted payment methods and timing",
+            "Rules for changes, cancellations, and deposits"
+          ]
+        },
+        {
+          "heading": "Organize a catalog customers can scan quickly",
+          "paragraphs": [
+            "Group products around the way customers shop, not the way your inventory spreadsheet is arranged. A personal-care store might use face, body, and gifts; a restaurant could separate breakfast, mains, drinks, and extras. Avoid vague labels such as “miscellaneous,” and skip one-item categories unless they genuinely make navigation easier."
+          ],
+          "bullets": [
+            "Categories based on shopping intent",
+            "Specific, searchable product names",
+            "Unambiguous prices and options",
+            "Availability reviewed on a regular schedule"
+          ]
+        },
+        {
+          "heading": "Use photos and descriptions to answer real questions",
+          "paragraphs": [
+            "A useful product photo does not require an expensive studio. Look for even light, a background without distractions, and a frame that shows the whole item. Keep image proportions reasonably consistent so the catalog feels orderly. When scale is not obvious, add exact measurements or a familiar reference. Never show accessories as if they are included when customers must purchase them separately.",
+            "Let the description add what the picture cannot. Replace strings of adjectives with details that support a decision: material, capacity, ingredients, care, compatibility, or preparation time. Use short sentences and lead with the most important point. Disclose restrictions, allergens, or special conditions clearly. The goal is not to eliminate conversation; it is to help each customer begin that conversation after making an informed choice."
+          ],
+          "bullets": [
+            "One clear and honest primary image",
+            "Measurements or quantity when relevant",
+            "A concrete benefit and useful specifications",
+            "Important notices before purchase"
+          ]
+        },
+        {
+          "heading": "Add brand details that build confidence",
+          "paragraphs": [
+            "Design should make your business recognizable while keeping the catalog easy to read. Choose colors with sufficient contrast, readable type, and a header that explains what you sell in one line. You do not need to fill every space with an offer. On a small screen, the business name, value proposition, categories, and next action should compete as little as possible.",
+            "Complete the practical details customers use to judge a purchase: city or service area, response hours, preparation estimates, and a current contact method. Link only to social profiles you actively maintain. Publish plain-language policies for delivery, exchanges, returns, and privacy. Avoid displaying unnecessary personal information. If you operate from home, you can share service zones or agreed pickup points without placing a private address on a public storefront."
+          ],
+          "bullets": [
+            "Consistent name, promise, and visual style",
+            "Readable text on mobile and desktop",
+            "Current contact details and response hours",
+            "Commercial terms that are easy to find"
+          ]
+        },
+        {
+          "heading": "Create a WhatsApp order that is easy to confirm",
+          "paragraphs": [
+            "The cart lets customers select products and quantities before beginning the chat. The prepared message should include items, chosen options, quantities, displayed prices, subtotal, and any notes the customer entered. It should also identify the store. A structured summary prevents both sides from rebuilding the order one line at a time and creates a common reference for confirmation.",
+            "WhatsApp remains a conversation; opening or sending a message does not automatically confirm inventory, payment, or delivery. State near the action that the business will review availability, final total, and terms. If delivery depends on location, do not describe the displayed amount as final until the fee is included. Test the business number with its country code. Do not add a buyer to promotional lists simply because they placed an order; ask for separate consent."
+          ],
+          "bullets": [
+            "Products, options, and quantities",
+            "Displayed prices and customer notes",
+            "A clear manual-confirmation notice",
+            "A tested business number with country code"
+          ]
+        },
+        {
+          "heading": "Test the complete journey on a phone",
+          "paragraphs": [
+            "Before sharing the link, use the store like someone who has never seen your business. Open it on a phone, switch categories, inspect several products, add and remove items, and change quantities. Check that text is not clipped, controls are comfortable to tap, and the cart keeps its contents while you continue browsing."
+          ],
+          "bullets": [
+            "Navigation and reading on a small screen",
+            "Cart, quantities, and item removal",
+            "Correct WhatsApp contact and order summary",
+            "An outside test without guidance"
+          ]
+        },
+        {
+          "heading": "Run the store with a simple routine",
+          "paragraphs": [
+            "Use a consistent sequence for new orders: greet the customer, review items and availability, calculate delivery, share the total, explain payment, and provide a realistic timeline. It does not need to sound robotic. A flexible structure simply prevents important details from being missed. Give each order an internal status such as new, confirmed, preparing, ready, delivered, or canceled so conversations do not disappear in the inbox.",
+            "Update the catalog whenever prices, hours, or stock change. Record recurring questions and improve the relevant product description. Notice which products are ordered together, which receive interest but no orders, and why customers cancel. Those signals can guide bundles, photos, or terms, but avoid conclusions from a handful of cases. Review a complete period and change one element at a time so you can tell whether the flow improved."
+          ],
+          "bullets": [
+            "A flexible order-confirmation sequence",
+            "A clear status for every conversation",
+            "Catalog information aligned with operations",
+            "Periodic review of questions and cancellations"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do I need a WhatsApp Business account?",
+          "answer": "It is not required for an order link to open, but a business-focused account may help you separate conversations and use service tools available in your region. Either way, use a number you monitor, complete the business information, and secure access to the device."
+        },
+        {
+          "question": "Is an order confirmed as soon as the WhatsApp message is sent?",
+          "answer": "Not necessarily. The message communicates the customer’s intent. Confirm availability, delivery, final total, and payment before committing to the order. Explain this step on the storefront so customers do not interpret sending the message as automatic acceptance."
+        },
+        {
+          "question": "How many products should I publish at launch?",
+          "answer": "Publish what you can keep accurate and fulfill consistently. For many small businesses, a focused selection makes photography, descriptions, and operations easier. Expand after you understand common questions, preparation times, and buying combinations."
+        }
+      ],
+      "answer": "A small store can begin with a focused catalog, complete information, and an order flow that makes the conversation easier without removing the human touch.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-create-first-store",
+          "label": "MiniTiendAI guide reviewed against the product workflow"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "criar-loja-online-pedidos-whatsapp",
+      "title": "Como criar uma loja online e receber pedidos pelo WhatsApp",
+      "description": "Guia passo a passo para organizar seu catálogo, publicar uma loja fácil de usar e transformar carrinhos em pedidos claros pelo WhatsApp.",
+      "summary": "Uma loja pequena pode começar com catálogo enxuto, informações completas e um fluxo que facilita a conversa sem retirar o atendimento humano.",
+      "cta": "Criar minha loja online",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-pt.png",
+            "alt": "Catálogo da demonstração de mercadinho do MiniTiendAI com produtos, preços e estoque de exemplo.",
+            "caption": "Captura real da interface de demonstração de mercadinho do MiniTiendAI, usada como ilustração. Preços e estoque são dados de exemplo e não representam resultados de um negócio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Crie e publique sua primeira loja no MiniTiendAI",
+          "paragraphs": [
+            "Na página inicial, escolha o criador grátis com IA. Descreva produtos, cidade e público; a IA prepara uma base para você revisar. Salve a loja com sua conta e abra o Store Studio para editar o visual. Em Produtos, substitua preços, fotos e estoque de exemplo por informações reais. Configure o WhatsApp comercial, confira a prévia e publique em Publicar. Abra o link em outro celular: adicione dois produtos, altere uma quantidade e confira o resumo antes de divulgar."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-create-first-store",
+              "label": "Veja os passos na central de ajuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=pt",
+              "label": "Testar a demonstração"
+            }
+          ]
+        },
+        {
+          "heading": "Defina o que você consegue vender e entregar",
+          "paragraphs": [
+            "Tome algumas decisões operacionais antes de abrir o editor da loja. Escolha os produtos realmente disponíveis, as áreas de entrega, os horários de atendimento e os meios de pagamento aceitos. Um catálogo curto e confiável costuma funcionar melhor do que publicar todas as ideias e explicar depois quais itens ainda não estão prontos.",
+            "Liste também as informações necessárias para concluir o pedido: nome, endereço ou ponto de retirada, horário, variações e observações. Se vende itens personalizados, informe o prazo de produção e quando o cliente aprova o desenho. Para alimentos, apresente porções, ingredientes relevantes e conservação. Uma loja clara reduz perguntas repetidas, mas não deve sugerir disponibilidade automática quando o estoque ainda é confirmado manualmente."
+          ],
+          "bullets": [
+            "Lista inicial de produtos disponíveis",
+            "Regiões, taxas e horários de entrega",
+            "Meios e momento do pagamento",
+            "Regras para trocas, cancelamentos e sinais"
+          ]
+        },
+        {
+          "heading": "Organize um catálogo fácil de entender",
+          "paragraphs": [
+            "Agrupe os produtos de acordo com a forma como o cliente compra, e não conforme sua planilha interna. Uma loja de cuidados pessoais pode usar rosto, corpo e presentes; um restaurante pode separar café da manhã, pratos, bebidas e adicionais. Evite nomes vagos como “diversos” e categorias com um único item quando elas não facilitam a navegação."
+          ],
+          "bullets": [
+            "Categorias baseadas na intenção de compra",
+            "Nomes específicos e fáceis de buscar",
+            "Preços e variações sem ambiguidade",
+            "Disponibilidade revisada com frequência"
+          ]
+        },
+        {
+          "heading": "Use fotos e descrições para responder dúvidas reais",
+          "paragraphs": [
+            "Uma boa foto de produto não exige estúdio caro. Procure luz uniforme, fundo sem distrações e enquadramento que mostre o item inteiro. Mantenha proporções semelhantes para o catálogo ficar organizado. Quando o tamanho não for evidente, acrescente medidas exatas ou uma referência conhecida. Nunca mostre acessórios como se estivessem incluídos quando são vendidos separadamente.",
+            "A descrição deve acrescentar aquilo que a imagem não mostra. Troque sequências de adjetivos por detalhes que ajudam na escolha: material, capacidade, ingredientes, cuidados, compatibilidade ou tempo de preparo. Use frases curtas e apresente primeiro o ponto mais importante. Informe com clareza restrições, alergênicos ou condições especiais. O objetivo não é eliminar a conversa, mas fazer com que ela comece depois de uma decisão mais bem informada."
+          ],
+          "bullets": [
+            "Uma imagem principal nítida e honesta",
+            "Medidas ou quantidade quando necessário",
+            "Benefício concreto e especificações úteis",
+            "Avisos importantes antes da compra"
+          ]
+        },
+        {
+          "heading": "Inclua identidade e dados que transmitam confiança",
+          "paragraphs": [
+            "O design deve tornar seu negócio reconhecível sem dificultar a leitura. Escolha cores com contraste adequado, letras legíveis e uma capa que explique em uma frase o que você vende. Não é preciso preencher todos os espaços com promoções. Em uma tela pequena, nome, proposta, categorias e próxima ação devem disputar o mínimo possível de atenção.",
+            "Complete os dados usados para avaliar a compra: cidade ou região atendida, horário de resposta, prazo aproximado de preparo e contato atual. Mostre somente redes sociais que você realmente mantém. Publique políticas simples sobre entrega, trocas, devoluções e privacidade. Evite expor informações pessoais desnecessárias. Se trabalha em casa, comunique bairros atendidos ou pontos de retirada combinados sem divulgar um endereço particular na página pública."
+          ],
+          "bullets": [
+            "Nome, promessa e estilo visual coerentes",
+            "Texto legível no celular e no computador",
+            "Contato e horários atualizados",
+            "Condições comerciais fáceis de encontrar"
+          ]
+        },
+        {
+          "heading": "Prepare um pedido de WhatsApp fácil de confirmar",
+          "paragraphs": [
+            "O carrinho permite que o cliente escolha produtos e quantidades antes de iniciar a conversa. A mensagem preparada deve incluir itens, variações escolhidas, quantidades, preços exibidos, subtotal e observações. Também precisa identificar a loja. Um resumo estruturado evita que os dois lados reconstruam o pedido linha por linha e cria uma referência comum para a confirmação.",
+            "O WhatsApp continua sendo uma conversa; abrir ou enviar a mensagem não confirma automaticamente estoque, pagamento ou entrega. Avise perto do botão que o negócio verificará disponibilidade, total final e condições. Se a taxa de entrega depende da localização, não apresente o valor exibido como definitivo antes de incluí-la. Teste o número comercial com código do país. Não coloque o comprador em listas promocionais apenas porque ele fez um pedido; solicite consentimento separado."
+          ],
+          "bullets": [
+            "Produtos, variações e quantidades",
+            "Preços exibidos e observações do cliente",
+            "Aviso claro de confirmação manual",
+            "Número comercial testado com código do país"
+          ]
+        },
+        {
+          "heading": "Teste o caminho completo pelo celular",
+          "paragraphs": [
+            "Antes de divulgar o link, use a loja como alguém que ainda não conhece o negócio. Abra a página no celular, troque de categoria, veja vários produtos, adicione e remova itens e altere quantidades. Confira se os textos não ficam cortados, os controles são confortáveis de tocar e o carrinho mantém a seleção enquanto você navega."
+          ],
+          "bullets": [
+            "Navegação e leitura em tela pequena",
+            "Carrinho, quantidades e remoção de itens",
+            "Contato correto e resumo completo",
+            "Teste externo sem orientações"
+          ]
+        },
+        {
+          "heading": "Mantenha uma rotina simples de atendimento",
+          "paragraphs": [
+            "Siga uma sequência consistente para cada novo pedido: cumprimente, revise itens e disponibilidade, calcule a entrega, informe o total, explique o pagamento e dê um prazo realista. O atendimento não precisa parecer automático; uma estrutura flexível apenas evita esquecimentos. Atribua um estado interno —novo, confirmado, em preparo, pronto, entregue ou cancelado— para que nenhuma conversa desapareça na caixa de entrada.",
+            "Atualize o catálogo quando preços, horários ou estoque mudarem. Registre as dúvidas recorrentes e melhore a descrição correspondente. Observe quais produtos são comprados juntos, quais recebem atenção sem gerar pedidos e por que existem cancelamentos. Esses sinais podem orientar kits, fotos ou condições, mas evite conclusões com poucos casos. Analise um período completo e altere um elemento por vez para descobrir se o fluxo realmente melhorou."
+          ],
+          "bullets": [
+            "Sequência flexível para confirmar pedidos",
+            "Um estado claro para cada conversa",
+            "Catálogo alinhado à operação real",
+            "Revisão periódica de dúvidas e cancelamentos"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Preciso de uma conta do WhatsApp Business?",
+          "answer": "Ela não é obrigatória para abrir um link de pedido, mas uma conta voltada ao negócio pode ajudar a separar conversas e usar recursos de atendimento disponíveis na sua região. De qualquer forma, use um número que você acompanha, complete os dados comerciais e proteja o acesso ao aparelho."
+        },
+        {
+          "question": "O pedido está confirmado assim que a mensagem é enviada?",
+          "answer": "Não necessariamente. A mensagem comunica a intenção do cliente. Confirme disponibilidade, entrega, total final e pagamento antes de assumir o compromisso. Explique essa etapa na loja para que o envio não seja interpretado como aceitação automática."
+        },
+        {
+          "question": "Quantos produtos devo publicar no lançamento?",
+          "answer": "Publique aquilo que consegue manter atualizado e entregar com consistência. Para muitos pequenos negócios, uma seleção focada facilita fotos, descrições e operação. Amplie depois de compreender as dúvidas, os prazos e as combinações de compra mais comuns."
+        }
+      ],
+      "answer": "Uma loja pequena pode começar com catálogo enxuto, informações completas e um fluxo que facilita a conversa sem retirar o atendimento humano.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-create-first-store",
+          "label": "Guia do MiniTiendAI revisado com o fluxo do produto"
+        }
+      ]
+    }
+  },
+  "reviewedAt": "2026-09-05",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "product-catalog-conversion",
+    "collect-payments-whatsapp"
+  ],
+  "starter": {
+    "topic": "create-store",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  }
+}

@@ -1,0 +1,69 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSuperAdmin() {
+      return request.auth != null &&
+        ('admin' in request.auth.token) &&
+        request.auth.token.admin == true;
+    }
+
+    function canReadStore(storeId) {
+      return firestore.exists(/databases/(default)/documents/stores/$(storeId)) && (
+        isSuperAdmin() ||
+        (request.auth != null &&
+          firestore.get(/databases/(default)/documents/stores/$(storeId)).data.userId == request.auth.uid) ||
+        (
+          ('publicationStatus' in firestore.get(/databases/(default)/documents/stores/$(storeId)).data) &&
+          firestore.get(/databases/(default)/documents/stores/$(storeId)).data.publicationStatus == 'published'
+        ) ||
+        (
+          !('publicationStatus' in firestore.get(/databases/(default)/documents/stores/$(storeId)).data) && (
+            (
+              ('deployed' in firestore.get(/databases/(default)/documents/stores/$(storeId)).data) &&
+              firestore.get(/databases/(default)/documents/stores/$(storeId)).data.deployed == true
+            ) ||
+            (
+              ('published' in firestore.get(/databases/(default)/documents/stores/$(storeId)).data) &&
+              firestore.get(/databases/(default)/documents/stores/$(storeId)).data.published == true
+            )
+          )
+        )
+      );
+    }
+
+    // Deny files that do not belong to an explicitly authorized namespace.
+    match /{allPaths=**} {
+      allow read: if false;
+    }
+
+    // Raster-image allowlist only: SVG executes script in storefront/product
+    // contexts and must never enter the bucket (audit B3). Objects are
+    // immutable — every client upload targets a fresh timestamped path and
+    // replacement is delete + create, so overwrites are denied outright.
+    match /stores/{storeId}/{allPaths=**} {
+      allow read: if canReadStore(storeId);
+      allow create: if request.auth != null
+        && request.resource.size < 5 * 1024 * 1024
+        && request.resource.contentType in ['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/gif']
+        && resource == null
+        && firestore.exists(/databases/(default)/documents/stores/$(storeId))
+        && firestore.get(/databases/(default)/documents/stores/$(storeId)).data.userId == request.auth.uid;
+      allow update: if false;
+      allow delete: if request.auth != null
+        && firestore.exists(/databases/(default)/documents/stores/$(storeId))
+        && firestore.get(/databases/(default)/documents/stores/$(storeId)).data.userId == request.auth.uid;
+    }
+
+    // Allow authenticated users to upload images to their own directory
+    match /users/{userId}/{allPaths=**} {
+      allow read: if request.auth != null &&
+        (request.auth.uid == userId || isSuperAdmin());
+      allow create: if request.auth != null && request.auth.uid == userId
+        && request.resource.size < 5 * 1024 * 1024
+        && request.resource.contentType in ['image/jpeg', 'image/png', 'image/webp', 'image/avif', 'image/gif']
+        && resource == null;
+      allow update: if false;
+      allow delete: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}

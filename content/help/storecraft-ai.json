@@ -1,0 +1,29 @@
+{
+  "id": "storecraft-ai",
+  "category": "getting-started",
+  "updatedAt": "2026-08-31",
+  "destination": "ai-assistant",
+  "translations": {
+    "es": {
+      "title": "Usar StoreCraft AI para generar un borrador",
+      "summary": "StoreCraft AI propone contenido inicial para una tienda; tú revisas y confirmas el resultado.",
+      "body": ["StoreCraft AI es la herramienta de generación de tiendas, distinta del Asistente de ayuda. Sus límites y disponibilidad dependen del acceso mostrado en tu cuenta. Verifica nombres, precios, imágenes y descripciones antes de guardar o publicar."],
+      "steps": ["Abre StoreCraft AI en el dashboard.", "Describe el negocio con datos claros y evita incluir información sensible.", "Revisa la propuesta completa.", "Edita cualquier dato incorrecto antes de aceptar el borrador."],
+      "keywords": ["StoreCraft AI", "generar tienda", "inteligencia artificial", "borrador", "límites de IA"]
+    },
+    "en": {
+      "title": "Use StoreCraft AI to generate a draft",
+      "summary": "StoreCraft AI proposes initial store content; you review and confirm the result.",
+      "body": ["StoreCraft AI is the store-generation tool, separate from the help Assistant. Its limits and availability depend on the access shown in your account. Verify names, prices, images, and descriptions before saving or publishing."],
+      "steps": ["Open StoreCraft AI in the dashboard.", "Describe the business clearly and avoid including sensitive information.", "Review the complete proposal.", "Edit incorrect data before accepting the draft."],
+      "keywords": ["StoreCraft AI", "generate store", "artificial intelligence", "draft", "AI limits"]
+    },
+    "pt": {
+      "title": "Use o StoreCraft AI para gerar um rascunho",
+      "summary": "O StoreCraft AI propõe conteúdo inicial para a loja; você revisa e confirma o resultado.",
+      "body": ["O StoreCraft AI é a ferramenta de geração de lojas, separada do Assistente de ajuda. Limites e disponibilidade dependem do acesso exibido em sua conta. Verifique nomes, preços, imagens e descrições antes de salvar ou publicar."],
+      "steps": ["Abra o StoreCraft AI no painel.", "Descreva o negócio com clareza e evite informações sensíveis.", "Revise a proposta completa.", "Edite dados incorretos antes de aceitar o rascunho."],
+      "keywords": ["StoreCraft AI", "gerar loja", "inteligência artificial", "rascunho", "limites de IA"]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "products-categories",
+  "category": "catalog",
+  "updatedAt": "2026-08-31",
+  "destination": "products",
+  "translations": {
+    "es": {
+      "title": "Administrar productos y categorías",
+      "summary": "Mantén un catálogo claro con productos completos y categorías útiles para tus clientes.",
+      "body": ["Cada producto pertenece a la tienda seleccionada. Revisa nombre, precio, disponibilidad, imagen y categoría; evita publicar información que no puedas cumplir."],
+      "steps": ["Selecciona la tienda correcta.", "Crea primero las categorías necesarias.", "Agrega o edita cada producto y asígnalo a una categoría.", "Guarda y revisa el resultado en la vista previa."],
+      "keywords": ["productos", "categorías", "catálogo", "precio", "inventario"]
+    },
+    "en": {
+      "title": "Manage products and categories",
+      "summary": "Keep a clear catalog with complete products and useful categories for customers.",
+      "body": ["Each product belongs to the selected store. Review its name, price, availability, image, and category; do not publish information you cannot honor."],
+      "steps": ["Select the correct store.", "Create the needed categories first.", "Add or edit each product and assign it to a category.", "Save and review the result in preview."],
+      "keywords": ["products", "categories", "catalog", "price", "inventory"]
+    },
+    "pt": {
+      "title": "Gerencie produtos e categorias",
+      "summary": "Mantenha um catálogo claro com produtos completos e categorias úteis para os clientes.",
+      "body": ["Cada produto pertence à loja selecionada. Revise nome, preço, disponibilidade, imagem e categoria; não publique informações que você não possa cumprir."],
+      "steps": ["Selecione a loja correta.", "Crie primeiro as categorias necessárias.", "Adicione ou edite cada produto e atribua uma categoria.", "Salve e revise o resultado na prévia."],
+      "keywords": ["produtos", "categorias", "catálogo", "preço", "estoque"]
+    }
+  }
+}

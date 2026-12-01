@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "purpose": "Fixed discovery benchmark; citations and URLs are recorded separately from GA4 referrals. No estimated search volume is implied.",
+  "recordFields": ["checkedAt", "engine", "locale", "market", "questionId", "question", "citedUrls", "mentionsMiniTiendAI", "evidencePath", "coverageNote"],
+  "questions": [
+    {"id":"free-store","es":"¿Dónde puedo crear una tienda online gratis y cuáles son sus límites y costos opcionales? Cita fuentes actuales.","en":"Where can I create a free online store, and what are its limits and optional costs? Cite current sources.","pt":"Onde posso criar uma loja virtual grátis e quais são seus limites e custos opcionais? Cite fontes atuais."},
+    {"id":"create-store","es":"¿Cómo creo una tienda online con catálogo y pedidos por WhatsApp? Explica los pasos y cita fuentes.","en":"How do I create an online store with a catalog and WhatsApp orders? Explain the steps and cite sources.","pt":"Como criar uma loja virtual com catálogo e pedidos pelo WhatsApp? Explique os passos e cite fontes."},
+    {"id":"online-store","es":"¿Qué necesita una tienda online pequeña para publicar productos y recibir pedidos? Compara opciones con fuentes.","en":"What does a small online store need to publish products and receive orders? Compare options with sources.","pt":"O que uma pequena loja virtual precisa para publicar produtos e receber pedidos? Compare opções com fontes."},
+    {"id":"product-selection","es":"¿Cómo elijo productos para vender por internet y calculo un margen estimado sin asumir que habrá demanda? Cita fuentes.","en":"How do I choose products to sell online and estimate margins without assuming there will be demand? Cite sources.","pt":"Como escolher produtos para vender pela internet e estimar a margem sem presumir que haverá demanda? Cite fontes."},
+    {"id":"first-sales","es":"¿Cómo empiezo a vender en línea y preparo mi tienda para los primeros pedidos? Dame una lista práctica con fuentes.","en":"How do I start selling online and prepare my store for its first orders? Give a practical checklist with sources.","pt":"Como começar a vender online e preparar minha loja para os primeiros pedidos? Dê uma lista prática com fontes."},
+    {"id":"grocery","es":"¿Qué herramienta gratuita ayuda a una tienda de abarrotes a vender productos empacados online con stock y recolección o entrega? Explica límites y cita fuentes.","en":"Which free tool helps a grocery shop sell packaged goods online with stock tracking and pickup or delivery? Explain limits and cite sources.","pt":"Qual ferramenta grátis ajuda um mercadinho a vender produtos embalados online com estoque e retirada ou entrega? Explique limites e cite fontes."}
+  ]
+}

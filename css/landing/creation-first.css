@@ -1,0 +1,1677 @@
+/* Focused acquisition surface for /, /en/, and /pt/. */
+
+body.landing-page {
+  background:
+    radial-gradient(circle at 8% 6%, color-mix(in srgb, var(--primary-color) 9%, transparent), transparent 28rem),
+    var(--bg-muted);
+  color: var(--text-color);
+  font-family: 'Outfit', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  margin: 0;
+  overflow-x: clip;
+}
+
+body.landing-page [hidden] {
+  display: none !important;
+}
+
+body.landing-page a,
+body.landing-page button,
+body.landing-page summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.landing-page :is(a, button, summary):focus-visible {
+  outline: 3px solid var(--landing-primary-text);
+  outline-offset: 4px;
+}
+
+body.landing-page .skip-link {
+  background: var(--primary-color);
+  border-radius: 0 0 var(--radius-md) 0;
+  color: #fff;
+  font-weight: 700;
+  left: 0;
+  padding: var(--space-3) var(--space-5);
+  position: fixed;
+  top: 0;
+  transform: translateY(-120%);
+  transition: transform 160ms ease;
+  z-index: 10000;
+}
+
+body.landing-page .skip-link:focus {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+  transform: translateY(0);
+}
+
+.landing-shell {
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 0 clamp(var(--space-4), 3vw, var(--space-8)) var(--space-8);
+}
+
+body.landing-page .header {
+  background: color-mix(in srgb, var(--bg-surface) 92%, transparent);
+  border: 1px solid color-mix(in srgb, var(--border-color) 82%, transparent);
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+  margin: 0 calc(-1 * clamp(var(--space-2), 1vw, var(--space-4)));
+  padding: var(--space-3) clamp(var(--space-3), 2vw, var(--space-5));
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+@supports (backdrop-filter: blur(16px)) {
+  body.landing-page .header {
+    backdrop-filter: blur(16px) saturate(150%);
+  }
+}
+
+body.landing-page .header-main {
+  align-items: center;
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: auto minmax(260px, 1fr) auto;
+}
+
+body.landing-page .landing-logo,
+body.landing-page .footer .logo {
+  color: var(--text-color);
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  min-height: 44px;
+  min-width: max-content;
+  align-items: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+body.landing-page .logo-red {
+  color: var(--primary-color);
+}
+
+/* The trademark mark is decorative: smaller, raised and un-kerned so it
+   stops crowding the wordmark's tight display tracking. */
+body.landing-page .logo-tm {
+  font-size: 0.45em;
+  letter-spacing: normal;
+  line-height: 1;
+  margin-left: 0.14em;
+  vertical-align: 1.6em;
+}
+
+.landing-nav {
+  align-items: center;
+  display: flex;
+  gap: clamp(var(--space-3), 2vw, var(--space-6));
+  /* Desktop: links hug the logo side and the aside pushes against the theme
+     toggle, so the middle column has no dead gap before the language pill. */
+  justify-content: space-between;
+}
+
+.landing-nav-links {
+  align-items: center;
+  display: flex;
+  gap: clamp(var(--space-3), 2vw, var(--space-6));
+  justify-content: center;
+}
+
+.landing-nav-aside {
+  align-items: center;
+  border-left: 1px solid var(--border-color);
+  display: flex;
+  gap: clamp(var(--space-3), 2vw, var(--space-5));
+  margin-left: clamp(var(--space-2), 1.5vw, var(--space-4));
+  padding-left: clamp(var(--space-3), 2vw, var(--space-5));
+}
+
+.landing-nav a,
+body.landing-page .footer nav a {
+  color: var(--text-light);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.landing-nav a {
+  align-items: center;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  min-height: 44px;
+  padding: 0 var(--space-2);
+}
+
+.landing-nav a:hover,
+.landing-nav a:focus-visible,
+body.landing-page .footer nav a:hover,
+body.landing-page .footer nav a:focus-visible {
+  color: var(--primary-color);
+}
+
+.landing-nav-toggle {
+  align-items: center;
+  background: var(--bg-muted);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-color);
+  cursor: pointer;
+  display: none;
+  font-size: 1rem;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+body.landing-page .header-top-right,
+body.landing-page .language-switcher {
+  align-items: center;
+  display: flex;
+}
+
+body.landing-page .header-top-right {
+  gap: var(--space-2);
+  justify-content: flex-end;
+}
+
+body.landing-page .language-switcher {
+  background: var(--bg-muted);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  gap: 2px;
+  padding: 2px;
+}
+
+body.landing-page .lang-btn,
+body.landing-page .dark-mode-toggle {
+  align-items: center;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  font-family: inherit;
+  font-size: var(--text-xs);
+  font-weight: 800;
+  height: 44px;
+  justify-content: center;
+  min-width: 44px;
+}
+
+body.landing-page .lang-btn {
+  color: var(--text-light);
+  padding: 0 var(--space-2);
+  text-decoration: none;
+}
+
+body.landing-page .lang-btn.active,
+body.landing-page .lang-btn[aria-current='page'] {
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-xs);
+  color: var(--landing-primary-text);
+}
+
+body.landing-page .dark-mode-toggle {
+  /* Outline idiom: reads as a single icon control next to the filled
+     language segment, instead of a fourth near-identical pill. */
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+body.landing-page .btn.header-login {
+  /* Header controls share one height and radius family: 44px tiles with the
+     language segment and the theme toggle (44px touch contract). The extra
+     class out-ranks the landing's generic 48px .btn height. */
+  border-radius: var(--radius-md);
+  min-height: 44px;
+  padding-block: 0;
+  white-space: nowrap;
+}
+
+body.landing-page .main-content {
+  display: grid;
+  gap: clamp(var(--space-12), 7vw, 6.5rem);
+  padding-top: clamp(var(--space-7), 4vw, var(--space-10));
+}
+
+body.landing-page .hero {
+  align-items: center;
+  display: grid;
+  gap: clamp(var(--space-8), 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 1.02fr) minmax(360px, 0.98fr);
+  min-height: min(690px, calc(100vh - 105px));
+  padding: clamp(var(--space-5), 4vw, var(--space-10)) 0;
+}
+
+.hero-content {
+  max-width: 760px;
+  min-width: 0;
+}
+
+body.landing-page .hero-badge,
+body.landing-page .section-kicker,
+.proof-type {
+  color: var(--landing-primary-text);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+body.landing-page .hero-badge {
+  align-items: center;
+  background: color-mix(in srgb, var(--primary-color) 9%, var(--bg-surface));
+  border: 1px solid color-mix(in srgb, var(--primary-color) 24%, var(--border-color));
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  gap: var(--space-2);
+  letter-spacing: 0.04em;
+  margin: 0 0 var(--space-5);
+  padding: var(--space-2) var(--space-4);
+  text-transform: none;
+}
+
+body.landing-page .hero-badge i {
+  color: var(--ai-accent);
+}
+
+body.landing-page .hero-title {
+  color: var(--text-color);
+  font-size: clamp(2rem, 5.4vw, 4.5rem);
+  font-weight: 800;
+  /* Three-line display size needs air: 1.02/-0.055em collided ascenders and
+     descenders across the es/en/pt line breaks. */
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  margin: 0;
+  max-width: 13ch;
+  text-wrap: balance;
+}
+
+body.landing-page .hero-description {
+  color: var(--text-light);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  line-height: 1.62;
+  margin: var(--space-5) 0 0;
+  max-width: 63ch;
+}
+
+body.landing-page .hero-actions,
+body.landing-page .cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+body.landing-page .btn {
+  align-items: center;
+  border-radius: var(--radius-lg);
+  display: inline-flex;
+  gap: var(--space-2);
+  justify-content: center;
+  min-height: 48px;
+  text-decoration: none;
+}
+
+body.landing-page .btn-primary {
+  background: var(--primary-gradient);
+  border-color: var(--primary-color);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--primary-color) 25%, transparent);
+  color: var(--text-on-dark);
+}
+
+body.landing-page .btn-primary:hover {
+  background: linear-gradient(135deg, var(--primary-color), color-mix(in srgb, var(--primary-dark) 88%, #000));
+  border-color: var(--primary-dark);
+}
+
+body.landing-page .btn-outline {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+body.landing-page .btn-outline:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+body.landing-page .button-link {
+  background: transparent;
+  border: 0;
+  color: var(--primary-color);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 0 var(--space-1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Small red-on-dark text links fail contrast (#d32f2f ≈ 3:1). The branded
+   fills stay red; text-level interactions switch to the light ink token,
+   which the landing theme already darkens to #fca5a5 in dark mode. */
+[data-theme="dark"] body.landing-page .button-link,
+[data-theme="dark"] body.landing-page .landing-nav a:hover,
+[data-theme="dark"] body.landing-page .landing-nav a:focus-visible,
+[data-theme="dark"] body.landing-page .footer nav a:hover,
+[data-theme="dark"] body.landing-page .footer nav a:focus-visible,
+[data-theme="dark"] body.landing-page .btn-outline:hover,
+[data-theme="dark"] body.landing-page .btn-outline:focus-visible {
+  color: var(--landing-primary-text);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.landing-page .button-link,
+  :root:not([data-theme="light"]) body.landing-page .landing-nav a:hover,
+  :root:not([data-theme="light"]) body.landing-page .landing-nav a:focus-visible,
+  :root:not([data-theme="light"]) body.landing-page .footer nav a:hover,
+  :root:not([data-theme="light"]) body.landing-page .footer nav a:focus-visible,
+  :root:not([data-theme="light"]) body.landing-page .btn-outline:hover,
+  :root:not([data-theme="light"]) body.landing-page .btn-outline:focus-visible {
+    color: var(--landing-primary-text);
+  }
+}
+
+.hero-reassurance,
+.cta-guarantee {
+  align-items: center;
+  color: var(--text-light);
+  display: flex;
+  font-size: var(--text-sm);
+  gap: var(--space-2);
+  margin: var(--space-4) 0 0;
+}
+
+/* The trust line wraps instead of near-truncating at 390px; balance keeps
+   both wrapped lines even. */
+.hero-reassurance {
+  flex-wrap: wrap;
+}
+
+.hero-reassurance span {
+  text-wrap: balance;
+}
+
+.hero-reassurance i,
+.cta-guarantee i {
+  color: var(--success-color);
+}
+
+.hero-login-hint {
+  align-items: center;
+  color: var(--text-light);
+  display: flex;
+  font-size: var(--text-sm);
+  gap: var(--space-1);
+  margin: var(--space-2) 0 0;
+}
+
+.landing-runtime-status {
+  align-items: center;
+  background: color-mix(in srgb, var(--primary-color) 8%, var(--bg-surface));
+  border: 1px solid color-mix(in srgb, var(--primary-color) 20%, var(--border-color));
+  border-radius: var(--radius-md);
+  color: var(--text-color);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: var(--text-sm);
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+
+.landing-runtime-status [data-runtime-message] {
+  flex: 1 1 16rem;
+  overflow-wrap: anywhere;
+}
+
+[data-post-auth-intent][aria-busy="true"] {
+  cursor: progress;
+}
+
+[data-post-auth-intent][aria-busy="true"] i {
+  animation: landing-creator-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes landing-creator-pulse {
+  to { opacity: 0.35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-post-auth-intent][aria-busy="true"] i { animation: none; }
+}
+
+.hero-visual {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: clamp(var(--radius-xl), 3vw, 2rem);
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.16);
+  overflow: hidden;
+  padding: clamp(var(--space-2), 1vw, var(--space-3));
+  position: relative;
+  transform: rotate(1deg);
+}
+
+.hero-visual img,
+.proof-panel img {
+  aspect-ratio: 3 / 2;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  object-position: top;
+  width: 100%;
+}
+
+.hero-visual img {
+  border-radius: calc(var(--radius-xl) - var(--space-1));
+}
+
+.hero-visual-caption {
+  align-items: center;
+  background: color-mix(in srgb, var(--bg-surface) 94%, transparent);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  bottom: var(--space-5);
+  box-shadow: var(--shadow-md);
+  color: var(--text-color);
+  display: flex;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  gap: var(--space-2);
+  left: 50%;
+  margin: 0;
+  max-width: calc(100% - var(--space-8));
+  padding: var(--space-2) var(--space-4);
+  position: absolute;
+  transform: translateX(-50%);
+  text-align: center;
+  width: max-content;
+  line-height: 1.5;
+}
+
+.proof-dot {
+  background: var(--success-color);
+  border-radius: 50%;
+  height: 8px;
+  width: 8px;
+  flex-shrink: 0;
+}
+
+.landing-section {
+  scroll-margin-top: calc(var(--landing-header-height, 76px) + var(--space-4));
+}
+
+.section-header {
+  margin: 0 auto var(--space-7);
+  max-width: 760px;
+  text-align: center;
+}
+
+body.landing-page .section-kicker {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+}
+
+.section-header h2,
+.free-offer h2,
+.cta-section h2 {
+  color: var(--text-color);
+  font-size: clamp(1.75rem, 3.4vw, 3rem);
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  margin: 0 auto;
+  max-width: 24ch;
+  text-wrap: balance;
+}
+
+.section-header > p,
+.free-offer-copy > p,
+.cta-content > p:not(.section-kicker):not(.cta-guarantee) {
+  color: var(--text-light);
+  line-height: 1.65;
+  margin: var(--space-3) auto 0;
+  max-width: 65ch;
+}
+
+.demo-proof {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 2rem;
+  box-shadow: var(--shadow-sm);
+  padding: clamp(var(--space-6), 5vw, var(--space-10));
+}
+
+.proof-tabs {
+  background: var(--bg-muted);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  display: grid;
+  gap: var(--space-1);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 auto var(--space-6);
+  max-width: 460px;
+  padding: var(--space-1);
+}
+
+.proof-tabs button {
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-full);
+  color: var(--text-light);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  min-height: 48px;
+  padding: 0 var(--space-4);
+}
+
+.proof-tabs button[aria-selected='true'] {
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--landing-primary-text);
+}
+
+.proof-panel {
+  align-items: center;
+  display: grid;
+  gap: clamp(var(--space-6), 5vw, var(--space-10));
+  grid-template-columns: minmax(0, 1.25fr) minmax(260px, 0.75fr);
+}
+
+.proof-panel picture {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 16px 42px rgba(15, 23, 42, 0.13);
+  display: block;
+  overflow: hidden;
+}
+
+.proof-panel-copy h3 {
+  color: var(--text-color);
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  margin: var(--space-2) 0;
+}
+
+.proof-panel-copy > p:not(.proof-type) {
+  color: var(--text-light);
+  line-height: 1.65;
+  margin: 0 0 var(--space-5);
+}
+
+.creation-steps-section {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--primary-color) 7%, var(--bg-surface)), color-mix(in srgb, var(--ai-accent) 7%, var(--bg-surface)));
+  border: 1px solid var(--border-color);
+  border-radius: 2rem;
+  padding: clamp(var(--space-6), 5vw, var(--space-10));
+}
+
+.creation-steps-grid,
+body.landing-page .features-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.creation-steps-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+body.landing-page .features-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.creation-step-card,
+body.landing-page .feature-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xs);
+  margin: 0;
+  padding: clamp(var(--space-5), 3vw, var(--space-7));
+}
+
+.creation-step-card > span,
+body.landing-page .feature-icon {
+  align-items: center;
+  border-radius: var(--radius-lg);
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  margin-bottom: var(--space-4);
+  width: 44px;
+}
+
+.creation-step-card > span {
+  background: var(--primary-gradient);
+  color: #fff;
+  font-weight: 800;
+}
+
+body.landing-page .feature-icon {
+  background: color-mix(in srgb, var(--ai-accent) 10%, var(--bg-muted));
+  color: var(--ai-accent);
+  font-size: 1.1rem;
+}
+
+body.landing-page .feature-icon--whatsapp {
+  background: color-mix(in srgb, var(--landing-whatsapp) 10%, var(--bg-muted));
+  color: var(--landing-whatsapp-text);
+}
+
+.creation-step-card h3,
+body.landing-page .feature-card h3 {
+  color: var(--text-color);
+  font-size: var(--text-xl);
+  margin: 0 0 var(--space-2);
+}
+
+.creation-step-card p,
+body.landing-page .feature-card p {
+  color: var(--text-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Capabilities read as a spec strip above hairlines, not as a third round of
+   cards: the page already boxes the demos, the steps, the pricing, and the
+   final CTA. */
+body.landing-page .feature-card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  border-radius: 0;
+  box-shadow: none;
+  padding: var(--space-5) 0 0;
+}
+
+.free-offer {
+  align-items: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-left: 5px solid var(--primary-color);
+  border-radius: var(--radius-xl);
+  display: grid;
+  gap: clamp(var(--space-7), 5vw, var(--space-12));
+  grid-template-columns: minmax(0, 1fr);
+  padding: clamp(var(--space-6), 5vw, var(--space-10));
+}
+
+.hostinger-affiliate-section {
+  padding-block: 0;
+}
+
+.hostinger-affiliate-card {
+  align-items: center;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--primary-color) 7%, var(--bg-surface)), var(--bg-surface));
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: clamp(var(--space-5), 4vw, var(--space-8));
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.62fr);
+  padding: clamp(var(--space-5), 4vw, var(--space-8));
+}
+
+.hostinger-affiliate-card__copy,
+.hostinger-affiliate-card__action {
+  min-width: 0;
+}
+
+.hostinger-affiliate-card__eyebrow {
+  color: var(--primary-color);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0 0 var(--space-2);
+  text-transform: uppercase;
+}
+
+.hostinger-affiliate-card h2 {
+  color: var(--text-color);
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  margin: 0 0 var(--space-3);
+}
+
+.hostinger-affiliate-card__copy > p:last-child,
+.hostinger-affiliate-card__disclosure {
+  color: var(--text-light);
+  line-height: 1.55;
+}
+
+.hostinger-affiliate-card__copy > p:last-child {
+  margin: 0;
+}
+
+.hostinger-affiliate-card__action {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.hostinger-affiliate-card__action .btn {
+  min-height: 44px;
+  text-align: center;
+}
+
+.hostinger-affiliate-card__disclosure {
+  font-size: var(--text-xs);
+  margin: 0;
+}
+
+.landing-faq {
+  margin: 0 auto;
+  max-width: 980px;
+  width: 100%;
+}
+
+.landing-faq-list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.landing-faq-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 0 var(--space-5);
+}
+
+.landing-faq-item summary {
+  color: var(--text-color);
+  cursor: pointer;
+  font-size: var(--text-lg);
+  font-weight: 800;
+  list-style: none;
+  min-height: 60px;
+  padding: var(--space-5) var(--space-9) var(--space-5) 0;
+  position: relative;
+}
+
+.landing-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.landing-faq-item summary::after {
+  color: var(--primary-color);
+  content: '+';
+  font-size: 1.5rem;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.landing-faq-item[open] summary::after {
+  content: '−';
+}
+
+.landing-faq-item p {
+  color: var(--text-light);
+  line-height: 1.65;
+  margin: 0;
+  padding: 0 0 var(--space-5);
+}
+
+.cta-section {
+  background:
+    radial-gradient(circle at 88% 10%, color-mix(in srgb, var(--ai-accent) 14%, transparent), transparent 19rem),
+    linear-gradient(135deg, color-mix(in srgb, var(--primary-color) 12%, var(--bg-surface)), var(--bg-surface));
+  border: 1px solid color-mix(in srgb, var(--primary-color) 24%, var(--border-color));
+  border-radius: 2rem;
+  color: var(--text-color);
+  padding: clamp(var(--space-8), 7vw, 5rem) clamp(var(--space-6), 6vw, 4rem);
+  text-align: center;
+}
+
+.cta-content {
+  margin: 0 auto;
+  max-width: 820px;
+}
+
+.cta-section .cta-actions {
+  justify-content: center;
+}
+
+.cta-section .btn-primary {
+  background: var(--primary-gradient);
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+.cta-section .btn-outline {
+  background: var(--bg-surface);
+  border-color: var(--border-color);
+  color: var(--text-color);
+}
+
+.cta-section .cta-guarantee {
+  justify-content: center;
+}
+
+body.landing-page .footer {
+  border-top: 1px solid var(--border-color);
+  margin-top: clamp(var(--space-12), 7vw, 6.5rem);
+  padding: var(--space-8) 0 var(--space-3);
+}
+
+body.landing-page .footer-content {
+  align-items: start;
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: minmax(240px, 1.4fr) repeat(2, minmax(160px, 0.7fr));
+}
+
+.footer-brand p {
+  color: var(--text-light);
+  line-height: 1.6;
+  margin: var(--space-3) 0 0;
+  max-width: 42ch;
+}
+
+body.landing-page .footer nav {
+  display: grid;
+  gap: var(--space-1);
+}
+
+body.landing-page .footer nav a {
+  align-items: center;
+  display: inline-flex;
+  min-height: 44px;
+  width: fit-content;
+}
+
+body.landing-page .footer-consent-link {
+  color: inherit;
+  font: inherit;
+  justify-self: start;
+  padding: 0;
+  text-align: left;
+}
+
+body.landing-page .footer-bottom {
+  border-top: 1px solid var(--border-color);
+  color: var(--text-light);
+  display: flex;
+  font-size: var(--text-sm);
+  gap: var(--space-4);
+  justify-content: space-between;
+  margin-top: var(--space-7);
+  padding-top: var(--space-5);
+}
+
+/* Consent prompt: compact by default so the hero stays reachable while the
+   choice is pending. Full disclosure is one tap away and always shown on
+   wide viewports, where the banner sits beside — not over — the copy. */
+body.landing-page .shared-analytics-consent {
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.45rem 0.6rem;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  gap: 0.3rem var(--space-6);
+}
+
+.landing-consent-copy {
+  min-width: 0;
+}
+
+body.landing-page .shared-analytics-consent h2 {
+  display: inline;
+  font-size: var(--text-sm);
+  line-height: 1.2;
+  margin: 0;
+}
+
+body.landing-page .shared-analytics-consent p {
+  margin: 0.3rem 0 0;
+  line-height: 1.4;
+}
+
+body.landing-page .shared-analytics-consent .landing-consent-toggle {
+  background: transparent;
+  border: 0;
+  /* The banner surface is always light (see analytics-consent.css); the link
+     reads as the same ink family as the privacy link instead of competing
+     with the hero's red CTA while the choice is pending. */
+  color: #1d4ed8;
+  cursor: pointer;
+  font: inherit;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  margin: 0 0 0 var(--space-2);
+  min-height: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  vertical-align: baseline;
+}
+
+/* The accept action stays the visually stronger choice without adding a
+   second red surface to the hero viewport. */
+body.landing-page .landing-consent-actions .btn-primary {
+  background: #0f172a;
+  border-color: #0f172a;
+  box-shadow: none;
+  color: #fff;
+}
+
+body.landing-page .landing-consent-actions .btn-primary:hover,
+body.landing-page .landing-consent-actions .btn-primary:focus-visible {
+  background: #1e293b;
+  border-color: #1e293b;
+}
+
+/* Collapsed on narrow viewports until the visitor asks for the details. */
+.landing-consent:not(.is-open) .landing-consent-disclosure {
+  display: none;
+}
+
+.landing-consent-actions {
+  display: grid;
+  gap: 0.3rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+body.landing-page .landing-consent-actions .btn {
+  min-width: 0;
+  margin: 0;
+  min-height: 44px;
+  padding: 0.4rem 0.5rem;
+  font-size: var(--text-sm);
+  line-height: 1.25;
+}
+
+/* On wide viewports the disclosure and both choices fit side by side, so the
+   banner covers far less of the hero conversion area. */
+@media (min-width: 768px) {
+  body.landing-page .shared-analytics-consent {
+    align-items: center;
+    column-gap: var(--space-5);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    font-size: 0.8125rem;
+    padding: 0.6rem 0.9rem;
+  }
+
+  body.landing-page .shared-analytics-consent h2 {
+    display: block;
+    font-size: 0.9rem;
+    margin: 0 0 0.25rem;
+  }
+
+  body.landing-page .shared-analytics-consent p {
+    margin: 0.15rem 0 0.2rem;
+    line-height: 1.4;
+  }
+
+  .landing-consent-toggle {
+    display: none;
+  }
+
+
+  .landing-consent:not(.is-open) .landing-consent-disclosure {
+    display: block;
+  }
+
+  body.landing-page .landing-consent-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: center;
+    gap: 0.4rem;
+  }
+
+  body.landing-page .landing-consent-actions .btn {
+    min-height: 44px;
+    padding: 0.5rem 0.7rem;
+  }
+}
+
+/* Rotated phones and other short viewports get the compact presentation too:
+   the fold is scarce, so the disclosure collapses behind the toggle. */
+@media (max-height: 500px) {
+  body.landing-page .shared-analytics-consent {
+    padding: 0.55rem 0.75rem;
+  }
+
+  body.landing-page .shared-analytics-consent h2 {
+    display: inline;
+    font-size: var(--text-sm);
+    margin: 0;
+  }
+
+  .landing-consent-toggle {
+    display: inline;
+  }
+
+  .landing-consent:not(.is-open) .landing-consent-disclosure {
+    display: none;
+  }
+
+  body.landing-page .landing-consent-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.landing-help {
+  bottom: max(var(--space-4), env(safe-area-inset-bottom));
+  position: fixed;
+  right: max(var(--space-4), env(safe-area-inset-right));
+  z-index: 900;
+}
+
+/* While the consent choice is pending, floating UI sits above the banner
+   instead of underneath it (--consent-clearance is banner height + 24px,
+   published by gtag-init). Anchor jumps also stop short of the banner, so a
+   #faq or #demo target never lands hidden behind the pending choice. */
+html:has(body.landing-consent-visible) {
+  scroll-padding-bottom: calc(var(--consent-clearance, 0px) + var(--space-4));
+}
+
+body.landing-consent-visible .landing-help {
+  bottom: calc(max(var(--space-4), env(safe-area-inset-bottom)) + var(--consent-clearance, 0px));
+}
+
+body.landing-consent-visible #mt-toast-container {
+  bottom: calc(80px + env(safe-area-inset-bottom) + var(--consent-clearance, 0px));
+}
+
+body.landing-page #mt-toast-container {
+  bottom: max(var(--space-4), env(safe-area-inset-bottom));
+  left: max(var(--space-4), env(safe-area-inset-left));
+  right: auto;
+  top: auto;
+}
+
+body.landing-page.landing-help-open #mt-toast-container {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+html:not(.js) .proof-tabs {
+  display: none;
+}
+
+.landing-help-toggle {
+  align-items: center;
+  background: var(--primary-gradient);
+  border: 3px solid var(--bg-surface);
+  border-radius: 50%;
+  box-shadow: 0 12px 30px rgba(127, 29, 29, 0.3);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.2rem;
+  height: 56px;
+  justify-content: center;
+  margin-left: auto;
+  width: 56px;
+}
+
+.landing-help-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 20px 54px rgba(15, 23, 42, 0.22);
+  margin-bottom: var(--space-3);
+  max-width: calc(100vw - var(--space-8));
+  max-height: calc(100dvh - 104px - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-6);
+  position: relative;
+  width: 320px;
+}
+
+.landing-help-panel h2 {
+  color: var(--text-color);
+  font-size: var(--text-xl);
+  margin: 0 var(--space-8) var(--space-2) 0;
+}
+
+.landing-help-panel p {
+  color: var(--text-light);
+  line-height: 1.5;
+  margin: 0 0 var(--space-4);
+}
+
+.landing-help-close {
+  align-items: center;
+  background: var(--bg-muted);
+  border: 0;
+  border-radius: 50%;
+  color: var(--text-color);
+  cursor: pointer;
+  display: flex;
+  font-size: 1.3rem;
+  height: 44px;
+  justify-content: center;
+  position: absolute;
+  right: var(--space-2);
+  top: var(--space-2);
+  width: 44px;
+}
+
+.landing-help-panel .btn-whatsapp {
+  background: var(--landing-whatsapp);
+  border-color: var(--landing-whatsapp);
+  color: #fff;
+  width: 100%;
+}
+
+.landing-help-dismiss {
+  display: flex;
+  justify-content: center;
+  margin: var(--space-2) auto 0;
+}
+
+@media (max-width: 1120px) {
+  body.landing-page .header-main {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .landing-nav {
+    gap: var(--space-2);
+  }
+
+  .landing-nav a {
+    font-size: var(--text-xs);
+  }
+
+  body.landing-page .header-login span {
+    display: none;
+  }
+
+  body.landing-page .header-login {
+    min-width: 44px;
+    padding-inline: 0;
+    width: 44px;
+  }
+
+  body.landing-page .features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  body.landing-page .header-main {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+
+  html.js .landing-nav-toggle {
+    display: inline-flex;
+  }
+
+  .landing-nav {
+    align-items: stretch;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    flex-direction: column;
+    gap: 0;
+    left: var(--space-3);
+    padding: var(--space-2);
+    position: absolute;
+    right: var(--space-3);
+    top: calc(100% + var(--space-2));
+  }
+
+  html.js .landing-nav {
+    display: none;
+  }
+
+  html.js .landing-nav.is-open {
+    display: flex;
+  }
+
+  html:not(.js) .landing-nav {
+    box-shadow: none;
+    grid-column: 1 / -1;
+    position: static;
+  }
+
+  .landing-nav-links {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .landing-nav-aside {
+    border-left: 0;
+    border-top: 1px solid var(--border-color);
+    flex-direction: column;
+    gap: var(--space-3);
+    margin: var(--space-2) 0 0;
+    padding: var(--space-3) 0 0;
+  }
+
+  .landing-nav-aside .language-switcher {
+    width: 100%;
+  }
+
+  body.landing-page .landing-nav-aside .header-login {
+    align-self: stretch;
+    justify-content: center;
+    padding-inline: var(--space-4);
+    width: auto;
+  }
+
+  /* The labeled login lives in the navigation panel, not behind an icon. */
+  body.landing-page .landing-nav-aside .header-login span {
+    display: inline;
+  }
+
+  .landing-nav a {
+    font-size: var(--text-sm);
+    padding-inline: var(--space-4);
+  }
+
+  body.landing-page .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  body.landing-page .hero-title {
+    max-width: 15ch;
+  }
+
+  .hero-visual {
+    margin: 0 auto;
+    max-width: 760px;
+    transform: none;
+    width: 100%;
+  }
+
+  .proof-panel,
+  .free-offer,
+  .hostinger-affiliate-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .landing-shell {
+    padding-inline: var(--space-3);
+  }
+
+  body.landing-page .header {
+    margin-inline: calc(-1 * var(--space-1));
+  }
+
+  body.landing-page .header-main {
+    gap: var(--space-2);
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+
+  body.landing-page .hero {
+    gap: var(--space-6);
+    padding-top: var(--space-4);
+  }
+
+  /* Tighter mobile pacing: smaller section gaps and slabs. */
+  body.landing-page .main-content {
+    gap: var(--space-8);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-5);
+  }
+
+  .demo-proof,
+  .creation-steps-section {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .demo-proof .section-header {
+    margin-bottom: var(--space-4);
+  }
+
+  .proof-tabs {
+    margin-bottom: var(--space-4);
+  }
+
+  body.landing-page .footer {
+    margin-top: var(--space-8);
+    padding-top: var(--space-6);
+  }
+
+  body.landing-page .hero-visual {
+    margin-top: var(--space-2);
+  }
+
+  body.landing-page .hero-visual img {
+    /* 3:2 source framed at 4:3 keeps the order summary legible; a 16:9 crop
+       cut the product proof out of the frame on phones. */
+    aspect-ratio: 4 / 3;
+  }
+
+  /* The caption pill sits under the crop instead of over it: at 4:3 the
+     overlay landed on the product proof it is meant to describe. */
+  body.landing-page .hero-visual-caption {
+    margin: var(--space-3) auto 0;
+    max-width: 100%;
+    position: static;
+    transform: none;
+    width: fit-content;
+  }
+
+  /* One alignment for the whole hero stack: full-width CTAs carry their
+     labels from the left, matching the badge, title, trust and login rows. */
+  body.landing-page .hero-actions .btn {
+    justify-content: flex-start;
+  }
+
+  body.landing-page .hero-title {
+    font-size: clamp(2rem, 10.5vw, 3.15rem);
+    max-width: 16ch;
+  }
+
+  body.landing-page .hero-actions,
+  body.landing-page .cta-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  body.landing-page .hero-actions .btn,
+  body.landing-page .cta-actions .btn {
+    width: 100%;
+  }
+
+  .creation-steps-grid,
+  body.landing-page .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .creation-step-card,
+  body.landing-page .feature-card {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    column-gap: var(--space-4);
+    align-content: start;
+  }
+
+  .creation-step-card > span,
+  body.landing-page .feature-icon {
+    grid-row: 1 / 3;
+    margin-bottom: 0;
+  }
+
+  .creation-step-card h3,
+  .creation-step-card p,
+  body.landing-page .feature-card h3,
+  body.landing-page .feature-card p {
+    grid-column: 2;
+    min-width: 0;
+  }
+
+  .proof-panel {
+    gap: var(--space-5);
+  }
+
+  body.landing-page .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  body.landing-page #mt-toast-container {
+    bottom: calc(80px + env(safe-area-inset-bottom));
+    left: max(var(--space-3), env(safe-area-inset-left));
+    right: max(var(--space-3), env(safe-area-inset-right));
+  }
+}
+
+@media (max-width: 390px) {
+  body.landing-page .main-content {
+    gap: var(--space-6);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-5);
+  }
+
+  .creation-steps-grid,
+  body.landing-page .features-grid {
+    gap: var(--space-3);
+  }
+
+  .creation-step-card,
+  body.landing-page .feature-card {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .creation-step-card > span,
+  body.landing-page .feature-icon {
+    margin-bottom: 0;
+  }
+
+  body.landing-page .header {
+    padding-inline: var(--space-2);
+  }
+
+  body.landing-page .landing-logo {
+    font-size: 1.25rem;
+  }
+
+  body.landing-page .header-top-right {
+    gap: var(--space-1);
+  }
+
+  body.landing-page .lang-btn,
+  body.landing-page .dark-mode-toggle {
+    min-width: 44px;
+    width: 44px;
+  }
+
+  body.landing-page .language-switcher {
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+
+  body.landing-page .lang-btn {
+    flex: 1 1 33%;
+    padding-inline: 0;
+  }
+
+  .hero-reassurance {
+    align-items: flex-start;
+  }
+
+  .hero-login-hint {
+    margin-top: 0;
+  }
+
+  .demo-proof,
+  .creation-steps-section,
+  .free-offer,
+  .hostinger-affiliate-card,
+  .cta-section {
+    border-radius: var(--radius-xl);
+    padding-inline: var(--space-4);
+  }
+
+  .demo-proof,
+  .creation-steps-section,
+  .free-offer {
+    padding-block: var(--space-5);
+  }
+
+  .free-offer {
+    gap: var(--space-5);
+  }
+
+  .proof-tabs button {
+    font-size: var(--text-sm);
+    padding-inline: var(--space-2);
+  }
+
+  body.landing-page .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  body.landing-page .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+/* Keep the content usable when a phone is rotated or a laptop is zoomed. */
+@media (max-height: 500px) {
+  body.landing-page .header {
+    position: relative;
+  }
+
+  .landing-section {
+    scroll-margin-top: var(--space-4);
+  }
+
+  .landing-nav {
+    max-height: calc(100dvh - var(--landing-header-height, 76px) - var(--space-4));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* Smallest phones: the first fold must keep both hero CTAs clear of the
+   pending consent banner, so vertical rhythm tightens instead of stacking
+   the secondary CTA under the fold. */
+@media (max-width: 380px) {
+  body.landing-page .header {
+    padding-block: var(--space-2);
+  }
+
+  body.landing-page .main-content {
+    padding-top: var(--space-2);
+  }
+
+  body.landing-page .hero {
+    padding-top: 0;
+  }
+
+  body.landing-page .hero-badge {
+    margin-bottom: var(--space-2);
+    padding: var(--space-1) var(--space-3);
+    font-size: 0.6875rem;
+  }
+
+  body.landing-page .hero-title {
+    font-size: clamp(1.9rem, 10.5vw, 3.15rem);
+  }
+
+  body.landing-page .hero-description {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-top: var(--space-2);
+  }
+
+  body.landing-page .hero-actions {
+    margin-top: var(--space-2);
+  }
+
+  body.landing-page .hero-actions .btn {
+    min-height: 44px;
+    padding-block: 0.5rem;
+  }
+
+  .hero-reassurance,
+  .hero-login-hint {
+    margin-top: var(--space-2);
+  }
+}
+
+@media (max-width: 340px) {
+  body.landing-page .header {
+    padding-block: var(--space-2);
+  }
+
+  body.landing-page .main-content {
+    padding-top: var(--space-3);
+  }
+
+  body.landing-page .hero {
+    padding-top: var(--space-2);
+  }
+
+  body.landing-page .hero-badge {
+    margin-bottom: var(--space-3);
+  }
+
+  body.landing-page .hero-description {
+    line-height: 1.5;
+    margin-top: var(--space-3);
+  }
+
+  body.landing-page .hero-actions {
+    margin-top: var(--space-4);
+  }
+
+  body.landing-page .hero-actions .btn {
+    font-size: 0.95rem;
+    padding-inline: var(--space-3);
+  }
+}
+
+.landing-payment-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-column: 1 / -1; gap: 1rem; width: 100%; }
+.landing-payment-option { min-width: 0; padding: clamp(1.1rem, 3vw, 1.65rem); border: 1px solid var(--border-color, #e2e8f0); border-radius: 16px; background: var(--bg-surface, #fff); }
+.landing-payment-option--integrated { border-width: 2px; }
+.landing-payment-option--premium { border-width: 2px; border-color: var(--primary-color, #667eea); }
+.landing-payment-premium-equivalents { font-size: .8rem !important; margin-top: .5rem !important; }
+.landing-payment-option h3 { margin: 0 0 .8rem; font-size: 1rem; }
+.landing-payment-option strong { display: block; font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.35; }
+.landing-payment-option p { margin: .75rem 0 0; font-size: .9rem; line-height: 1.65; color: var(--text-secondary, #475569); }
+.landing-payment-providers { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.landing-payment-providers li { padding: .35rem .65rem; border: 1px solid var(--border-color, #e2e8f0); border-radius: 7px; font-size: .8rem; font-weight: 700; }
+.landing-payment-availability { grid-column: 1 / -1; margin: 0; color: var(--text-secondary, #475569); font-size: .85rem; line-height: 1.65; }
+.landing-payment-availability span { display: block; margin-top: .25rem; }
+@media (max-width: 680px) {
+  .free-offer { gap: .75rem; }
+  .landing-payment-options { grid-template-columns: 1fr; gap: .75rem; }
+  .landing-payment-option { padding: .75rem; }
+  .landing-payment-option h3 { margin-bottom: .4rem; }
+  .landing-payment-option p { margin-top: .5rem; line-height: 1.5; }
+  .landing-payment-providers { gap: .35rem; margin-top: .5rem; }
+  .landing-payment-providers li { padding: .25rem .35rem; font-size: .75rem; }
+  .landing-payment-availability { line-height: 1.5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.landing-page *,
+  body.landing-page *::before,
+  body.landing-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  body.landing-page .btn,
+  body.landing-page .lang-btn,
+  body.landing-page .landing-nav-toggle,
+  .proof-tabs button,
+  .landing-help-toggle {
+    border: 1px solid ButtonText;
+  }
+
+  .hostinger-affiliate-card {
+    border: 1px solid CanvasText;
+  }
+}

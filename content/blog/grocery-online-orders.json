@@ -1,0 +1,291 @@
+{
+  "id": "grocery-online-orders",
+  "publishedAt": "2026-09-05",
+  "updatedAt": "2026-09-05",
+  "reviewedAt": "2026-09-05",
+  "category": "store-creation",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "worksheet": "margin",
+  "starter": {
+    "topic": "grocery",
+    "templateId": "grocery",
+    "method": "template",
+    "storeType": "store"
+  },
+  "relatedIds": [
+    "online-store-whatsapp",
+    "product-selection"
+  ],
+  "translations": {
+    "es": {
+      "slug": "crear-catalogo-abarrotes-pedidos-whatsapp",
+      "title": "Cómo vender abarrotes por WhatsApp con un catálogo online",
+      "description": "Publica un catálogo de abarrotes en MiniTiendAI: plantilla, CSV, precios, inventario y prueba de pedido. Una guía práctica para vender online desde tu negocio.",
+      "summary": "Lleva una selección de tus anaqueles a un catálogo móvil. Revisa cada producto, publica el enlace y confirma disponibilidad, entrega y pago por WhatsApp.",
+      "cta": "Crear mi tienda de abarrotes",
+      "sections": [
+        {
+          "heading": "Empieza con una selección que puedas mantener",
+          "image": { "src": "/assets/images/guides/grocery-es.png", "alt": "Demostración de abarrotes de MiniTiendAI en español con pedido por WhatsApp y categorías", "width": 1280, "height": 900, "caption": "Interfaz real de la demostración de abarrotes. Sus precios y existencias son ejemplos editables, no datos de un comercio real." },
+          "paragraphs": [
+            "Elige productos con presentación clara, precios conocidos y reposición confiable. Puedes comenzar con bebidas, alimentos empacados y limpieza en categorías separadas. Si vendes por peso o con precio variable, explica cómo confirmarás la cantidad y el total antes de aceptar el pedido; no anuncies un cálculo automático que no tienes configurado."
+          ]
+        },
+        {
+          "heading": "Abre la plantilla de abarrotes",
+          "paragraphs": [
+            "En MiniTiendAI, usa la opción de plantilla de abarrotes para obtener una base editable. También puedes describir tu negocio a StoreCraft AI. Los nombres, fotos, precios y existencias iniciales son ejemplos: reemplázalos por tus datos. Conserva la tienda como borrador mientras la preparas. La demostración permite probar el catálogo sin crear pedidos de clientes reales."
+          ],
+          "links": [
+            {
+              "href": "/store.html?demo=grocery&lang=es",
+              "label": "Explorar la demostración de abarrotes"
+            }
+          ]
+        },
+        {
+          "heading": "Organiza categorías y revisa las fichas",
+          "paragraphs": [
+            "En el dashboard, confirma la tienda seleccionada y abre Categorías. Separa bebidas, despensa y limpieza si coincide con tu oferta. En Productos, verifica nombre, presentación, precio, disponibilidad e imagen. Incluye unidades como botella de 1 litro o paquete de seis, sin prometer formatos inexistentes. Evita usar fotos que muestren más cantidad de la que incluye el precio."
+          ]
+        },
+        {
+          "heading": "Importa una hoja cuando ya tengas catálogo",
+          "paragraphs": [
+            "Abre Importar y consulta el formato CSV que muestra la herramienta. Primero prueba pocas filas y revisa la vista previa; corrige columnas o importes antes de guardar. No mezcles precios con símbolos ambiguos ni asumas que una importación se conecta automáticamente a tu punto de venta. Después de importar, revisa categorías, imágenes y stock en la tienda pública."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-import-products",
+              "label": "Ver la guía de importación CSV"
+            }
+          ]
+        },
+        {
+          "heading": "Explica entrega, recolección y sustituciones",
+          "paragraphs": [
+            "Configura tu WhatsApp comercial y describe zonas, horarios, costo de entrega y opción de recoger. Si un artículo se agota, consulta al cliente antes de sustituirlo. No compartas una dirección privada si atiendes desde casa: usa la información de servicio adecuada para tu negocio. El mensaje de WhatsApp inicia la confirmación; no demuestra pago ni aceptación del pedido."
+          ]
+        },
+        {
+          "heading": "Prueba un pedido completo desde un teléfono",
+          "paragraphs": [
+            "Publica desde Publicar y abre el enlace en otro teléfono sin sesión. Busca un artículo, agrega dos productos, cambia una cantidad y revisa el carrito. Abre WhatsApp y comprueba número, artículos, cantidades y subtotal. Confirma también cómo comunicarás el envío y el total final. Guarda tu enlace o QR solo después de completar esta revisión."
+          ]
+        },
+        {
+          "heading": "Mantén una rutina de stock y seguimiento",
+          "paragraphs": [
+            "Revisa Pedidos en el dashboard y registra su estado real. Comprueba existencias después de ventas en el local o por otros canales: esos movimientos externos no se sincronizan solos. Actualiza precios cuando cambie el proveedor y pausa productos que no puedas entregar. La calculadora inferior ayuda a estimar lo que queda por pedido, sin incluir todos los gastos de tu negocio."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Es un punto de venta para abarrotes?",
+          "answer": "No. MiniTiendAI ofrece catálogo online, inventario y gestión de pedidos. No reemplaza caja registradora, contabilidad, escáner ni balanza."
+        },
+        {
+          "question": "¿Puedo usar mi catálogo existente?",
+          "answer": "Puedes revisar e importar un CSV desde el dashboard. Prueba primero una muestra y verifica precios, categorías y disponibilidad antes de publicar."
+        },
+        {
+          "question": "¿El pedido por WhatsApp ya está confirmado?",
+          "answer": "No necesariamente. Revisa stock, sustituciones, entrega y pago con el cliente y registra el resultado real del pedido."
+        }
+      ],
+      "answer": "Lleva una selección de tus anaqueles a un catálogo móvil. Revisa cada producto, publica el enlace y confirma disponibilidad, entrega y pago por WhatsApp.",
+      "sources": [
+        {
+          "href": "/kb.html#help-publish-share",
+          "label": "Publicar y compartir en MiniTiendAI"
+        },
+        {
+          "href": "/kb.html#help-order-lifecycle",
+          "label": "Estados y seguimiento de pedidos"
+        }
+      ]
+    },
+    "en": {
+      "slug": "grocery-catalog-whatsapp-orders",
+      "title": "How to take grocery orders through WhatsApp with an online catalog",
+      "description": "Publish a MiniTiendAI grocery catalog with a template, CSV import, real prices and stock. Test the full order flow before sharing your link.",
+      "summary": "Turn a selection from your shelves into a mobile catalog. Check every product, publish the link and confirm availability, fulfilment and payment through WhatsApp.",
+      "cta": "Create my grocery store",
+      "sections": [
+        {
+          "heading": "Start with a selection you can maintain",
+          "image": { "src": "/assets/images/guides/grocery-en.png", "alt": "MiniTiendAI grocery demonstration in English showing WhatsApp ordering and categories", "width": 1280, "height": 900, "caption": "Actual interface of the grocery demonstration. Its prices and stock are editable examples, not a real merchant’s data." },
+          "paragraphs": [
+            "Choose products with clear pack sizes, known prices and dependable replenishment. Drinks, packaged foods and household items can start in separate categories. If you sell by weight or at variable prices, explain how quantity and the final total will be confirmed before accepting an order; do not advertise an automatic calculation you have not configured."
+          ]
+        },
+        {
+          "heading": "Open the grocery template",
+          "paragraphs": [
+            "Use MiniTiendAI’s grocery template option to get an editable starting point. You can also describe your business to StoreCraft AI. Initial names, pictures, prices and stock are examples: replace them with your actual information. Keep the store as a draft while preparing it. The demonstration lets you explore the catalog without creating real customer orders."
+          ],
+          "links": [
+            {
+              "href": "/store.html?demo=grocery&lang=en",
+              "label": "Explore the grocery demonstration"
+            }
+          ]
+        },
+        {
+          "heading": "Organize categories and check listings",
+          "paragraphs": [
+            "Confirm the selected store in the dashboard, then open Categories. Separate drinks, pantry and household items if that matches your range. In Products, verify names, pack sizes, prices, availability and pictures. Include units such as a one-litre bottle or six-pack without promising formats you cannot supply. Avoid pictures that show more quantity than the displayed price includes."
+          ]
+        },
+        {
+          "heading": "Import a spreadsheet when you already have a catalog",
+          "paragraphs": [
+            "Open Import and check the CSV format shown by the tool. First try a few rows and review the preview; fix columns or amounts before saving. Do not mix prices with ambiguous symbols or assume importing creates a live connection to your point of sale. Afterwards, review categories, pictures and stock in the public storefront."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-import-products",
+              "label": "See the CSV import guide"
+            }
+          ]
+        },
+        {
+          "heading": "Explain delivery, pickup and substitutions",
+          "paragraphs": [
+            "Set your business WhatsApp number and describe service areas, hours, delivery fees and pickup options. Ask the customer before replacing an unavailable item. If you operate from home, publish appropriate service information rather than an unnecessary private address. A WhatsApp message starts confirmation; it does not prove payment or acceptance of the order."
+          ]
+        },
+        {
+          "heading": "Test a complete order on a phone",
+          "paragraphs": [
+            "Publish from Publish and open the link on another phone while signed out. Find an item, add two products, change a quantity and review the cart. Open WhatsApp and check the number, items, quantities and subtotal. Confirm how you will communicate delivery charges and the final total. Save and share your link or QR code after completing this check."
+          ]
+        },
+        {
+          "heading": "Keep a routine for stock and follow-up",
+          "paragraphs": [
+            "Review Orders in the dashboard and record their actual status. Reconcile stock after sales at your physical store or through other channels: those external movements do not synchronize by themselves. Update prices when supplier costs change and pause items you cannot fulfil. The worksheet below estimates what remains per order, without including every business expense."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is this a grocery point of sale?",
+          "answer": "No. MiniTiendAI provides an online catalog, inventory and order management. It does not replace a cash register, accounting software, barcode scanner or weighing scale."
+        },
+        {
+          "question": "Can I use my existing catalog?",
+          "answer": "You can review and import a CSV in the dashboard. Start with a sample and check prices, categories and availability before publishing."
+        },
+        {
+          "question": "Is a WhatsApp order already confirmed?",
+          "answer": "Not necessarily. Check stock, substitutions, fulfilment and payment with the customer and record the actual order outcome."
+        }
+      ],
+      "answer": "Turn a selection from your shelves into a mobile catalog. Check every product, publish the link and confirm availability, fulfilment and payment through WhatsApp.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-publish-share",
+          "label": "Publish and share in MiniTiendAI"
+        },
+        {
+          "href": "/en/kb.html#help-order-lifecycle",
+          "label": "Order status and tracking"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "catalogo-mercadinho-pedidos-whatsapp",
+      "title": "Como vender pelo WhatsApp com um catálogo de mercadinho online",
+      "description": "Publique um catálogo de mercearia no MiniTiendAI: modelo, CSV, preços, estoque e teste de pedido. Um guia prático para vender online a partir do seu negócio.",
+      "summary": "Leve uma seleção das prateleiras para um catálogo móvel. Confira os produtos, publique o link e confirme disponibilidade, entrega e pagamento pelo WhatsApp.",
+      "cta": "Criar meu mercadinho online",
+      "sections": [
+        {
+          "heading": "Comece com uma seleção que consiga manter",
+          "image": { "src": "/assets/images/guides/grocery-pt.png", "alt": "Demonstração de mercearia do MiniTiendAI em português com pedidos pelo WhatsApp e categorias", "width": 1280, "height": 900, "caption": "Interface real da demonstração de mercearia. Os preços e estoques são exemplos editáveis, não dados de um comércio real." },
+          "paragraphs": [
+            "Escolha produtos com apresentação clara, preços conhecidos e reposição confiável. Você pode começar com bebidas, alimentos embalados e limpeza em categorias separadas. Se vender por peso ou preço variável, explique como confirmará quantidade e total antes de aceitar o pedido; não anuncie um cálculo automático que ainda não configurou."
+          ]
+        },
+        {
+          "heading": "Abra o modelo de mercearia",
+          "paragraphs": [
+            "Use a opção de modelo de mercearia do MiniTiendAI para obter uma base editável. Você também pode descrever o negócio ao StoreCraft AI. Nomes, fotos, preços e estoque iniciais são exemplos: substitua pelos seus dados. Mantenha a loja como rascunho durante a preparação. A demonstração permite explorar o catálogo sem criar pedidos de clientes reais."
+          ],
+          "links": [
+            {
+              "href": "/store.html?demo=grocery&lang=pt",
+              "label": "Explorar a demonstração de mercearia"
+            }
+          ]
+        },
+        {
+          "heading": "Organize categorias e revise as fichas",
+          "paragraphs": [
+            "Confirme a loja selecionada no painel e abra Categorias. Separe bebidas, despensa e limpeza se isso corresponder à sua oferta. Em Produtos, confira nome, apresentação, preço, disponibilidade e imagem. Informe unidades como garrafa de um litro ou pacote com seis, sem prometer formatos que não pode fornecer. Evite fotos que mostrem mais quantidade do que o preço inclui."
+          ]
+        },
+        {
+          "heading": "Importe uma planilha se já tiver catálogo",
+          "paragraphs": [
+            "Abra Importar e confira o formato CSV mostrado pela ferramenta. Primeiro teste poucas linhas e revise a prévia; corrija colunas ou valores antes de salvar. Não misture preços com símbolos ambíguos nem presuma que importar cria uma conexão automática com seu PDV. Depois, confira categorias, imagens e estoque na loja pública."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-import-products",
+              "label": "Ver o guia de importação CSV"
+            }
+          ]
+        },
+        {
+          "heading": "Explique entrega, retirada e substituições",
+          "paragraphs": [
+            "Configure o WhatsApp comercial e descreva áreas atendidas, horários, taxa de entrega e retirada. Consulte o cliente antes de substituir um item esgotado. Se trabalhar de casa, publique informações adequadas de atendimento sem expor um endereço privado desnecessário. A mensagem do WhatsApp inicia a confirmação; não comprova pagamento nem aceitação do pedido."
+          ]
+        },
+        {
+          "heading": "Teste um pedido completo em um celular",
+          "paragraphs": [
+            "Publique em Publicar e abra o link em outro celular sem estar conectado. Encontre um item, adicione dois produtos, altere uma quantidade e revise o carrinho. Abra o WhatsApp e confira número, artigos, quantidades e subtotal. Confirme como comunicará frete e total final. Salve e compartilhe o link ou QR code depois de concluir essa revisão."
+          ]
+        },
+        {
+          "heading": "Mantenha uma rotina de estoque e acompanhamento",
+          "paragraphs": [
+            "Revise Pedidos no painel e registre o status real. Confira estoque depois de vendas no estabelecimento físico ou em outros canais: esses movimentos externos não são sincronizados sozinhos. Atualize preços quando os custos do fornecedor mudarem e pause itens que não consegue entregar. A calculadora abaixo estima quanto sobra por pedido sem incluir todos os gastos do negócio."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "É um ponto de venda para mercadinho?",
+          "answer": "Não. O MiniTiendAI oferece catálogo online, estoque e gestão de pedidos. Não substitui caixa registradora, contabilidade, leitor de código de barras ou balança."
+        },
+        {
+          "question": "Posso aproveitar meu catálogo atual?",
+          "answer": "Você pode revisar e importar um CSV no painel. Teste uma amostra e confira preços, categorias e disponibilidade antes de publicar."
+        },
+        {
+          "question": "Um pedido pelo WhatsApp já está confirmado?",
+          "answer": "Não necessariamente. Confira estoque, substituições, entrega e pagamento com o cliente e registre o resultado real do pedido."
+        }
+      ],
+      "answer": "Leve uma seleção das prateleiras para um catálogo móvel. Confira os produtos, publique o link e confirme disponibilidade, entrega e pagamento pelo WhatsApp.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-publish-share",
+          "label": "Publicar e compartilhar no MiniTiendAI"
+        },
+        {
+          "href": "/pt/kb.html#help-order-lifecycle",
+          "label": "Status e acompanhamento de pedidos"
+        }
+      ]
+    }
+  }
+}

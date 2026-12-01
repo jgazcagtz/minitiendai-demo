@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "generatedFrom": "js/state-machines.js",
+  "machines": {
+    "orderFulfillment": {
+      "field": "orders.status",
+      "states": [
+        "pending",
+        "processing",
+        "completed",
+        "delivered",
+        "cancelled"
+      ],
+      "initial": "pending",
+      "transitions": {
+        "pending": [
+          "processing",
+          "cancelled"
+        ],
+        "processing": [
+          "completed",
+          "cancelled"
+        ],
+        "completed": [],
+        "delivered": [],
+        "cancelled": [
+          "pending"
+        ]
+      },
+      "terminal": [
+        "completed",
+        "delivered"
+      ],
+      "i18nKeys": {
+        "pending": "orders-status-pending",
+        "processing": "orders-status-processing",
+        "completed": "orders-status-completed",
+        "delivered": "orders-status-delivered",
+        "cancelled": "orders-status-cancelled"
+      }
+    },
+    "orderPaymentMirror": {
+      "field": "orders.paymentStatus",
+      "states": [
+        "creating",
+        "creation_retry",
+        "pending",
+        "paid",
+        "partially_refunded",
+        "refund_pending",
+        "refunded",
+        "disputed",
+        "failed",
+        "expired",
+        "unverified"
+      ],
+      "readOnlyForMerchants": true,
+      "note": "'unverified' means manual verification required, never 'not reported'"
+    },
+    "paymentLedger": {
+      "field": "paymentLedger.status",
+      "states": [
+        "creating",
+        "creation_retry",
+        "pending",
+        "paid",
+        "partially_refunded",
+        "refund_pending",
+        "refunded",
+        "disputed",
+        "failed",
+        "expired"
+      ],
+      "owner": "webhook + reconcile cron (api/lib/payment-state.js)",
+      "buyerProcessed": [
+        "paid",
+        "partially_refunded",
+        "refunded",
+        "refund_pending",
+        "disputed"
+      ],
+      "buyerResettable": [
+        "paid",
+        "partially_refunded",
+        "refunded",
+        "failed",
+        "expired",
+        "refund_pending",
+        "disputed"
+      ],
+      "refundable": [
+        "paid",
+        "partially_refunded"
+      ]
+    },
+    "storeLifecycle": {
+      "field": "stores.lifecycleStatus",
+      "states": [
+        "active",
+        "archived",
+        "deleting"
+      ],
+      "declaredIn": "js/store-lifecycle.js",
+      "note": "'deleted' exists only as an API response string; cleanup tombstones live in _store_deletions"
+    },
+    "storePublication": {
+      "field": "stores.publicationStatus",
+      "states": [
+        "draft",
+        "published"
+      ],
+      "declaredIn": "js/store-publication.js",
+      "note": "deployed/published booleans are legacy mirrors; every write mirrors all three via createPublicationUpdate"
+    },
+    "aiWizardSteps": {
+      "field": "wizardState.step (client) / step in api/ai-wizard.js payloads",
+      "domain": [
+        1,
+        4
+      ],
+      "completeType": "generation_complete"
+    }
+  }
+}

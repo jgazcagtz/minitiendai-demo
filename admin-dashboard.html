@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <script src="/js/theme-prepaint.js"></script>
+  <script src="/js/gtag-init.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="MiniTiendAI Admin">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#c81e1e">
+  <meta name="msapplication-TileColor" content="#ff3131">
+  <title>Super Admin Dashboard - MiniTiendAI</title>
+  <meta name="description" content="Super Admin Dashboard para gestionar MiniTiendAI">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmMzEzMSIvPgo8c3ZnIHg9IjgiIHk9IjgiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/js/font-loader.js"></script>
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="stylesheet" href="css/components/buttons.css">
+  <link rel="stylesheet" href="css/components/forms.css">
+  <link rel="stylesheet" href="css/components/cards.css">
+  <link rel="stylesheet" href="css/components/modals.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/loading-screen.css">
+  <link rel="stylesheet" href="css/dashboard/layout.css">
+  <link rel="stylesheet" href="css/dashboard/modals.css">
+  <link rel="stylesheet" href="css/dashboard/dark-mode.css">
+  <link rel="stylesheet" href="css/dashboard/responsive.css">
+  <link rel="stylesheet" href="css/dashboard-premium.css">
+  <link rel="stylesheet" href="css/admin-users.css">
+  <link rel="stylesheet" href="css/admin-dashboard.css">
+  <link rel="stylesheet" href="css/components/toast.css" id="mt-toast-styles">
+  <link rel="stylesheet" href="css/forced-colors.css">
+  <script src="js/darkmode.js"></script>
+  <style>
+    /* Admin Dashboard Specific Styles */
+    .admin-dashboard-page .main-content {
+      min-height: 100vh;
+    }
+
+    .admin-dashboard-page .main-content>.content-section {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: var(--space-8) var(--space-10);
+    }
+
+    .admin-dashboard-page .top-bar-content {
+      gap: var(--space-4);
+    }
+
+    .admin-dashboard-page .menu-toggle,
+    .admin-dashboard-page .close-sidebar {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      background: white;
+      color: #1a202c;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .admin-dashboard-page .menu-toggle {
+      display: none;
+    }
+
+    .admin-dashboard-page .close-sidebar {
+      display: none;
+    }
+
+    .admin-dashboard-page .menu-toggle:hover,
+    .admin-dashboard-page .close-sidebar:hover {
+      border-color: #ff3131;
+      color: #ff3131;
+      box-shadow: 0 4px 12px rgba(255, 49, 49, 0.12);
+    }
+
+    .admin-dashboard-page .sidebar-footer .btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .admin-dashboard-page #user-email {
+      max-width: 32ch;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .admin-badge {
+      background: linear-gradient(135deg, #ff3131, #ff6b6b);
+      color: white;
+      font-size: 0.6rem;
+      padding: 3px 8px;
+      border-radius: 20px;
+      margin-left: 8px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .stat-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      transition: all 0.3s ease;
+      border: 1px solid #f0f0f0;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .stat-card h3 {
+      font-size: 0.9rem;
+      color: #718096;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .stat-value {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #1a202c;
+      letter-spacing: -1px;
+    }
+
+    .stat-card.revenue .stat-value {
+      color: #10b981;
+    }
+
+    .stat-card.users .stat-value {
+      color: #6366f1;
+    }
+
+    .stat-card.stores .stat-value {
+      color: #f59e0b;
+    }
+
+    .stat-card.orders .stat-value {
+      color: #8b5cf6;
+    }
+
+    .stat-trend {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 0.85rem;
+    }
+
+    .stat-trend.up {
+      color: #10b981;
+    }
+
+    .stat-trend.down {
+      color: #ef4444;
+    }
+
+    .data-table {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      border: 1px solid #f0f0f0;
+    }
+
+    .data-table table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 16px 20px;
+      text-align: left;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .data-table th {
+      background: #f8fafc;
+      font-weight: 600;
+      color: #4a5568;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .data-table tr:hover {
+      background: #f8fafc;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .search-box {
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 14px 20px;
+      border: 2px solid #e2e8f0;
+      border-radius: 12px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .search-box input:focus {
+      border-color: #ff3131;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(255, 49, 49, 0.1);
+    }
+
+    .payment-status {
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .status-paid {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .status-unpaid {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .status-completed {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .status-pending {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .status-failed {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .action-btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+
+    .btn-toggle {
+      background: #f0f0f0;
+      color: #4a5568;
+    }
+
+    .btn-toggle:hover {
+      background: #e2e8f0;
+    }
+
+    .btn-edit {
+      background: #e0e7ff;
+      color: #4338ca;
+    }
+
+    .btn-edit:hover {
+      background: #c7d2fe;
+    }
+
+    .btn-delete {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .btn-delete:hover {
+      background: #fecaca;
+    }
+
+    .btn-view {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .btn-view:hover {
+      background: #bfdbfe;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-dropdown {
+      padding: 10px 16px;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      background: white;
+      cursor: pointer;
+    }
+
+    .filter-dropdown:focus {
+      border-color: #ff3131;
+      outline: none;
+    }
+
+    .export-btn {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .export-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+    }
+
+    .refresh-btn {
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .refresh-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+    }
+
+    .user-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff3131, #ff6b6b);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .user-cell {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .user-info-cell {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .user-email {
+      font-weight: 500;
+      color: #1a202c;
+    }
+
+    .user-id {
+      font-size: 0.75rem;
+      color: #a0aec0;
+    }
+
+    .store-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 16px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      margin-right: 6px;
+    }
+
+    .store-badge.store {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+
+    .store-badge.menu {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .activity-log {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+      border: 1px solid #f0f0f0;
+      margin-top: 30px;
+    }
+
+    .activity-log h3 {
+      margin-bottom: 20px;
+      color: #1a202c;
+      font-size: 1.1rem;
+    }
+
+    .activity-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .activity-item:last-child {
+      border-bottom: none;
+    }
+
+    .activity-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+    }
+
+    .activity-icon.user {
+      background: #e0e7ff;
+      color: #4338ca;
+    }
+
+    .activity-icon.payment {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .activity-icon.store {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .activity-content {
+      flex: 1;
+    }
+
+    .activity-title {
+      font-weight: 500;
+      color: #1a202c;
+      margin-bottom: 4px;
+    }
+
+    .activity-time {
+      font-size: 0.85rem;
+      color: #a0aec0;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .pagination-btn {
+      padding: 8px 16px;
+      border: 2px solid #e2e8f0;
+      border-radius: 8px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .pagination-btn:hover:not(:disabled) {
+      border-color: #ff3131;
+      color: #ff3131;
+    }
+
+    .pagination-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .pagination-info {
+      font-size: 0.9rem;
+      color: #718096;
+    }
+
+    .admin-dashboard-page .stat-card,
+    .admin-dashboard-page .data-table,
+    .admin-dashboard-page .activity-log {
+      background: var(--bg-surface);
+      border-color: var(--border-color);
+      color: var(--text-color);
+    }
+
+    .admin-dashboard-page .data-table th {
+      background: var(--bg-muted);
+      color: var(--text-secondary);
+    }
+
+    .admin-dashboard-page .data-table td,
+    .admin-dashboard-page .activity-item {
+      border-color: var(--border-color);
+    }
+
+    .admin-dashboard-page .data-table tr:hover {
+      background: var(--bg-muted);
+    }
+
+    .admin-dashboard-page .stat-card h3,
+    .admin-dashboard-page .activity-log h3,
+    .admin-dashboard-page .activity-content h4 {
+      color: var(--text-color);
+    }
+
+    .admin-dashboard-page .stat-card p,
+    .admin-dashboard-page .activity-content p,
+    .admin-dashboard-page .pagination-info,
+    .admin-dashboard-page small {
+      color: var(--text-secondary);
+    }
+
+    .action-btn,
+    .filter-dropdown,
+    .export-btn,
+    .refresh-btn,
+    .pagination-btn {
+      min-height: var(--control-min-size);
+    }
+
+    [data-theme="dark"] .admin-dashboard-page .menu-toggle,
+    [data-theme="dark"] .admin-dashboard-page .close-sidebar,
+    [data-theme="dark"] .admin-dashboard-page .filter-dropdown,
+    [data-theme="dark"] .admin-dashboard-page .pagination-btn {
+      background: var(--bg-dark-surface);
+      color: var(--text-dark-body);
+      border-color: var(--border-color);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .data-table {
+        overflow-x: auto;
+      }
+
+      .data-table table {
+        min-width: 800px;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .toolbar-actions {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .admin-dashboard-page .main-content>.content-section {
+        padding: var(--space-6) var(--space-5);
+      }
+
+      .admin-dashboard-page .menu-toggle,
+      .admin-dashboard-page .close-sidebar {
+        display: inline-flex;
+      }
+
+      .admin-dashboard-page .top-bar {
+        padding: var(--space-3) var(--space-4);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .admin-dashboard-page .main-content>.content-section {
+        padding: var(--space-5) var(--space-4);
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .toolbar-actions,
+      .toolbar-actions .filter-dropdown,
+      .toolbar-actions .export-btn,
+      .toolbar-actions .refresh-btn {
+        width: 100%;
+      }
+
+      .toolbar-actions .export-btn,
+      .toolbar-actions .refresh-btn {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body class="admin-dashboard-page">
+  <!-- Initial Loading Indicator -->
+  <div id="initial-loading" class="admin-initial-loading" role="status" aria-live="polite"
+    aria-label="Cargando panel de administración">
+    <div class="admin-initial-loading__content">
+      <div class="admin-initial-loading__spinner" aria-hidden="true"></div>
+      <h2 class="admin-initial-loading__title">MiniTiendAI Admin</h2>
+      <p class="admin-initial-loading__message">Cargando panel de administración...</p>
+    </div>
+  </div>
+
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1 class="logo">Mini<span class="logo-red">Tiend</span>AI™ <span class="admin-badge">ADMIN</span></h1>
+        <button class="close-sidebar" id="close-sidebar" aria-label="Cerrar menú lateral">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#overview" class="nav-link active" data-section="overview">
+              <i class="fas fa-chart-line"></i>
+              <span>Resumen</span>
+            </a></li>
+          <li><a href="#users" class="nav-link" data-section="users">
+              <i class="fas fa-users"></i>
+              <span>Usuarios</span>
+            </a></li>
+          <li><a href="#stores" class="nav-link" data-section="stores">
+              <i class="fas fa-store"></i>
+              <span>Tiendas</span>
+            </a></li>
+          <li><a href="#orders" class="nav-link" data-section="orders">
+              <i class="fas fa-shopping-cart"></i>
+              <span>Pedidos</span>
+            </a></li>
+          <li><a href="#payments" class="nav-link" data-section="payments">
+              <i class="fas fa-credit-card"></i>
+              <span>Pagos</span>
+            </a></li>
+          <li><a href="#analytics" class="nav-link" data-section="analytics">
+              <i class="fas fa-chart-pie"></i>
+              <span>Analíticas</span>
+            </a></li>
+          <li><a href="#leads" class="nav-link" data-section="leads">
+              <i class="fas fa-user-tie"></i>
+              <span>Leads</span>
+              <span class="leads-badge admin-count-badge admin-count-badge--success" id="leads-badge">0</span>
+            </a></li>
+          <li><a href="#support" class="nav-link" data-section="support">
+              <i class="fas fa-headset"></i>
+              <span>Soporte</span>
+              <span class="support-badge admin-count-badge admin-count-badge--danger" id="support-badge">0</span>
+            </a></li>
+          <li><a href="#settings" class="nav-link" data-section="settings">
+              <i class="fas fa-cog"></i>
+              <span>Configuración</span>
+            </a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-outline" id="logout-btn">
+          <i class="fas fa-sign-out-alt"></i>
+          <span>Cerrar Sesión</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú lateral">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+        <div class="top-bar-content">
+          <h2>Super Admin Dashboard</h2>
+          <div class="user-info">
+            <span id="user-email"></span>
+          </div>
+          <button class="dark-mode-toggle" title="Modo Oscuro" aria-label="Switch to dark mode">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Overview Section -->
+      <div id="overview-section" class="content-section active">
+        <div class="section-header">
+          <h2>Resumen General</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card users">
+            <h3><i class="fas fa-users"></i> Total Usuarios</h3>
+            <div class="stat-value" id="total-users">0</div>
+            <div class="stat-trend up" id="users-trend">
+              <i class="fas fa-arrow-up"></i>
+              <span>+0 esta semana</span>
+            </div>
+          </div>
+          <div class="stat-card stores">
+            <h3><i class="fas fa-store"></i> Total Tiendas</h3>
+            <div class="stat-value" id="total-stores">0</div>
+            <div class="stat-trend up" id="stores-trend">
+              <i class="fas fa-arrow-up"></i>
+              <span>+0 esta semana</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <h3><i class="fas fa-box"></i> Total Productos</h3>
+            <div class="stat-value" id="total-products">0</div>
+          </div>
+          <div class="stat-card orders">
+            <h3><i class="fas fa-shopping-cart"></i> Total Pedidos</h3>
+            <div class="stat-value" id="total-orders">0</div>
+          </div>
+          <div class="stat-card revenue">
+            <h3><i class="fas fa-dollar-sign"></i> Ingresos Totales</h3>
+            <div class="stat-value" id="total-revenue">$0</div>
+          </div>
+          <div class="stat-card">
+            <h3><i class="fas fa-credit-card"></i> Pagos Activos</h3>
+            <div class="stat-value" id="total-payments">0</div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="activity-log">
+          <h3><i class="fas fa-history"></i> Actividad Reciente</h3>
+          <div id="recent-activity">
+            <p class="admin-state-message">Cargando actividad...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Users Section -->
+      <div id="users-section" class="content-section">
+        <div class="section-header">
+          <h2>Gestión de Usuarios</h2>
+        </div>
+        <div class="toolbar">
+          <div class="search-box toolbar-search">
+            <input type="text" id="user-search" placeholder="Buscar usuarios por email...">
+          </div>
+          <div class="toolbar-actions">
+            <select class="filter-dropdown" id="user-filter">
+              <option value="all">Todos los usuarios</option>
+              <option value="paid">Con acceso a pagos</option>
+              <option value="free">Sin acceso a pagos</option>
+              <option value="ai">Usaron IA</option>
+            </select>
+            <button class="export-btn" data-action="exportUsers">
+              <i class="fas fa-download"></i>
+              Exportar CSV
+            </button>
+            <button class="refresh-btn" data-action="loadAllUsers">
+              <i class="fas fa-sync-alt"></i>
+              Actualizar
+            </button>
+          </div>
+        </div>
+        <div class="data-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Usuario</th>
+                <th>Fecha de Registro</th>
+                <th>Estado de Pago</th>
+                <th>IA</th>
+                <th>Tiendas</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="users-table-body">
+              <tr>
+                <td colspan="6" class="admin-table-state">Cargando usuarios...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- Users "Load More" button is rendered dynamically by renderUsersLoadMoreButton() -->
+      </div>
+
+      <!-- Stores Section -->
+      <div id="stores-section" class="content-section">
+        <div class="section-header">
+          <h2>Gestión de Tiendas</h2>
+        </div>
+        <div class="toolbar">
+          <div class="search-box toolbar-search">
+            <input type="text" id="store-search" placeholder="Buscar tiendas por nombre...">
+          </div>
+          <div class="toolbar-actions">
+            <select class="filter-dropdown" id="store-filter">
+              <option value="all">Todas las tiendas</option>
+              <option value="store">Tiendas en Línea</option>
+              <option value="menu">Menús Digitales</option>
+              <option value="deployed">Publicadas</option>
+            </select>
+            <button class="export-btn" data-action="exportStores">
+              <i class="fas fa-download"></i>
+              Exportar CSV
+            </button>
+            <button class="refresh-btn" data-action="loadAllStores">
+              <i class="fas fa-sync-alt"></i>
+              Actualizar
+            </button>
+          </div>
+        </div>
+        <div class="data-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Tienda</th>
+                <th>Tipo</th>
+                <th>Propietario</th>
+                <th>Productos</th>
+                <th>Fecha de Creación</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="stores-table-body">
+              <tr>
+                <td colspan="6" class="admin-table-state">Cargando tiendas...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Orders Section -->
+      <div id="orders-section" class="content-section">
+        <div class="section-header">
+          <h2>Gestión de Pedidos</h2>
+        </div>
+        <div class="toolbar">
+          <div class="search-box toolbar-search">
+            <input type="text" id="order-search" placeholder="Buscar pedidos por ID o cliente...">
+          </div>
+          <div class="toolbar-actions">
+            <select class="filter-dropdown" id="order-filter">
+              <option value="all">Todos los pedidos</option>
+              <option value="pending">Pendientes</option>
+              <option value="processing">En proceso</option>
+              <option value="completed">Completados</option>
+              <option value="cancelled">Cancelados</option>
+            </select>
+            <button class="export-btn" data-action="exportOrders">
+              <i class="fas fa-download"></i>
+              Exportar CSV
+            </button>
+            <button class="refresh-btn" data-action="loadAllOrders">
+              <i class="fas fa-sync-alt"></i>
+              Actualizar
+            </button>
+          </div>
+        </div>
+        <div class="data-table">
+          <table>
+            <thead>
+              <tr>
+                <th>ID Pedido</th>
+                <th>Cliente</th>
+                <th>Tienda</th>
+                <th>Total</th>
+                <th>Estado</th>
+                <th>Fecha</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="orders-table-body">
+              <tr>
+                <td colspan="7" class="admin-table-state">Cargando pedidos...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Payments Section -->
+      <div id="payments-section" class="content-section">
+        <div class="section-header">
+          <h2>Gestión de Pagos</h2>
+        </div>
+        <div class="toolbar">
+          <div class="search-box toolbar-search">
+            <input type="text" id="payment-search" placeholder="Buscar pagos por ID o usuario...">
+          </div>
+          <div class="toolbar-actions">
+            <select class="filter-dropdown" id="payment-filter">
+              <option value="all">Todos los pagos</option>
+              <option value="completed">Completados</option>
+              <option value="pending">Pendientes</option>
+              <option value="failed">Fallidos</option>
+            </select>
+            <button class="export-btn" data-action="exportPayments">
+              <i class="fas fa-download"></i>
+              Exportar CSV
+            </button>
+            <button class="refresh-btn" data-action="loadAllPayments">
+              <i class="fas fa-sync-alt"></i>
+              Actualizar
+            </button>
+          </div>
+        </div>
+        <div class="data-table">
+          <table>
+            <thead>
+              <tr>
+                <th>ID de Pago</th>
+                <th>Usuario</th>
+                <th>Monto</th>
+                <th>Tipo</th>
+                <th>Estado</th>
+                <th>Fecha</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="payments-table-body">
+              <tr>
+                <td colspan="7" class="admin-table-state">Cargando pagos...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Analytics Section -->
+      <div id="analytics-section" class="content-section">
+        <div class="section-header">
+          <h2>Analíticas</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>Tasa de Conversión</h3>
+            <div class="stat-value" id="conversion-rate">0%</div>
+            <p class="admin-helper-text">Usuarios que crearon tienda</p>
+          </div>
+          <div class="stat-card">
+            <h3>Registros Nuevos (7d)</h3>
+            <div class="stat-value" id="new-registrations">0</div>
+          </div>
+          <div class="stat-card">
+            <h3>Tiendas Publicadas</h3>
+            <div class="stat-value" id="deployed-stores">0</div>
+          </div>
+          <div class="stat-card">
+            <h3>Uso de IA</h3>
+            <div class="stat-value" id="ai-usage">0%</div>
+            <p class="admin-helper-text">Usuarios que usaron StoreCraft AI</p>
+          </div>
+          <div class="stat-card">
+            <h3>Fallos de Notificaciones (7d)</h3>
+            <div class="stat-value" id="notification-failures">0</div>
+            <p class="admin-helper-text" id="notification-failures-detail">Sin fallos registrados</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leads Section -->
+      <div id="leads-section" class="content-section">
+        <div class="section-header">
+          <h2>Leads de Ventas</h2>
+        </div>
+        <div class="toolbar">
+          <div class="search-box toolbar-search">
+            <input type="text" id="leads-search" placeholder="Buscar leads por nombre o email...">
+          </div>
+          <div class="toolbar-actions">
+            <select class="filter-dropdown" id="leads-filter">
+              <option value="all">Todos los leads</option>
+              <option value="new">Nuevos</option>
+              <option value="contacted">Contactados</option>
+              <option value="qualified">Calificados</option>
+              <option value="converted">Convertidos</option>
+              <option value="lost">Perdidos</option>
+            </select>
+            <button class="refresh-btn" data-action="loadLeads">
+              <i class="fas fa-sync-alt"></i>
+              Actualizar
+            </button>
+          </div>
+        </div>
+        <div class="data-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Estado</th>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Interés</th>
+                <th>Tipo Negocio</th>
+                <th>Fecha</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="leads-table-body">
+              <tr>
+                <td colspan="7" class="admin-table-state">Cargando leads...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Support Messages Section -->
+      <div id="support-section" class="content-section">
+        <div class="section-header">
+          <h2>Mensajes de Soporte</h2>
+        </div>
+        <div class="toolbar">
+          <div class="search-box toolbar-search">
+            <input type="text" id="support-search" placeholder="Buscar mensajes por email o asunto...">
+          </div>
+          <div class="toolbar-actions">
+            <select class="filter-dropdown" id="support-filter">
+              <option value="all">Todos los mensajes</option>
+              <option value="new">Nuevos</option>
+              <option value="read">Leídos</option>
+              <option value="replied">Respondidos</option>
+              <option value="closed">Cerrados</option>
+            </select>
+            <button class="refresh-btn" data-action="loadSupportMessages">
+              <i class="fas fa-sync-alt"></i>
+              Actualizar
+            </button>
+          </div>
+        </div>
+        <div class="data-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Estado</th>
+                <th>Email</th>
+                <th>Asunto</th>
+                <th>Mensaje</th>
+                <th>Fecha</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="support-table-body">
+              <tr>
+                <td colspan="6" class="admin-table-state">Cargando mensajes...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Settings Section -->
+      <div id="settings-section" class="content-section">
+        <div class="section-header">
+          <h2>Configuración del Sistema</h2>
+        </div>
+        <div class="admin-settings-card">
+          <h3 class="admin-settings-title">Notificaciones por Email</h3>
+          <div class="form-group admin-settings-group">
+            <label for="admin-email" class="admin-settings-label">Email del Administrador</label>
+            <input type="email" id="admin-email" value="" placeholder="admin@example.com" class="admin-settings-input">
+            <small class="admin-settings-hint">Recibe notificaciones cuando nuevos usuarios se registren</small>
+          </div>
+          <div class="form-group admin-settings-group">
+            <label class="admin-settings-check">
+              <input type="checkbox" id="email-new-users" checked class="admin-settings-checkbox">
+              <span>Notificar nuevos registros de usuarios</span>
+            </label>
+          </div>
+          <div class="form-group admin-settings-group">
+            <label class="admin-settings-check">
+              <input type="checkbox" id="email-new-payments" checked class="admin-settings-checkbox">
+              <span>Notificar nuevos pagos completados</span>
+            </label>
+          </div>
+          <button class="btn btn-primary" data-action="saveAdminSettings">
+            <i class="fas fa-save"></i>
+            Guardar Configuración
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/debug.js"></script>
+  <script src="js/error-handler.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" crossorigin="anonymous"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" crossorigin="anonymous"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js" crossorigin="anonymous"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/data-actions.js"></script>
+  <script src="js/app-routing.js"></script>
+  <script src="js/modal-helpers.js"></script>
+  <script src="js/firestore-helpers.js"></script>
+  <script src="js/firebase.js"></script>
+  <script src="js/state-machines.js"></script>
+  <script src="js/store-publication.js"></script>
+  <script src="js/admin-dashboard.js"></script>
+  <script src="js/admin-users.js"></script>
+  <script src="js/admin-support-leads.js"></script>
+  <script src="js/toast.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+{
+  "id": "support",
+  "category": "support",
+  "updatedAt": "2026-08-31",
+  "destination": "support",
+  "translations": {
+    "es": {
+      "title": "Contactar a soporte con información útil",
+      "summary": "Usa el formulario del dashboard y envía tú mismo una solicitud con contexto suficiente y sin secretos.",
+      "body": ["El Asistente puede preparar un borrador, pero no envía solicitudes por ti. El envío requiere tu acción explícita. WhatsApp y Telegram siguen disponibles como canales secundarios cuando aparecen en Soporte."],
+      "steps": ["Abre Soporte en el dashboard.", "Elige el tema más cercano al problema.", "Describe qué intentabas hacer, la sección y el mensaje exacto.", "Revisa que no incluyas secretos ni datos innecesarios y presiona Enviar."],
+      "keywords": ["soporte", "contactar", "formulario", "WhatsApp", "Telegram", "ayuda humana"]
+    },
+    "en": {
+      "title": "Contact support with useful information",
+      "summary": "Use the dashboard form and personally send a request with enough context and no secrets.",
+      "body": ["The Assistant can prepare a draft but does not submit requests for you. Submission requires your explicit action. WhatsApp and Telegram remain secondary channels when shown in Support."],
+      "steps": ["Open Support in the dashboard.", "Choose the topic closest to the issue.", "Describe what you were trying to do, the section, and the exact message.", "Check that no secrets or unnecessary data are included and press Send."],
+      "keywords": ["support", "contact", "form", "WhatsApp", "Telegram", "human help"]
+    },
+    "pt": {
+      "title": "Contate o suporte com informações úteis",
+      "summary": "Use o formulário do painel e envie pessoalmente uma solicitação com contexto suficiente e sem segredos.",
+      "body": ["O Assistente pode preparar um rascunho, mas não envia solicitações por você. O envio exige sua ação explícita. WhatsApp e Telegram continuam como canais secundários quando exibidos em Suporte."],
+      "steps": ["Abra Suporte no painel.", "Escolha o tema mais próximo do problema.", "Descreva o que tentava fazer, a seção e a mensagem exata.", "Confirme que não incluiu segredos nem dados desnecessários e pressione Enviar."],
+      "keywords": ["suporte", "contato", "formulário", "WhatsApp", "Telegram", "ajuda humana"]
+    }
+  }
+}

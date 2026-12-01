@@ -1,0 +1,24 @@
+.shared-analytics-consent{position:fixed;z-index:10050;inset:auto 1rem 1rem;margin:auto;max-width:42rem;padding:1rem 1.25rem;border:1px solid #64748b;border-radius:1rem;background:#fff;color:#172033;box-shadow:0 8px 35px #0003;font:1rem/1.5 system-ui,sans-serif}.shared-analytics-consent[hidden]{display:none}.shared-analytics-consent h2{font-size:1.1rem;margin:0 0 .5rem}.shared-analytics-consent p{margin:.25rem 0 .75rem}.shared-analytics-consent button,.shared-analytics-preferences{font:inherit;cursor:pointer;min-height:44px;padding:.6rem .9rem;border-radius:.5rem;border:1px solid #64748b;background:#fff;color:#172033}.shared-analytics-consent button{margin:.25rem .5rem .25rem 0}.shared-analytics-consent button:focus-visible,.shared-analytics-preferences:focus-visible{outline:3px solid #2563eb;outline-offset:3px}.shared-analytics-preferences{display:block;margin:1rem auto;font-size:.8rem}
+/* gtag-init measures the rendered banner and publishes its height plus
+   clearance as --consent-clearance on <body>, so every page can scroll its
+   content fully clear of the banner. The rem fallbacks cover a failed or
+   missing measurement. */
+.landing-consent-visible{padding-bottom:var(--consent-clearance,10rem)}@media(max-width:420px){.shared-analytics-consent{inset:auto .5rem .5rem}.landing-consent-visible{padding-bottom:var(--consent-clearance,9rem)}}
+/* Dark-theme globals must not bleed light text onto this always-light panel;
+   doubled selectors beat the [data-theme="dark"] element rules on specificity. */
+.shared-analytics-consent h2,
+[data-theme="dark"] .shared-analytics-consent h2{color:#172033}
+.shared-analytics-consent p,
+[data-theme="dark"] .shared-analytics-consent p{color:#172033}
+.shared-analytics-consent a,
+[data-theme="dark"] .shared-analytics-consent a{color:#1d4ed8}
+.shared-analytics-consent button,
+.shared-analytics-preferences,
+[data-theme="dark"] .shared-analytics-consent button,
+[data-theme="dark"] .shared-analytics-preferences{color:#172033;background:#fff}
+/* WCAG 1.4.1: a link inside text must be distinguishable by more than color. */
+.shared-analytics-consent a,
+[data-theme="dark"] .shared-analytics-consent a{text-decoration:underline;text-underline-offset:2px}
+/* Background consent controls must not cover the active dialog. The existing
+   choice remains untouched and the banner returns as soon as the dialog closes. */
+body.modal-open .shared-analytics-consent{visibility:hidden;pointer-events:none}

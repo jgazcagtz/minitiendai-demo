@@ -1,0 +1,29 @@
+{
+  "id": "troubleshooting",
+  "category": "support",
+  "updatedAt": "2026-08-31",
+  "destination": "support",
+  "translations": {
+    "es": {
+      "title": "Resolver problemas de carga, guardado o publicación",
+      "summary": "Identifica la tienda, conserva el mensaje de error y prueba pasos seguros antes de contactar a soporte.",
+      "body": ["No repitas muchas veces una acción que pueda crear duplicados. Nunca compartas contraseñas, credenciales, datos completos de clientes ni archivos privados en una solicitud de ayuda."],
+      "steps": ["Confirma tu conexión, sesión y tienda seleccionada.", "Recarga una vez y repite solo la acción necesaria.", "Anota la hora, sección y texto exacto del error; toma una captura sin datos sensibles.", "Si continúa, abre Soporte y adjunta únicamente la información necesaria."],
+      "keywords": ["error", "no carga", "no guarda", "no publica", "solución de problemas", "soporte"]
+    },
+    "en": {
+      "title": "Troubleshoot loading, saving, or publishing",
+      "summary": "Identify the store, preserve the error message, and try safe steps before contacting support.",
+      "body": ["Do not repeat an action many times when it could create duplicates. Never share passwords, credentials, complete customer data, or private files in a help request."],
+      "steps": ["Confirm your connection, session, and selected store.", "Reload once and repeat only the necessary action.", "Note the time, section, and exact error text; take a screenshot without sensitive data.", "If it continues, open Support and include only the necessary information."],
+      "keywords": ["error", "not loading", "not saving", "not publishing", "troubleshooting", "support"]
+    },
+    "pt": {
+      "title": "Resolva problemas de carregamento, salvamento ou publicação",
+      "summary": "Identifique a loja, preserve a mensagem de erro e tente passos seguros antes de contatar o suporte.",
+      "body": ["Não repita muitas vezes uma ação que possa criar duplicados. Nunca compartilhe senhas, credenciais, dados completos de clientes ou arquivos privados em um pedido de ajuda."],
+      "steps": ["Confirme conexão, sessão e loja selecionada.", "Recarregue uma vez e repita apenas a ação necessária.", "Anote horário, seção e texto exato do erro; faça uma captura sem dados sensíveis.", "Se continuar, abra Suporte e inclua somente as informações necessárias."],
+      "keywords": ["erro", "não carrega", "não salva", "não publica", "solução de problemas", "suporte"]
+    }
+  }
+}

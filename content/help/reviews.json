@@ -1,0 +1,29 @@
+{
+  "id": "reviews",
+  "category": "growth",
+  "updatedAt": "2026-08-31",
+  "destination": "reviews",
+  "translations": {
+    "es": {
+      "title": "Moderar y responder reseñas",
+      "summary": "Revisa las reseñas de la tienda seleccionada y modera con criterios consistentes.",
+      "body": ["No publiques datos personales en una respuesta. Conserva críticas legítimas, elimina solo contenido que incumpla tus reglas y evita incentivos que condicionen una opinión positiva."],
+      "steps": ["Selecciona la tienda y abre Reseñas.", "Lee el contenido y confirma a qué experiencia se refiere.", "Aplica la acción de moderación disponible con un criterio consistente.", "Si respondes por otro canal, protege los datos del cliente."],
+      "keywords": ["reseñas", "opiniones", "moderación", "clientes", "reputación"]
+    },
+    "en": {
+      "title": "Moderate and respond to reviews",
+      "summary": "Review feedback for the selected store and moderate it consistently.",
+      "body": ["Do not publish personal data in a response. Keep legitimate criticism, remove only content that breaks your rules, and avoid incentives conditioned on a positive opinion."],
+      "steps": ["Select the store and open Reviews.", "Read the content and confirm which experience it concerns.", "Apply the available moderation action consistently.", "If you respond through another channel, protect customer data."],
+      "keywords": ["reviews", "feedback", "moderation", "customers", "reputation"]
+    },
+    "pt": {
+      "title": "Modere e responda avaliações",
+      "summary": "Revise avaliações da loja selecionada e modere com critérios consistentes.",
+      "body": ["Não publique dados pessoais em uma resposta. Mantenha críticas legítimas, remova apenas conteúdo que viole suas regras e evite incentivos condicionados a uma opinião positiva."],
+      "steps": ["Selecione a loja e abra Avaliações.", "Leia o conteúdo e confirme a qual experiência se refere.", "Aplique a ação de moderação disponível com consistência.", "Se responder por outro canal, proteja os dados do cliente."],
+      "keywords": ["avaliações", "opiniões", "moderação", "clientes", "reputação"]
+    }
+  }
+}

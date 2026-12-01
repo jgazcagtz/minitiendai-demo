@@ -1,0 +1,455 @@
+{
+  "id": "buen-fin-2026-prep-checklist",
+  "publishedAt": "2026-10-18",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "ecommerce-best-practices",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "buen-fin-2026-guide",
+    "first-online-sales"
+  ],
+  "starter": {
+    "topic": "first-sales",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "guia-buen-fin-2026-tienda-online",
+      "title": "Buen Fin 2026: guía para preparar tu tienda online",
+      "description": "Checklist con fechas para preparar tu tienda antes del Buen Fin 2026 (13 al 17 de noviembre): inventario, ofertas, pedidos por WhatsApp y entregas.",
+      "summary": "El Buen Fin 2026 se celebra del viernes 13 al martes 17 de noviembre, y una tienda pequeña se prepara en cuatro semanas: inventario y ofertas en octubre, catálogo publicado la primera semana de noviembre, ensayo del pedido completo antes del arranque y operación diaria durante los cinco días. Esta guía ordena cada semana con entregables concretos.",
+      "cta": "Publicar mi catálogo antes del Buen Fin",
+      "sections": [
+        {
+          "heading": "Fechas del Buen Fin 2026 y calendario de preparación",
+          "paragraphs": [
+            "El Buen Fin 2026 se celebra del viernes 13 al martes 17 de noviembre: cinco días oficiales. El lunes 16 es día inhábil en México por el Aniversario de la Revolución, así que el ánimo de compra se estira unos días más. El registro de comercios en la plataforma oficial del evento es gratuito, abre el 8 de septiembre y cierra el 12 de noviembre; inscribirte te permite aparecer en el listado oficial y que tus ventas con medios electrónicos entren al sorteo del SAT. Sin registro también puedes hacer ofertas, pero no figuras en los directorios del evento.",
+            "Para tu tienda, la fecha que más importa es la de publicación: lo que subas en la primera semana de noviembre es lo que los buscadores alcanzan a indexar y lo que tus clientes guardan antes del viernes 13. Este checklist divide las cuatro semanas previas en bloques con entregables concretos; si llegas tarde, recorta la semana 1, pero no recortes el ensayo."
+          ],
+          "bullets": [
+            "Semana del 20 al 26 de octubre: inventario contado y ofertas elegidas",
+            "Semana del 27 de octubre al 2 de noviembre: ofertas con margen calculado y catálogo fotografiado",
+            "Semana del 3 al 9 de noviembre: catálogo publicado y contactos avisados",
+            "Del 10 al 12 de noviembre: ensayo del pedido completo y respuestas preparadas",
+            "Del 13 al 17 de noviembre: operación diaria del Buen Fin"
+          ]
+        },
+        {
+          "heading": "Semana del 20 al 26 de octubre: inventario y números",
+          "paragraphs": [
+            "Empieza contando lo que tienes, no lo que crees tener. Recorre tu existencias producto por producto y sepáralas en tres grupos: lo que entra en oferta (rotación lenta o liquidación), lo que se queda a precio normal con algo extra (envío, muestra, segunda pieza a mitad de precio) y lo que no entra a promoción porque el margen no da. Con esa separación hecha, calcula el margen real de cada oferta: precio de oferta menos costo, empaque, entrega y comisión. Si la resta sale negativa, no es oferta, es pérdida."
+          ],
+          "bullets": [
+            "Conteo físico de existencias, no estimado de memoria",
+            "Definir un máximo de piezas por oferta: las que puedes reponer o entregar sin ahogarte",
+            "Apartar el inventario de las ofertas para que no se venda a precio normal antes del evento",
+            "Marcar los productos de rotación lenta que conviene liquidar aunque el margen quede corto"
+          ]
+        },
+        {
+          "heading": "Semana del 27 de octubre al 2 de noviembre: ofertas y catálogo",
+          "paragraphs": [
+            "Con los números de la semana anterior, define la estructura de cada oferta y arma el catálogo. Las ofertas con estructura rinden más que el descuento plano: segunda pieza a mitad de precio, paquetes por presupuesto o envío gratis a partir de cierto monto. Cada producto en oferta necesita foto real, descripción con talla o color cuando aplique, precio anterior visible y precio Buen Fin; el precio anterior debe ser el real, porque inflarlo antes del descuento puede traer sanciones de PROFECO y rompe la confianza de tu clientela de siempre."
+          ],
+          "bullets": [
+            "Entre 10 y 20 productos en oferta: más ofertas diluyen la atención y complican el inventario",
+            "Foto con fondo limpio y buena luz, tomada con el teléfono, sin banners sobre la imagen",
+            "Precio anterior y precio de oferta visibles en la misma tarjeta del producto",
+            "Descripción corta que responda las tres dudas típicas: qué incluye, cómo se entrega, cómo se paga"
+          ],
+          "links": [
+            {
+              "href": "/blog/ofertas-descuentos-buen-fin-whatsapp/",
+              "label": "Cómo armar ofertas 2x1, envío gratis y paquetes sin perder margen"
+            },
+            {
+              "href": "/blog/buen-fin-2026-guia-pequenas-empresas/",
+              "label": "Guía general del Buen Fin para negocios pequeños"
+            }
+          ]
+        },
+        {
+          "heading": "Semana del 3 al 9 de noviembre: publicación y pedidos por WhatsApp",
+          "paragraphs": [
+            "Publica el catálogo con carrito y botón de pedido por WhatsApp, para que el pedido te llegue armado (productos, cantidades, total) y no como un '¿cuánto cuesta?' suelto. Antes de difundirlo, haz tú mismo un pedido completo de principio a fin: selecciona, envía, confirma y cobra en modo ensayo. Después avisa a tus contactos por estados y listas de difusión, sin pedir compra todavía; el objetivo de esta semana es que el enlace quede guardado.",
+            "Deja escritas tres respuestas cortas que vas a usar todo el fin de semana: confirmación con total y forma de entrega, tiempo estimado de entrega y qué pasa si un producto se agota. Contestar en minutos es la diferencia entre cerrar la venta y regalarla al que contesta primero."
+          ],
+          "links": [
+            {
+              "href": "/blog/que-vender-por-whatsapp/",
+              "label": "Qué vender por WhatsApp y cómo elegir tus productos"
+            }
+          ]
+        },
+        {
+          "heading": "Del 10 al 12 de noviembre: entregas, cobro y ensayo general",
+          "paragraphs": [
+            "Cierra la logística antes del arranque. Define zonas y horarios de entrega para cada día del evento, decide cómo recibes el dinero (transferencia, efectivo contra entrega o enlace de pago) y fija la regla del anticipo para pedidos grandes o producto reservado. Si aceptas comprobante de transferencia por foto, aclara desde ya que la entrega sale hasta que el pago se refleja, no con la captura."
+          ],
+          "bullets": [
+            "Zonas y horarios de entrega escritos, por día del evento",
+            "Empaque, etiquetas y cambio a la mano para el volumen esperado",
+            "Registro de pedidos en una sola lista: nombre, producto, monto y estado de pago",
+            "Ensayo completo de un pedido: del clic al mensaje de confirmación"
+          ]
+        },
+        {
+          "heading": "Del 13 al 17 de noviembre: operación diaria",
+          "paragraphs": [
+            "Durante el evento, el trabajo es rutina: revisar existencias, contestar rápido y no perder la cuenta de quién pagó. Abre y cierra el día con el mismo recorrido de cinco minutos y ajusta sobre la marcha: si algo se agotó, márcalo ese mismo día en el catálogo para no seguir recibiendo pedidos de lo que ya no tienes."
+          ],
+          "bullets": [
+            "Apertura del día: revisar stock de ofertas y actualizar el catálogo de lo agotado",
+            "Contestar cada pedido en minutos con las respuestas ya preparadas",
+            "Cierre del día: anotar pedidos, cobros pendientes y entregas comprometidas para mañana",
+            "Si una oferta no se mueve en dos días, cámbiala de lugar o remátala; no la dejes muriendo sola"
+          ]
+        },
+        {
+          "heading": "Después del martes 17 (y una nota si no estás en México)",
+          "paragraphs": [
+            "El miércoles 18 recoge los números: qué se vendió, qué preguntas se repitieron, qué oferta no movió nada. Ese registro es tu plan del Buen Fin 2027, escrito por tus propios clientes, y los compradores nuevos son contactos con compra comprobada para tu oferta de diciembre. La temporada alta no termina: cambia de campaña.",
+            "Si lees esto desde España u otro país de Latinoamérica: este checklist sirve para cualquier evento de tu calendario, sea Black Friday, Cyber Monday, Navidad o rebajas. Solo mueve las fechas: catálogo publicado cuatro semanas antes, ensayo del pedido la semana previa y respuesta rápida durante los días de evento."
+          ],
+          "links": [
+            {
+              "href": "/blog/buen-fin-2026-cifras-ventas-online/",
+              "label": "Cifras del Buen Fin: cuánto se vende en línea en México"
+            },
+            {
+              "href": "/blog/crear-tienda-online-con-ia/",
+              "label": "Cómo crear tu tienda online con IA, paso a paso"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuáles son las fechas oficiales del Buen Fin 2026?",
+          "answer": "Del viernes 13 al martes 17 de noviembre de 2026, según el sitio oficial del evento. Son cinco días y el lunes 16 es inhábil en México, lo que suele estirar la ventana de compras unos días más."
+        },
+        {
+          "question": "¿Tengo que registrarme para participar en el Buen Fin?",
+          "answer": "El registro oficial es gratuito y va del 8 de septiembre al 12 de noviembre en elbuenfin.org; te mete al listado del evento y habilita el sorteo del SAT para tus clientes. Sin registro también puedes publicar ofertas esos días; lo que pierdes es la aparición en directorios oficiales."
+        },
+        {
+          "question": "¿Cuánto inventario debo apartar para el evento?",
+          "answer": "Una regla práctica: aparta lo que puedes reponer y entregar sin ahogarte. Como estimación de arranque, usa tus ventas de un fin de semana bueno y suma un tercio; ajusta el segundo día del evento con lo que realmente se esté moviendo."
+        },
+        {
+          "question": "¿Cuándo debo publicar el catálogo del Buen Fin?",
+          "answer": "Entre la última semana de octubre y la primera de noviembre. Los compradores empiezan a comparar desde finales de octubre y los buscadores tardan semanas en indexar contenido nuevo; publicar el 12 de noviembre es publicar para nadie."
+        }
+      ],
+      "answer": "El Buen Fin 2026 es del viernes 13 al martes 17 de noviembre. Prepáralo en cuatro semanas: inventario y ofertas del 20 al 26 de octubre, catálogo con precios publicado la primera semana de noviembre, ensayo del pedido del 10 al 12 y operación diaria con respuesta rápida del 13 al 17.",
+      "sources": [
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, sitio oficial (fechas y registro de comercios, consultado el 18 de octubre de 2026)"
+        },
+        {
+          "href": "https://www.sat.gob.mx/minisitio/SorteoElBuenFin/comercios.html",
+          "label": "SAT, requisitos de comercios para el sorteo El Buen Fin 2026"
+        },
+        {
+          "href": "/blog/buen-fin-2026-guia-pequenas-empresas/",
+          "label": "MiniTiendAI, guía general del Buen Fin 2026"
+        }
+      ]
+    },
+    "en": {
+      "slug": "buen-fin-2026-online-store-prep",
+      "title": "Buen Fin 2026: prep checklist for your online store",
+      "description": "A dated checklist to get your store ready for Buen Fin 2026, Mexico's Black Friday (Nov 13-17): inventory, offers, WhatsApp orders, delivery.",
+      "summary": "Buen Fin 2026 — Mexico's biggest sales event, its version of Black Friday — runs Friday November 13 through Tuesday November 17. A small store prepares in four weeks: inventory and offers in October, catalog published in early November, a full end-to-end order rehearsal before the start, and a daily routine during the event. The same checklist works for Black Friday and Cyber Monday anywhere.",
+      "cta": "Publish my catalog before the rush",
+      "sections": [
+        {
+          "heading": "Buen Fin 2026 dates and the prep calendar",
+          "paragraphs": [
+            "Buen Fin 2026 takes place from Friday November 13 to Tuesday November 17 — five official days of coordinated discounts across Mexico, supervised by the consumer protection agency PROFECO. Merchant registration on the official event site is free, opens September 8 and closes November 12; registering gets you listed in the official directory and makes electronic-method purchases at your store eligible for the tax agency's raffle. Even without registration you can run offers those days.",
+            "The date that matters most for your store is your publish date: whatever you put online in the first week of November is what search engines manage to index and what your customers save before Friday the 13th. This checklist splits the four previous weeks into blocks with concrete deliverables. If you start late, cut week 1 — never cut the rehearsal."
+          ],
+          "bullets": [
+            "Week of October 20–26: inventory counted and offers chosen",
+            "Week of October 27–November 2: offers priced with real margin, catalog photographed",
+            "Week of November 3–9: catalog published and contacts notified",
+            "November 10–12: full order rehearsal and pre-written replies",
+            "November 13–17: daily Buen Fin routine"
+          ]
+        },
+        {
+          "heading": "Week of October 20–26: inventory and the numbers",
+          "paragraphs": [
+            "Start by counting what you actually have, not what you think you have. Go through stock product by product and split it into three groups: what goes on offer (slow movers or clearance), what keeps its price with something extra thrown in (delivery, a sample, half off a second item), and what stays out of the promotion because the margin can't take it. Then run the real-margin math on every offer: sale price minus cost, packaging, delivery, and fees. If the subtraction comes out negative, it's not an offer, it's a loss."
+          ],
+          "bullets": [
+            "Physical stock count, not a guess from memory",
+            "A maximum number of units per offer: the ones you can restock and deliver without drowning",
+            "Set aside the offer inventory so it doesn't sell at full price before the event",
+            "Flag slow movers worth clearing even at a thinner margin"
+          ]
+        },
+        {
+          "heading": "Week of October 27–November 2: offers and catalog",
+          "paragraphs": [
+            "With last week's numbers, define each offer's structure and build the catalog. Structured offers beat flat discounts: half off a second item, bundles by budget, or free shipping above a threshold. Every product on offer needs a real photo, a description covering size or color where relevant, the regular price and the sale price both visible; the regular price must be genuine, because inflating it before the discount is exactly what consumer-protection rules penalize."
+          ],
+          "bullets": [
+            "10 to 20 products on offer: more dilutes attention and complicates stock",
+            "Clean-background photo with decent light, phone is fine, no banners burned into the image",
+            "Regular price and sale price visible on the same product card",
+            "A short description answering the three usual doubts: what's included, how it ships, how to pay"
+          ],
+          "links": [
+            {
+              "href": "/en/blog/buen-fin-2026-deals-whatsapp/",
+              "label": "How to structure 2-for-1, free-shipping and bundle offers without losing margin"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-guide-small-business/",
+              "label": "The general Buen Fin guide for small businesses"
+            }
+          ]
+        },
+        {
+          "heading": "Week of November 3–9: publishing and WhatsApp orders",
+          "paragraphs": [
+            "Publish the catalog with a cart and a WhatsApp order button, so each order arrives assembled (products, quantities, total) instead of a bare 'how much is this?'. Before spreading the link, place one complete order yourself, end to end: select, send, confirm, and collect in rehearsal mode. Then announce it in your WhatsApp status and broadcast lists without asking for a sale yet — the goal this week is to get the link saved.",
+            "Write three short replies you will reuse all weekend: order confirmation with total and delivery method, estimated delivery time, and what happens if a product sells out. Answering in minutes is the difference between closing the sale and handing it to whoever replies first."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/what-to-sell-on-whatsapp/",
+              "label": "What to sell on WhatsApp and how to pick your products"
+            }
+          ]
+        },
+        {
+          "heading": "November 10–12: delivery, payment, and the full rehearsal",
+          "paragraphs": [
+            "Lock the logistics before the starting gun. Define delivery zones and time slots for each day of the event, decide how you take money (bank transfer, cash on delivery, or a payment link), and set your deposit rule for large or reserved orders. If you accept transfer receipts as photos, state up front that delivery happens once the payment clears, not when the screenshot arrives."
+          ],
+          "bullets": [
+            "Delivery zones and time slots written down, per event day",
+            "Packaging, labels, and change ready for the expected volume",
+            "One order log for everything: name, product, amount, payment status",
+            "A complete rehearsal: from click to confirmation message"
+          ]
+        },
+        {
+          "heading": "November 13–17: the daily routine",
+          "paragraphs": [
+            "During the event the work is routine: check stock, reply fast, and keep track of who paid. Open and close each day with the same five-minute pass and adjust as you go — if something sold out, mark it in the catalog that same day so you stop taking orders for what you no longer have."
+          ],
+          "bullets": [
+            "Day start: check offer stock and mark sold-out items in the catalog",
+            "Reply to every order within minutes using the prepared answers",
+            "Day end: log orders, pending payments, and tomorrow's committed deliveries",
+            "If an offer hasn't moved in two days, reposition it or clear it out; don't let it die quietly"
+          ]
+        },
+        {
+          "heading": "For Black Friday and Cyber Monday readers",
+          "paragraphs": [
+            "Buen Fin is Mexico's Black Friday, and the playbook travels. For Black Friday (November 27) and Cyber Monday (November 30), shift the same calendar: inventory and offers four weeks out (week of October 26), catalog live by mid-November, a full order rehearsal the week of November 16, and the same daily routine over the Black Friday weekend. The Wednesday after, collect your numbers — what sold, which questions repeated, which offer moved nothing — and feed December's plan with them.",
+            "One Buen Fin habit worth copying everywhere: publish early. Search engines take weeks to index new pages, and shoppers start comparing prices weeks before the event. A catalog that goes live the day before is a catalog published for nobody."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/buen-fin-2026-online-sales-figures/",
+              "label": "Buen Fin online sales figures, edition by edition"
+            },
+            {
+              "href": "/en/blog/create-online-store-with-ai/",
+              "label": "How to create your online store with AI, step by step"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What are the official Buen Fin 2026 dates?",
+          "answer": "Friday November 13 through Tuesday November 17, 2026, per the official event site. Five days, with Monday the 16th a public holiday in Mexico, which usually stretches the buying window a few days longer."
+        },
+        {
+          "question": "Do I need to register to participate in Buen Fin?",
+          "answer": "Official registration is free and runs September 8 to November 12 at elbuenfin.org; it lists you in the event directory and makes electronic purchases at your store eligible for the tax agency's raffle. Without registration you can still run offers — you just won't appear in official directories."
+        },
+        {
+          "question": "How much inventory should I set aside?",
+          "answer": "A practical rule: set aside what you can restock and deliver without drowning. As a starting estimate, take one good weekend of sales and add a third; adjust on the second day of the event based on what actually moves."
+        },
+        {
+          "question": "When should I publish my Black Friday or Buen Fin catalog?",
+          "answer": "Between the last week of October and the first week of November. Shoppers start comparing in late October and search engines take weeks to index new content; publishing the day before the event means publishing for nobody."
+        }
+      ],
+      "answer": "Buen Fin 2026 runs Friday November 13 to Tuesday November 17. Prepare in four weeks: inventory and offers the week of October 20, catalog with prices published in early November, a full order rehearsal November 10–12, and a daily routine of fast replies from the 13th to the 17th. The same calendar works for Black Friday.",
+      "sources": [
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, official site (dates and merchant registration, consulted October 18, 2026)"
+        },
+        {
+          "href": "https://www.sat.gob.mx/minisitio/SorteoElBuenFin/comercios.html",
+          "label": "SAT (Mexico's tax agency), merchant requirements for the Buen Fin 2026 raffle"
+        },
+        {
+          "href": "/en/blog/buen-fin-2026-guide-small-business/",
+          "label": "MiniTiendAI, the general Buen Fin 2026 guide"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "guia-buen-fin-2026-loja-online",
+      "title": "Buen Fin 2026: checklist para preparar sua loja",
+      "description": "Checklist com datas para preparar sua loja para o Buen Fin 2026 (13 a 17 de novembro), o maior evento de descontos do México, e para a Black Friday.",
+      "summary": "O Buen Fin 2026 — o maior evento de descontos do México, a Black Friday mexicana — acontece de sexta 13 a terça 17 de novembro. Uma loja pequena se prepara em quatro semanas: estoque e ofertas em outubro, catálogo publicado na primeira semana de novembro, ensaio completo do pedido antes do início e rotina diária durante os cinco dias. O mesmo checklist serve para a Black Friday.",
+      "cta": "Publicar meu catálogo antes do evento",
+      "sections": [
+        {
+          "heading": "Datas do Buen Fin 2026 e calendário de preparação",
+          "paragraphs": [
+            "O Buen Fin 2026 acontece de sexta-feira 13 a terça-feira 17 de novembro: cinco dias oficiais de descontos coordenados no México. A segunda-feira 16 é feriado no país, o que costuma esticar o clima de compra por mais alguns dias. O cadastro de comercios na plataforma oficial do evento é gratuito, abre em 8 de setembro e fecha em 12 de novembro; quem se cadastra entra na listagem oficial e habilita o sorteio da receita federal para compras com meios eletrônicos. Sem cadastro você também pode fazer ofertas.",
+            "Para a sua loja, a data que mais importa é a de publicação: o que você sobe na primeira semana de novembro é o que os buscadores conseguem indexar e o que seus clientes salvam antes da sexta 13. Este checklist divide as quatro semanas anteriores em blocos com entregas concretas; se começar atrasado, corte a semana 1 — nunca corte o ensaio."
+          ],
+          "bullets": [
+            "Semana de 20 a 26 de outubro: estoque contado e ofertas escolhidas",
+            "Semana de 27 de outubro a 2 de novembro: ofertas com margem calculada e catálogo fotografado",
+            "Semana de 3 a 9 de novembro: catálogo publicado e contatos avisados",
+            "De 10 a 12 de novembro: ensaio completo do pedido e respostas prontas",
+            "De 13 a 17 de novembro: rotina diária do Buen Fin"
+          ]
+        },
+        {
+          "heading": "Semana de 20 a 26 de outubro: estoque e números",
+          "paragraphs": [
+            "Comece contando o que você tem de verdade, não o que você acha que tem. Passe o estoque produto por produto e separe em três grupos: o que entra em desconto (gira devagar ou liquidação), o que mantém o preço com algo a mais (entrega, amostra, segunda peça com metade do preço) e o que fica de fora porque a margem não aguenta. Depois faça a conta real de cada oferta: preço promocional menos custo, embalagem, entrega e taxas. Se der negativo, não é oferta, é prejuízo."
+          ],
+          "bullets": [
+            "Contagem física do estoque, não estimativa de memória",
+            "Um máximo de peças por oferta: as que você consegue repor e entregar sem se afogar",
+            "Separar o estoque das ofertas para não vender a preço normal antes do evento",
+            "Marcar o que gira devagar e vale liquidar mesmo com margem menor"
+          ]
+        },
+        {
+          "heading": "Semana de 27 de outubro a 2 de novembro: ofertas e catálogo",
+          "paragraphs": [
+            "Com os números da semana anterior, defina a estrutura de cada oferta e monte o catálogo. Ofertas com estrutura rendem mais que desconto plano: segunda peça com metade do preço, kits por faixa de orçamento ou frete grátis acima de um valor. Cada produto em oferta precisa de foto real, descrição com tamanho ou cor quando fizer sentido, preço anterior e preço promocional visíveis; o preço anterior precisa ser o real — inflá-lo antes do desconto é justamente o que a proteção ao consumidor pune."
+          ],
+          "bullets": [
+            "De 10 a 20 produtos em oferta: mais que isso dilui a atenção e complica o estoque",
+            "Foto com fundo limpo e boa luz, feita no celular, sem faixas gravadas na imagem",
+            "Preço anterior e preço de oferta visíveis no mesmo card do produto",
+            "Descrição curta que responda as três dúvidas típicas: o que inclui, como entrega, como pagar"
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/ofertas-descontos-buen-fin-whatsapp/",
+              "label": "Como montar ofertas 2x1, frete grátis e kits sem perder margem"
+            },
+            {
+              "href": "/pt/blog/buen-fin-2026-guia-pequenos-negocios/",
+              "label": "Guia geral do Buen Fin para pequenos negócios"
+            }
+          ]
+        },
+        {
+          "heading": "Semana de 3 a 9 de novembro: publicação e pedidos pelo WhatsApp",
+          "paragraphs": [
+            "Publique o catálogo com carrinho e botão de pedido pelo WhatsApp, para o pedido chegar montado (produtos, quantidades, total) em vez de um 'quanto custa?' solto. Antes de divulgar, faça você mesmo um pedido completo de ponta a ponta: selecionar, enviar, confirmar e cobrar em modo de ensaio. Depois avise seus contatos em status e listas de transmissão, sem pedir venda ainda; o objetivo desta semana é deixar o link salvo.",
+            "Deixe escritas três respostas curtas que você vai usar o fim de semana inteiro: confirmação com total e forma de entrega, prazo estimado e o que acontece se um produto esgotar. Responder em minutos é a diferença entre fechar a venda e entregar para quem responde primeiro."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/o-que-vender-pelo-whatsapp/",
+              "label": "O que vender pelo WhatsApp e como escolher seus produtos"
+            }
+          ]
+        },
+        {
+          "heading": "De 10 a 12 de novembro: entregas, recebimento e ensaio geral",
+          "paragraphs": [
+            "Feche a logística antes da largada. Defina zonas e horários de entrega para cada dia do evento, decida como recebe o dinheiro (transferência, dinheiro na entrega ou link de pagamento) e fixe a regra do sinal para pedidos grandes ou produtos reservados. Se aceita comprovante por foto, deixe claro que a entrega sai depois da compensação, não com o print."
+          ],
+          "bullets": [
+            "Zonas e horários de entrega por escrito, por dia do evento",
+            "Embalagem, etiquetas e troco prontos para o volume esperado",
+            "Um único registro de pedidos: nome, produto, valor e status de pagamento",
+            "Ensaio completo de um pedido: do clique à mensagem de confirmação"
+          ]
+        },
+        {
+          "heading": "De 13 a 17 de novembro: rotina diária",
+          "paragraphs": [
+            "Durante o evento, o trabalho é rotina: conferir estoque, responder rápido e não perder a conta de quem pagou. Abra e feche o dia com a mesma passada de cinco minutos e ajuste na marcha — se algo esgotou, marque no catálogo no mesmo dia para parar de receber pedidos do que você não tem mais."
+          ],
+          "bullets": [
+            "Abertura do dia: conferir estoque das ofertas e marcar o que esgotou",
+            "Responder cada pedido em minutos com as respostas prontas",
+            "Fechamento do dia: anotar pedidos, pagamentos pendentes e entregas para amanhã",
+            "Se uma oferta não se mexe em dois dias, troque de lugar ou queime estoque; não deixe morrer sozinha"
+          ]
+        },
+        {
+          "heading": "Para quem vende na Black Friday (27 de novembro)",
+          "paragraphs": [
+            "O Buen Fin é a Black Friday mexicana, e o roteiro viaja. Para a Black Friday de 27 de novembro (a mesma data no Brasil) e a Cyber Monday de 30, desloque o mesmo calendário: estoque e ofertas quatro semanas antes (semana de 26 de outubro a 1 de novembro), catálogo no ar até meados de novembro, ensaio completo na semana de 16 a 20 e a mesma rotina diária no fim de semana. Na quarta seguinte, recolha os números — o que vendeu, quais perguntas se repetiram, qual oferta não mexeu — e alimente com eles o plano de dezembro.",
+            "Um hábito do Buen Fin que vale copiar em qualquer país: publique cedo. Os buscadores levam semanas para indexar páginas novas e o consumidor começa a comparar preços semanas antes do evento. Um catálogo que entra no ar na véspera é um catálogo publicado para ninguém."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/buen-fin-2026-numeros-vendas-online/",
+              "label": "Números das vendas online do Buen Fin, edição por edição"
+            },
+            {
+              "href": "/pt/blog/criar-loja-online-com-ia/",
+              "label": "Como criar sua loja online com IA, passo a passo"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quais são as datas oficiais do Buen Fin 2026?",
+          "answer": "De sexta-feira 13 a terça-feira 17 de novembro de 2026, segundo o site oficial do evento. São cinco dias, e a segunda 16 é feriado no México, o que costuma esticar a janela de compras por mais alguns dias."
+        },
+        {
+          "question": "Preciso me cadastrar para participar do Buen Fin?",
+          "answer": "O cadastro oficial é gratuito e vai de 8 de setembro a 12 de novembro em elbuenfin.org; coloca a loja na listagem do evento e habilita o sorteio da receita federal para compras com meios eletrônicos. Sem cadastro você ainda pode publicar ofertas nesses dias — só não aparece nos diretórios oficiais."
+        },
+        {
+          "question": "Quanto estoque devo separar para o evento?",
+          "answer": "Uma regra prática: separe o que você consegue repor e entregar sem se afogar. Como estimativa de partida, pegue um bom fim de semana de vendas e acrescente um terço; ajuste no segundo dia do evento conforme o que realmente se mover."
+        },
+        {
+          "question": "Quando devo publicar o catálogo?",
+          "answer": "Entre a última semana de outubro e a primeira de novembro. O consumidor começa a comparar no fim de outubro e os buscadores levam semanas para indexar conteúdo novo; publicar na véspera do evento é publicar para ninguém."
+        }
+      ],
+      "answer": "O Buen Fin 2026 acontece de sexta 13 a terça 17 de novembro. Prepare em quatro semanas: estoque e ofertas na semana de 20 de outubro, catálogo com preços publicado na primeira semana de novembro, ensaio do pedido de 10 a 12 e rotina diária de respostas rápidas de 13 a 17. O mesmo calendário serve para a Black Friday.",
+      "sources": [
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, site oficial (datas e cadastro de comercios, consultado em 18 de outubro de 2026)"
+        },
+        {
+          "href": "https://www.sat.gob.mx/minisitio/SorteoElBuenFin/comercios.html",
+          "label": "SAT (receita federal mexicana), requisitos de comercios para o sorteio do Buen Fin 2026"
+        },
+        {
+          "href": "/pt/blog/buen-fin-2026-guia-pequenos-negocios/",
+          "label": "MiniTiendAI, guia geral do Buen Fin 2026"
+        }
+      ]
+    }
+  }
+}

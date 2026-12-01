@@ -1,0 +1,29 @@
+{
+  "id": "telegram-notifications",
+  "category": "integrations",
+  "updatedAt": "2026-08-31",
+  "destination": "store",
+  "translations": {
+    "es": {
+      "title": "Configurar alertas de pedidos en Telegram",
+      "summary": "Guarda el Chat ID de destino en la tienda y usa la prueba del dashboard para verificar la entrega.",
+      "body": ["MiniTiendAI administra la integración del servicio; no necesitas crear ni entregar credenciales de bot. Los avisos complementan el dashboard y no sustituyen la revisión de Pedidos."],
+      "steps": ["Abre Telegram e inicia la conversación indicada por MiniTiendAI para identificar el chat de destino.", "Copia el Chat ID y pégalo en Store Studio para la tienda seleccionada.", "Guarda la configuración.", "Usa Enviar notificación de prueba y confirma la recepción; si el servidor muestra que el servicio no está disponible, contacta a soporte."],
+      "keywords": ["Telegram", "Chat ID", "notificaciones", "alertas de pedidos", "prueba de Telegram"]
+    },
+    "en": {
+      "title": "Configure Telegram order alerts",
+      "summary": "Save the destination Chat ID for the store and use the dashboard test to verify delivery.",
+      "body": ["MiniTiendAI manages the service integration; you do not need to create or provide bot credentials. Alerts complement the dashboard and do not replace checking Orders."],
+      "steps": ["Open Telegram and start the conversation indicated by MiniTiendAI to identify the destination chat.", "Copy the Chat ID and paste it in Store Studio for the selected store.", "Save the settings.", "Use Send test notification and confirm receipt; if the server says the service is unavailable, contact support."],
+      "keywords": ["Telegram", "Chat ID", "notifications", "order alerts", "Telegram test"]
+    },
+    "pt": {
+      "title": "Configure alertas de pedidos no Telegram",
+      "summary": "Salve o Chat ID de destino na loja e use o teste do painel para verificar a entrega.",
+      "body": ["O MiniTiendAI administra a integração do serviço; você não precisa criar nem fornecer credenciais de bot. Os alertas complementam o painel e não substituem a revisão de Pedidos."],
+      "steps": ["Abra o Telegram e inicie a conversa indicada pelo MiniTiendAI para identificar o chat de destino.", "Copie o Chat ID e cole no Store Studio da loja selecionada.", "Salve as configurações.", "Use Enviar notificação de teste e confirme o recebimento; se o servidor informar indisponibilidade, contate o suporte."],
+      "keywords": ["Telegram", "Chat ID", "notificações", "alertas de pedidos", "teste do Telegram"]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "MiniTiendAI™ - Crea Tu Tienda en Línea",
+  "short_name": "MiniTiendAI™",
+  "description": "Crea una tienda online o menú digital editable con ayuda de IA, carrito y pedidos enviados por WhatsApp. Sin mensualidad de plataforma. Pagos integrados opcionales: 1% más tarifas del proveedor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c81e1e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiNmZjMxMzEiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiNmZjMxMzEiLz4KPHN2ZyB4PSIxMjgiIHk9IjEyOCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPgo8cGF0aCBkPSJNMTIgMkMxMy4xIDIgMTQgMi45IDE0IDRWNkMxNS4xIDYgMTYgNi45IDE2IDhWMTBDMTcuMSAxMCAxOCAxMC45IDE4IDEyVjE0QzE5LjEgMTQgMjAgMTQuOSAyMCAxNlYxOEMyMS4xIDE4IDIyIDE4LjkgMjIgMjBIMkMyLjkgMjAgMiAxOS4xIDIgMThWMTZDMiAxNiA0IDE1LjEgNCAxNFYxMkM1IDEyIDYgMTEuMSA2IDEwVjhDNyA4IDggNy4xIDggNlY0QzkgNCAxMCAzLjEgMTAgMkgxMloiLz4KPC9zdmc+Cjwvc3ZnPg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiBmaWxsPSIjZmYzMTMxIi8+CjxzdmcgeD0iOTYiIHk9Ijk2IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjMyMCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "shopping"],
+  "lang": "es",
+  "dir": "ltr",
+  "shortcuts": [
+    {
+      "name": "Mi Dashboard",
+      "short_name": "Dashboard",
+      "url": "/dashboard.html",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjAiIGZpbGw9IiNmZjMxMzEiLz48cGF0aCBkPSJNMjQgNjRoOVY0M2gtOXYyMVptMTkgMGgxMFYyOEg0M3YzNlptMjAgMGg5VjUxaC05djEzWiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0yMiA3Mmg1MiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjg1Ii8+PC9zdmc+",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Crear Tienda con IA",
+      "short_name": "Nueva Tienda",
+      "url": "/dashboard.html#create",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjAiIGZpbGw9IiNmZjMxMzEiLz48cGF0aCBkPSJNMjQgMzhoNDhsLTUtMTRIMjlsLTUgMTRaIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTI5IDQyaDM4djMwSDI5VjQyWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkiLz48cGF0aCBkPSJNMzggNTJoMjB2MjBIMzhWNTJaIiBmaWxsPSIjZmYzMTMxIi8+PHBhdGggZD0iTTI0IDM4YzAgNSA0IDkgOSA5czktNCA5LTltMCAwYzAgNSA0IDkgOSA5czktNCA5LTltMCAwYzAgNSA0IDkgOSA5czktNCA5LTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmMzEzMSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Centro de Ayuda",
+      "short_name": "Ayuda",
+      "url": "/kb.html",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiI+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjAiIGZpbGw9IiNmZjMxMzEiLz48cGF0aCBkPSJNNDggNjJ2LTNjMC02IDQtOSA4LTEyIDQtMyA3LTUgNy0xMCAwLTctNi0xMi0xNS0xMi04IDAtMTQgNC0xNyAxMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNzMiIHI9IjUiIGZpbGw9IiNmZmYiLz48L3N2Zz4=",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

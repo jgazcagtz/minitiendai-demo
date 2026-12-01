@@ -1,0 +1,118 @@
+/* Dashboard reviews moderation (ui-audit 2026-10-17 P3).
+   Status colors come from --status-* tokens so both themes keep ≥4.5:1
+   contrast — the old hardcoded light pastels were invisible in dark mode
+   (1.7:1). Rows wrap so Aprobar/Rechazar never clip at 360px. */
+
+.dashboard-review-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.dashboard-review-badge[data-status="pending"] {
+  background: var(--status-pending-bg, #fff7ed);
+  color: var(--status-pending-text, #c2410c);
+}
+
+.dashboard-review-badge[data-status="rejected"] {
+  background: var(--status-cancelled-bg, #fef2f2);
+  color: var(--status-cancelled-text, #dc2626);
+}
+
+.dashboard-review-badge[data-status="appeal"] {
+  background: var(--status-confirmed-bg, #eff6ff);
+  color: var(--status-confirmed-text, #1d4ed8);
+}
+
+.dashboard-review-note {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-review-note--rejected {
+  color: var(--status-cancelled-text, #dc2626);
+}
+
+.dashboard-review-note--appeal {
+  color: var(--status-confirmed-text, #1d4ed8);
+}
+
+/* Review card + header rows wrap; the action cluster never clips. */
+.dashboard-review-item {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+  min-width: 0;
+}
+
+.dashboard-review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.dashboard-review-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.dashboard-review-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dashboard-review-approve,
+.dashboard-review-reject {
+  border-radius: 8px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  background: transparent;
+  color: var(--text-secondary, #718096);
+  font-size: 0.78rem;
+  padding: 4px 12px;
+  min-height: var(--control-min-size, 44px);
+  cursor: pointer;
+}
+
+.dashboard-review-approve {
+  border-color: var(--status-delivered-border, #d1fae5);
+  color: var(--status-delivered-text, #047857);
+}
+
+.dashboard-review-approve[disabled],
+.dashboard-review-reject[disabled] {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.dashboard-review-reject[data-armed="true"] {
+  border-color: var(--status-cancelled-text, #dc2626);
+  color: var(--status-cancelled-text, #dc2626);
+}
+
+.dashboard-review-load-more {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  min-height: var(--control-min-size, 44px);
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--border-color, #e2e8f0);
+  color: var(--text-secondary, #718096);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dashboard-review-load-more:hover {
+  background: var(--bg-body, #f7f8fa);
+}

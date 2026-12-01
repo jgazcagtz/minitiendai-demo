@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <script src="/js/gtag-init.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c81e1e">
+  <title>Sin conexión - MiniTiendAI</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8fafc;
+      color: #1e293b;
+      padding: 24px;
+    }
+    .offline-container {
+      text-align: center;
+      max-width: 400px;
+    }
+    .offline-icon {
+      font-size: 64px;
+      margin-bottom: 24px;
+      opacity: 0.6;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #64748b;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .retry-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: #c81e1e;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .retry-btn:hover { background: #a51818; }
+  </style>
+</head>
+<body>
+  <div class="offline-container">
+    <div class="offline-icon">&#128268;</div>
+    <h1>Sin conexión a internet</h1>
+    <p>Parece que no tienes conexión. Verifica tu red e intenta de nuevo.</p>
+    <button type="button" class="retry-btn">Reintentar</button>
+  </div>
+  <script>
+    (function () {
+      var copy = {
+        es: {
+          title: 'Sin conexión - MiniTiendAI',
+          heading: 'Sin conexión a internet',
+          message: 'Parece que no tienes conexión. Verifica tu red e intenta de nuevo.',
+          retry: 'Reintentar'
+        },
+        en: {
+          title: 'No connection - MiniTiendAI',
+          heading: 'No internet connection',
+          message: 'It seems you have no connection. Check your network and try again.',
+          retry: 'Retry'
+        },
+        pt: {
+          title: 'Sem conexão - MiniTiendAI',
+          heading: 'Sem conexão com a internet',
+          message: 'Parece que você está sem conexão. Verifique sua rede e tente novamente.',
+          retry: 'Tentar novamente'
+        }
+      };
+      var lang = 'es';
+      try {
+        lang = localStorage.getItem('minitiendai_language')
+          || (navigator.language || 'es').slice(0, 2).toLowerCase();
+      } catch (e) {
+        lang = (navigator.language || 'es').slice(0, 2).toLowerCase();
+      }
+      lang = lang.slice(0, 2).toLowerCase();
+      if (!copy[lang]) lang = 'es';
+      document.documentElement.lang = lang;
+      var strings = copy[lang];
+      document.title = strings.title;
+      var heading = document.querySelector('.offline-container h1');
+      var message = document.querySelector('.offline-container p');
+      var retry = document.querySelector('.retry-btn');
+      if (heading) heading.textContent = strings.heading;
+      if (message) message.textContent = strings.message;
+      if (retry) {
+        retry.textContent = strings.retry;
+        retry.addEventListener('click', function () { window.location.reload(); });
+      }
+    })();
+  </script>
+</body>
+</html>

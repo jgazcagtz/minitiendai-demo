@@ -1,0 +1,443 @@
+{
+  "id": "best-store-platforms-mexico",
+  "publishedAt": "2026-09-26",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "store-creation",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "create-online-store-ai",
+    "online-store-cost-mexico"
+  ],
+  "starter": {
+    "topic": "create-store",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "mejores-plataformas-tienda-online-mexico",
+      "title": "Mejores plataformas para crear una tienda online en México (2026)",
+      "description": "Comparativa honesta de tipos de plataforma para vender en línea en México: marketplaces, creadores de sitios, plataformas de e-commerce y tiendas ligeras con WhatsApp, con criterios para elegir.",
+      "summary": "No existe una mejor plataforma para todos: existe la plataforma correcta para tu etapa. Un catálogo de 15 productos con pedidos por WhatsApp no necesita la misma herramienta que una tienda de 2,000 referencias con envíos nacionales. Esta comparación ordena los cuatro tipos de solución y las preguntas que deciden cuál te corresponde.",
+      "cta": "Comparar y crear mi tienda",
+      "sections": [
+        {
+          "heading": "Primero el tipo de solución, después la marca",
+          "paragraphs": [
+            "La discusión habitual compara marcas, pero la decisión real es entre cuatro tipos de solución: marketplaces, creadores de sitios web genéricos, plataformas de e-commerce especializadas y tiendas ligeras con pedidos por WhatsApp. Cada tipo resuelve un problema distinto y cada uno tiene un costo y una curva de aprendizaje diferentes.",
+            "Elegir mal el tipo cuesta más que elegir mal la marca: una tienda de barrio con 20 productos no aprovecha la mensualidad de una plataforma grande, y una operación con miles de referencias se queda corta con un catálogo simple."
+          ]
+        },
+        {
+          "heading": "Marketplaces: alcance inmediato, marca compartida",
+          "paragraphs": [
+            "Vender en un marketplace da acceso a millones de compradores que ya buscan ahí, con logística y cobro resueltos. A cambio, pagas comisiones por venta, compites por posición dentro del propio canal y el cliente queda registrado en la plataforma, no en tu negocio.",
+            "Para muchos negocios pequeños el marketplace funciona como canal adicional, no como base propia. La combinación habitual es marketplace para alcance y una tienda propia para margen, marca y clientes recurrentes."
+          ],
+          "bullets": [
+            "A favor: tráfico existente, logística y cobro integrados",
+            "En contra: comisiones por venta, competencia interna, sin relación directa con el cliente",
+            "Encaja cuando: quieres alcance adicional manteniendo tu propio canal"
+          ]
+        },
+        {
+          "heading": "Plataformas de e-commerce especializadas: herramienta completa",
+          "paragraphs": [
+            "Plataformas como Shopify o Tiendanube ofrecen tienda completa, pagos, envíos e integraciones por una suscripción mensual. Son el estándar para catálogos grandes, variantes complejas y operaciones con inventario serio, y sus blogs y comunidades están maduros.",
+            "El costo no es solo la mensualidad: es el tiempo de configuración inicial y el mantenimiento del catálogo. Para una operación consolidada con muchas referencias suelen ser la elección correcta; para validar una idea con 15 productos, la herramienta suele ser más grande que el problema."
+          ],
+          "bullets": [
+            "A favor: funciones completas, escalabilidad, ecosistema de apps",
+            "En contra: mensualidad, curva de configuración, sobredimensionadas para catálogos pequeños",
+            "Encaja cuando: el catálogo es grande y la operación ya validó demanda"
+          ]
+        },
+        {
+          "heading": "Creadores de sitios genéricos: flexibilidad con trabajo",
+          "paragraphs": [
+            "Los creadores de sitios web genéricos permiten armar cualquier página, incluida una tienda. Ofrecen libertad de diseño y precio de entrada bajo, pero las funciones de comercio (carrito, inventario, pedidos) suelen ser módulos agregados y la configuración recae completamente en ti.",
+            "Encajan cuando la web es principalmente una vitrina de marca y la venta es secundaria. Si el corazón del negocio es vender cada día, el tiempo que inviertes manteniendo el sitio compite con el tiempo de atender clientes."
+          ],
+          "bullets": [
+            "A favor: flexibilidad de diseño, costo de entrada bajo",
+            "En contra: el comercio es un módulo, todo el mantenimiento es tuyo",
+            "Encaja cuando: la web es vitrina y la venta no es el flujo principal"
+          ]
+        },
+        {
+          "heading": "Tiendas ligeras con pedidos por WhatsApp: empezar hoy",
+          "paragraphs": [
+            "El cuarto tipo es el que corresponde a la mayoría de los micro negocios de México y Latinoamérica: una tienda simple con catálogo y carrito que envía el pedido estructurado a tu WhatsApp, sin mensualidad. Es el modelo de MiniTiendAI: describes tu negocio, la IA arma una base editable, publicas gratis y cobras como ya cobras.",
+            "Las ventajas son velocidad y cero riesgo de suscripción; el límite es honesto: si tu operación crece a miles de referencias, inventarios complejos o envíos nacionales masivos, el día que necesites una plataforma grande llegarás con ventas validadas y migrarás sin dolor."
+          ],
+          "bullets": [
+            "A favor: arranque en cero pesos, sin mensualidad, pedidos en tu chat",
+            "En contra: funciones avanzadas de inventario y logística limitadas",
+            "Encaja cuando: vendes por WhatsApp o redes y quieres tu propio enlace esta semana"
+          ],
+          "links": [
+            {
+              "href": "/blog/crear-tienda-online-con-ia/",
+              "label": "Cómo crear la tienda con IA paso a paso"
+            },
+            {
+              "href": "/blog/cuanto-cuesta-tienda-online-mexico/",
+              "label": "Cuánto cuesta cada camino en pesos"
+            }
+          ]
+        },
+        {
+          "heading": "Las preguntas que deciden tu plataforma",
+          "paragraphs": [
+            "Antes de comparar precios, responde estas cinco preguntas. ¿Cuántos productos tienes hoy? ¿Cómo cobra tu cliente hoy? ¿Quién sube y mantiene el catálogo? ¿Vendes en la misma ciudad o envías a todo el país? ¿Y qué pasa con tu catálogo y tus datos si mañana cambias de herramienta?"
+          ],
+          "bullets": [
+            "Menos de 50 productos: empieza ligero; más de 500: plataforma completa",
+            "Si tu cliente ya paga por transferencia o al recibir, no forces checkout propio al inicio",
+            "La persona que mantiene el catálogo define cuánta herramienta necesitas",
+            "La escala de entrega (barrio vs. nacional) pesa más que el diseño",
+            "Pregunta siempre cómo exportas productos y clientes: evita el encierro",
+            "Temporada alta a la vista: para vender en Buen Fin (13 al 17 de noviembre) o Navidad, elige lo que publicas hoy mismo, no lo que se configura en tres semanas"
+          ],
+          "links": [
+            {
+              "href": "/blog/guia-buen-fin-2026-tienda-online/",
+              "label": "Prepara la tienda para el Buen Fin con fechas"
+            }
+          ]
+        },
+        {
+          "heading": "Dónde encaja MiniTiendAI (y dónde no)",
+          "paragraphs": [
+            "Somos transparentes: MiniTiendAI es la opción del cuarto tipo. Tienda o menú digital con catálogo y carrito, base creada con IA que tú corriges, publicación gratis sin mensualidad, pedidos por WhatsApp con 0% de comisión de la plataforma y hasta dos negocios por cuenta gratuita. Los pagos integrados son opcionales (1% por pago confirmado más tarifa del proveedor) y están en piloto en México.",
+            "No es la herramienta correcta si necesitas inventario multi-almacén o un sitio institucional complejo. Es la herramienta correcta si hoy vendes por WhatsApp, Instagram o mostrador y quieres un enlace propio, claro y gratis donde el cliente arme su pedido."
+          ],
+          "links": [
+            {
+              "href": "/que-es-minitiendai/",
+              "label": "Ver qué es MiniTiendAI"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Ver tiendas reales publicadas"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuál es la mejor plataforma para vender en línea en México?",
+          "answer": "Depende de tu etapa. Para catálogos pequeños y ventas por WhatsApp, una tienda ligera sin mensualidad como MiniTiendAI permite empezar hoy sin riesgo. Para catálogos grandes con inventario complejo, plataformas de suscripción como Shopify o Tiendanube suelen ser la elección correcta. El mejor primer paso es definir cuántos productos vendes y cómo cobra tu cliente."
+        },
+        {
+          "question": "¿Shopify o Tiendanube: cuál conviene?",
+          "answer": "Ambas son plataformas serias de e-commerce con suscripción mensual y herramientas completas. La comparación relevante es otra: si tu operación aún no justifica una mensualidad, empieza con una opción gratuita y migra después con ventas validadas. Ninguna decisión de plataforma es para siempre si puedes exportar tus datos."
+        },
+        {
+          "question": "¿Mejor marketplace o tienda propia?",
+          "answer": "No son excluyentes. El marketplace aporta alcance inmediato a cambio de comisiones y marca compartida; la tienda propia aporta margen, marca y relación directa con el cliente. Muchos negocios pequeños usan marketplace como canal adicional y la tienda propia como base."
+        },
+        {
+          "question": "¿MiniTiendAI es gratis de verdad?",
+          "answer": "Publicar es gratis y sin mensualidad: hasta dos negocios por cuenta, pedidos por WhatsApp con 0% de comisión de la plataforma. Los servicios opcionales tienen costo propio: dominio propio, ayuda experta y pagos integrados (1% por pago confirmado más la tarifa del proveedor, en piloto en México)."
+        }
+      ],
+      "answer": "La mejor plataforma depende de tu etapa: un marketplace si buscas alcance sin marca propia; Shopify o Tiendanube si el catálogo es grande y la operación ya está validada; y si hoy vendes por WhatsApp con menos de 50 productos, una tienda ligera sin mensualidad como MiniTiendAI basta para empezar esta misma semana. Decide con tres datos: tamaño de catálogo, forma de cobro y escala de entrega.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online (contexto del mercado mexicano)"
+        },
+        {
+          "href": "/que-es-minitiendai/",
+          "label": "Modelo y precios de MiniTiendAI"
+        }
+      ]
+    },
+    "en": {
+      "slug": "best-online-store-platforms-mexico",
+      "title": "Best platforms to create an online store in Mexico (2026)",
+      "description": "An honest comparison of platform types for selling online in Mexico: marketplaces, site builders, e-commerce platforms, and lightweight WhatsApp stores, with criteria to choose.",
+      "summary": "There is no best platform for everyone: there is the right platform for your stage. A 15-product catalog with WhatsApp orders does not need the same tool as a 2,000-SKU store with nationwide shipping. This comparison lays out the four solution types and the questions that decide which one is yours.",
+      "cta": "Compare and create my store",
+      "sections": [
+        {
+          "heading": "Choose the solution type first, the brand second",
+          "paragraphs": [
+            "The usual debate compares brands, but the real decision is between four types of solution: marketplaces, generic website builders, specialized e-commerce platforms, and lightweight stores with WhatsApp orders. Each type solves a different problem, with different costs and learning curves.",
+            "Choosing the wrong type costs more than choosing the wrong brand: a neighborhood store with 20 products cannot use the monthly fee of a large platform, and an operation with thousands of SKUs outgrows a simple catalog."
+          ]
+        },
+        {
+          "heading": "Marketplaces: instant reach, shared brand",
+          "paragraphs": [
+            "Selling on a marketplace gives you access to millions of buyers already searching there, with logistics and payment handled. In exchange, you pay per-sale fees, compete for position inside the channel itself, and the customer is registered on the platform, not with your business.",
+            "For many small businesses the marketplace works as an additional channel, not as the home base. The usual combination is marketplace for reach and your own store for margin, brand, and repeat customers."
+          ],
+          "bullets": [
+            "For: existing traffic, logistics and payments built in",
+            "Against: per-sale fees, in-channel competition, no direct customer relationship",
+            "Fits when: you want extra reach while keeping your own channel"
+          ]
+        },
+        {
+          "heading": "Specialized e-commerce platforms: the full toolkit",
+          "paragraphs": [
+            "Platforms like Shopify or Tiendanube offer a complete store, payments, shipping, and integrations for a monthly subscription. They are the standard for large catalogs, complex variants, and serious inventory operations, with mature blogs and communities.",
+            "The cost is not only the subscription: it is the initial setup time and catalog maintenance. For a consolidated operation with many SKUs they are usually the right choice; for validating an idea with 15 products, the tool is usually bigger than the problem."
+          ],
+          "bullets": [
+            "For: complete features, scalability, app ecosystems",
+            "Against: monthly fee, setup curve, oversized for small catalogs",
+            "Fits when: the catalog is large and demand is already validated"
+          ]
+        },
+        {
+          "heading": "Generic site builders: flexibility with work",
+          "paragraphs": [
+            "Generic website builders can assemble any page, including a store. They offer design freedom and a low entry price, but commerce features (cart, inventory, orders) are often bolt-on modules and the setup burden falls entirely on you.",
+            "They fit when the website is mainly a brand showcase and selling is secondary. If the heart of the business is selling every day, the time spent maintaining the site competes with the time spent serving customers."
+          ],
+          "bullets": [
+            "For: design flexibility, low entry cost",
+            "Against: commerce is an add-on module, all maintenance is yours",
+            "Fits when: the web is a showcase and selling is not the main flow"
+          ]
+        },
+        {
+          "heading": "Lightweight WhatsApp stores: start today",
+          "paragraphs": [
+            "The fourth type is the one that fits most micro businesses in Mexico and Latin America: a simple store with a catalog and cart that sends the structured order to your WhatsApp, with no subscription. That is the MiniTiendAI model: describe your business, AI drafts an editable base, you publish free and charge the way you already charge.",
+            "The advantages are speed and zero subscription risk; the limit is honest: if your operation grows to thousands of SKUs, complex inventory, or massive national shipping, the day you need a large platform you will arrive with validated sales and migrate without pain."
+          ],
+          "bullets": [
+            "For: zero-peso start, no subscription, orders in your chat",
+            "Against: limited advanced inventory and logistics features",
+            "Fits when: you sell on WhatsApp or social and want your own link this week"
+          ],
+          "links": [
+            {
+              "href": "/en/blog/create-online-store-with-ai/",
+              "label": "How to create the store with AI, step by step"
+            },
+            {
+              "href": "/en/blog/how-much-does-an-online-store-cost/",
+              "label": "What each path costs in pesos"
+            }
+          ]
+        },
+        {
+          "heading": "The questions that decide your platform",
+          "paragraphs": [
+            "Before comparing prices, answer these five questions. How many products do you have today? How does your customer pay today? Who uploads and maintains the catalog? Do you sell in one city or ship nationwide? And what happens to your catalog and data if you switch tools tomorrow?"
+          ],
+          "bullets": [
+            "Under 50 products: start light; over 500: full platform",
+            "If customers already pay by transfer or on delivery, do not force a checkout at first",
+            "The person maintaining the catalog defines how much tool you need",
+            "Delivery scale (neighborhood vs. national) matters more than design",
+            "Always ask how you export products and customers: avoid lock-in",
+            "Peak season ahead: to sell during Buen Fin (November 13-17) or the holidays, pick what you can publish today, not what takes three weeks to configure"
+          ],
+          "links": [
+            {
+              "href": "/en/blog/buen-fin-2026-online-store-prep/",
+              "label": "Prep your store for the sales event, dated checklist"
+            }
+          ]
+        },
+        {
+          "heading": "Where MiniTiendAI fits (and where it does not)",
+          "paragraphs": [
+            "Full transparency: MiniTiendAI is the fourth type. A store or digital menu with catalog and cart, an AI-drafted base you correct, free publishing with no subscription, WhatsApp orders with 0% platform commission, and up to two businesses per free account. Integrated payments are optional (1% per confirmed payment plus provider fee) and in a Mexico pilot.",
+            "It is not the right tool if you need multi-warehouse inventory or a complex institutional site. It is the right tool if you sell on WhatsApp, Instagram, or a counter today and want your own clear, free link where customers build their order."
+          ],
+          "links": [
+            {
+              "href": "/en/what-is-minitiendai/",
+              "label": "See what MiniTiendAI is"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Browse real published stores"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "What is the best platform for selling online in Mexico?",
+          "answer": "It depends on your stage. For small catalogs and WhatsApp sales, a no-subscription lightweight store like MiniTiendAI lets you start today without risk. For large catalogs with complex inventory, subscription platforms like Shopify or Tiendanube are usually right. The best first step is defining how many products you sell and how your customer pays."
+        },
+        {
+          "question": "Shopify or Tiendanube: which one?",
+          "answer": "Both are serious e-commerce platforms with monthly subscriptions and complete tooling. The more relevant comparison is this: if your operation does not yet justify a subscription, start free and migrate later with validated sales. No platform decision is forever if you can export your data."
+        },
+        {
+          "question": "Marketplace or your own store?",
+          "answer": "They are not exclusive. The marketplace brings immediate reach in exchange for fees and shared branding; your own store brings margin, brand, and a direct customer relationship. Many small businesses use a marketplace as an additional channel and their own store as the base."
+        },
+        {
+          "question": "Is MiniTiendAI really free?",
+          "answer": "Publishing is free with no subscription: up to two businesses per account, WhatsApp orders with 0% platform commission. Optional services have their own cost: custom domain, expert setup, and integrated payments (1% per confirmed payment plus the provider fee, in a Mexico pilot)."
+        }
+      ],
+      "answer": "The best platform depends on your stage: a marketplace if you want reach without building a brand; Shopify or Tiendanube if the catalog is large and the operation is validated; and if you sell on WhatsApp today with fewer than 50 products, a lightweight no-subscription store like MiniTiendAI is enough to launch this week. Decide with three facts: catalog size, how you get paid, and delivery scale.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online (Mexican market context)"
+        },
+        {
+          "href": "/en/what-is-minitiendai/",
+          "label": "MiniTiendAI model and pricing"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "melhores-plataformas-loja-online",
+      "title": "Melhores plataformas para criar uma loja online no México (2026)",
+      "description": "Comparação honesta de tipos de plataforma para vender online no México: marketplaces, criadores de sites, plataformas de e-commerce e lojas leves com WhatsApp, com critérios de escolha.",
+      "summary": "Não existe a melhor plataforma para todo mundo: existe a plataforma certa para a sua fase. Um catálogo de 15 produtos com pedidos pelo WhatsApp não precisa da mesma ferramenta que uma loja de 2.000 itens com frete nacional. Esta comparação organiza os quatro tipos de solução e as perguntas que decidem qual é a sua.",
+      "cta": "Comparar e criar minha loja",
+      "sections": [
+        {
+          "heading": "Primeiro o tipo de solução, depois a marca",
+          "paragraphs": [
+            "A discussão comum compara marcas, mas a decisão real é entre quatro tipos de solução: marketplaces, criadores de sites genéricos, plataformas de e-commerce especializadas e lojas leves com pedidos pelo WhatsApp. Cada tipo resolve um problema diferente, com custos e curvas de aprendizado diferentes.",
+            "Escolher o tipo errado custa mais que escolher a marca errada: uma loja de bairro com 20 produtos não aproveita a mensalidade de uma plataforma grande, e uma operação com milhares de itens fica pequena com um catálogo simples."
+          ]
+        },
+        {
+          "heading": "Marketplaces: alcance imediato, marca compartilhada",
+          "paragraphs": [
+            "Vender em um marketplace dá acesso a milhões de compradores que já buscam ali, com logística e recebimento resolvidos. Em troca, você paga comissão por venda, disputa posição dentro do próprio canal e o cliente fica cadastrado na plataforma, não no seu negócio.",
+            "Para muitos pequenos negócios o marketplace funciona como canal adicional, não como base própria. A combinação habitual é marketplace para alcance e loja própria para margem, marca e clientes recorrentes."
+          ],
+          "bullets": [
+            "A favor: tráfego existente, logística e recebimento integrados",
+            "Contra: comissão por venda, concorrência interna, sem relação direta com o cliente",
+            "Encaixa quando: você quer alcance extra mantendo o seu próprio canal"
+          ]
+        },
+        {
+          "heading": "Plataformas de e-commerce especializadas: ferramenta completa",
+          "paragraphs": [
+            "Plataformas como Shopify ou Nuvemshop oferecem loja completa, pagamentos, frete e integrações por uma assinatura mensal. São o padrão para catálogos grandes, variações complexas e operações com estoque sério, com blogs e comunidades maduras.",
+            "O custo não é só a mensalidade: é o tempo de configuração inicial e a manutenção do catálogo. Para uma operação consolidada com muitos itens costumam ser a escolha certa; para validar uma ideia com 15 produtos, a ferramenta costuma ser maior que o problema."
+          ],
+          "bullets": [
+            "A favor: funções completas, escalabilidade, ecossistema de apps",
+            "Contra: mensalidade, curva de configuração, superdimensionadas para catálogos pequenos",
+            "Encaixa quando: o catálogo é grande e a demanda já foi validada"
+          ]
+        },
+        {
+          "heading": "Criadores de sites genéricos: flexibilidade com trabalho",
+          "paragraphs": [
+            "Os criadores de sites genéricos permitem montar qualquer página, inclusive uma loja. Oferecem liberdade de design e preço de entrada baixo, mas as funções de comércio (carrinho, estoque, pedidos) costumam ser módulos agregados e a configuração fica totalmente por sua conta.",
+            "Encaixam quando o site é principalmente uma vitrine da marca e a venda é secundária. Se o coração do negócio é vender todo dia, o tempo mantendo o site disputa com o tempo de atender clientes."
+          ],
+          "bullets": [
+            "A favor: flexibilidade de design, custo de entrada baixo",
+            "Contra: o comércio é um módulo, toda a manutenção é sua",
+            "Encaixa quando: o site é vitrine e vender não é o fluxo principal"
+          ]
+        },
+        {
+          "heading": "Lojas leves com pedidos pelo WhatsApp: começar hoje",
+          "paragraphs": [
+            "O quarto tipo é o que corresponde à maioria dos micro negócios do México e da América Latina: uma loja simples com catálogo e carrinho que envia o pedido estruturado para o seu WhatsApp, sem mensalidade. É o modelo do MiniTiendAI: você descreve o negócio, a IA monta uma base editável, publica grátis e recebe como já recebe.",
+            "As vantagens são velocidade e risco zero de assinatura; o limite é honesto: se a operação crescer para milhares de itens, estoques complexos ou frete nacional em massa, no dia em que precisar de uma plataforma grande você chegará com vendas validadas e migrará sem dor."
+          ],
+          "bullets": [
+            "A favor: começo em zero pesos, sem mensalidade, pedidos no seu chat",
+            "Contra: funções avançadas de estoque e logística limitadas",
+            "Encaixa quando: você vende pelo WhatsApp ou redes e quer seu próprio link nesta semana"
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/criar-loja-online-com-ia/",
+              "label": "Como criar a loja com IA passo a passo"
+            },
+            {
+              "href": "/pt/blog/quanto-custa-loja-virtual/",
+              "label": "Quanto custa cada caminho em pesos"
+            }
+          ]
+        },
+        {
+          "heading": "As perguntas que decidem a sua plataforma",
+          "paragraphs": [
+            "Antes de comparar preços, responda estas cinco perguntas. Quantos produtos você tem hoje? Como o seu cliente paga hoje? Quem sobe e mantém o catálogo? Você vende na mesma cidade ou envia para todo o país? E o que acontece com o seu catálogo e os seus dados se você trocar de ferramenta amanhã?"
+          ],
+          "bullets": [
+            "Menos de 50 produtos: comece leve; mais de 500: plataforma completa",
+            "Se o cliente já paga por transferência ou na entrega, não force checkout próprio no início",
+            "Quem mantém o catálogo define quanta ferramenta você precisa",
+            "A escala de entrega (bairro vs. nacional) pesa mais que o design",
+            "Pergunte sempre como exportar produtos e clientes: evite o aprisionamento",
+            "Temporada alta chegando: para vender no Buen Fin (13 a 17 de novembro) ou no Natal, escolha o que você publica hoje, não o que leva três semanas para configurar"
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/guia-buen-fin-2026-loja-online/",
+              "label": "Prepare a loja para a temporada de descontos com datas"
+            }
+          ]
+        },
+        {
+          "heading": "Onde o MiniTiendAI encaixa (e onde não encaixa)",
+          "paragraphs": [
+            "Com transparência: o MiniTiendAI é a opção do quarto tipo. Loja ou cardápio digital com catálogo e carrinho, base criada com IA que você corrige, publicação grátis sem mensalidade, pedidos pelo WhatsApp com 0% de comissão da plataforma e até dois negócios por conta gratuita. Os pagamentos integrados são opcionais (1% por pagamento confirmado mais tarifa do provedor) e estão em piloto no México.",
+            "Não é a ferramenta certa se você precisa de estoque multi-armazém ou de um site institucional complexo. É a ferramenta certa se hoje você vende pelo WhatsApp, Instagram ou balcão e quer um link próprio, claro e grátis onde o cliente monta o pedido."
+          ],
+          "links": [
+            {
+              "href": "/pt/o-que-e-minitiendai/",
+              "label": "Ver o que é o MiniTiendAI"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Ver lojas reais publicadas"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Qual é a melhor plataforma para vender online no México?",
+          "answer": "Depende da sua fase. Para catálogos pequenos e vendas pelo WhatsApp, uma loja leve sem mensalidade como o MiniTiendAI permite começar hoje sem risco. Para catálogos grandes com estoque complexo, plataformas de assinatura como Shopify ou Nuvemshop costumam ser a escolha certa. O melhor primeiro passo é definir quantos produtos você vende e como o seu cliente paga."
+        },
+        {
+          "question": "Shopify ou Nuvemshop: qual escolher?",
+          "answer": "As duas são plataformas sérias de e-commerce, com assinatura mensal e ferramentas completas. A comparação mais relevante é outra: se a sua operação ainda não justifica uma mensalidade, comece grátis e migre depois com vendas validadas. Nenhuma decisão de plataforma é para sempre se você puder exportar seus dados."
+        },
+        {
+          "question": "Melhor marketplace ou loja própria?",
+          "answer": "Não são excludentes. O marketplace traz alcance imediato em troca de comissões e marca compartilhada; a loja própria traz margem, marca e relação direta com o cliente. Muitos pequenos negócios usam marketplace como canal adicional e a loja própria como base."
+        },
+        {
+          "question": "O MiniTiendAI é grátis de verdade?",
+          "answer": "Publicar é grátis e sem mensalidade: até dois negócios por conta, pedidos pelo WhatsApp com 0% de comissão da plataforma. Os serviços opcionais têm custo próprio: domínio próprio, ajuda especializada e pagamentos integrados (1% por pagamento confirmado mais a tarifa do provedor, em piloto no México)."
+        }
+      ],
+      "answer": "A melhor plataforma depende da sua fase: marketplace se você quer alcance sem marca própria; Shopify ou Tiendanube se o catálogo é grande e a operação já está validada; e se você vende pelo WhatsApp hoje com menos de 50 produtos, uma loja leve sem mensalidade como o MiniTiendAI basta para começar nesta semana. Decida com três dados: tamanho do catálogo, forma de recebimento e escala de entrega.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online (contexto do mercado mexicano)"
+        },
+        {
+          "href": "/pt/o-que-e-minitiendai/",
+          "label": "Modelo e preços do MiniTiendAI"
+        }
+      ]
+    }
+  }
+}

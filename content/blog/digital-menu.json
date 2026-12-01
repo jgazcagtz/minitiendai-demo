@@ -1,0 +1,374 @@
+{
+  "id": "digital-menu",
+  "publishedAt": "2026-08-25",
+  "updatedAt": "2026-09-05",
+  "category": "digital-menu",
+  "translations": {
+    "es": {
+      "slug": "menu-digital-restaurante-whatsapp",
+      "title": "Qué debe tener un menú digital para restaurante",
+      "description": "Guía práctica para crear un menú digital claro en celular y recibir pedidos detallados por WhatsApp.",
+      "summary": "Organiza categorías, productos, precios y pedidos para que tus clientes encuentren lo que buscan y envíen una solicitud completa.",
+      "cta": "Crear un menú digital",
+      "sections": [
+        {
+          "heading": "Publica y prueba un menú digital de MiniTiendAI",
+          "image": { "src": "/assets/images/guides/restaurant-es.png", "alt": "Demostración de restaurante de MiniTiendAI en español con categorías y pedido por WhatsApp", "width": 1280, "height": 900, "caption": "Interfaz real del menú de demostración de MiniTiendAI. El restaurante, los platillos y los precios son ejemplos editables; no representan resultados de un negocio." },
+          "paragraphs": [
+            "Al crear el negocio, elige Menú digital para conservar el formato correcto. Puedes comenzar con IA o una plantilla y después editar platillos y categorías desde el dashboard. Revisa ingredientes, porciones, precios y disponibilidad con quien prepara los alimentos; elimina datos inventados por la IA. Publica el enlace y prueba el QR en una mesa o mostrador con otro teléfono. Agrega una bebida y un platillo al carrito y comprueba el resumen de WhatsApp. Confirma por conversación las sustituciones, el pago y el tiempo de preparación."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-create-first-store",
+              "label": "Ver los pasos en el centro de ayuda"
+            },
+            {
+              "href": "/store.html?demo=restaurant&lang=es",
+              "label": "Probar la demostración"
+            }
+          ]
+        },
+        {
+          "heading": "Un menú digital debe ayudar a decidir, no solo mostrar productos",
+          "paragraphs": [
+            "Un menú digital no es una fotografía de la carta impresa ni una lista interminable de platillos. Es una herramienta de venta y operación: debe ayudar al cliente a entender la oferta, comparar opciones, resolver dudas básicas y enviar un pedido sin esfuerzo innecesario. Cuando la información está ordenada, también disminuyen los mensajes para preguntar precios, tamaños o ingredientes.",
+            "Piensa primero en la situación real de uso. Muchas personas abrirán el enlace desde un celular, con poca señal, mientras conversan con alguien más o deciden qué comer en pocos minutos. Por eso conviene priorizar velocidad, lectura sencilla y acciones evidentes. Una animación vistosa nunca compensa una categoría confusa, un precio oculto o un botón de pedido difícil de encontrar."
+          ]
+        },
+        {
+          "heading": "Organiza la carta según la forma en que compra tu cliente",
+          "paragraphs": [
+            "Las categorías funcionan como atajos mentales. En un restaurante pueden ser desayunos, entradas, platos fuertes, bebidas, postres y extras; en una cafetería quizá convenga separar bebidas calientes, bebidas frías, alimentos y paquetes. Evita crear categorías para uno o dos productos si eso obliga al cliente a saltar entre demasiadas pantallas.",
+            "Dentro de cada categoría, coloca primero las opciones más buscadas, los productos disponibles y los combos fáciles de entender. Si existe una secuencia natural —por ejemplo, elegir tamaño, sabor y complemento— refléjala en el orden del menú. Usa nombres consistentes: si dices “tamaño mediano” en un producto, no lo cambies a “M” sin explicación en el siguiente."
+          ],
+          "bullets": [
+            "Mantén entre cinco y ocho categorías principales cuando sea posible.",
+            "Separa extras y complementos de los productos completos.",
+            "Oculta temporalmente lo agotado en lugar de dejar que llegue al pedido.",
+            "Incluye una búsqueda si el catálogo es amplio.",
+            "Usa filtros solo cuando realmente reduzcan el tiempo de decisión."
+          ]
+        },
+        {
+          "heading": "Escribe fichas de producto que respondan preguntas reales",
+          "paragraphs": [
+            "Cada producto necesita un nombre reconocible, precio vigente y una descripción breve. Explica qué incluye, su tamaño o porción y el rasgo que lo diferencia. “Hamburguesa especial” dice poco; “hamburguesa de res con queso, cebolla caramelizada y papas” permite decidir. Evita adjetivos vacíos como “increíble” o “la mejor” si no aportan información comprobable.",
+            "Las fotografías deben parecerse a lo que entregas. Una imagen luminosa y bien encuadrada ayuda, pero una foto genérica que muestra ingredientes o porciones distintas crea expectativas incorrectas. Comprime las imágenes para que carguen rápido y mantén una proporción visual consistente. Si todavía no tienes buenas fotos, una ficha clara es preferible a una imagen engañosa."
+          ],
+          "bullets": [
+            "Aclara si el precio cambia por tamaño, variante o complemento.",
+            "Menciona los ingredientes principales y opciones de personalización.",
+            "Identifica productos picantes, vegetarianos u otras características útiles.",
+            "Informa sobre alérgenos con cuidado y según las reglas aplicables a tu negocio.",
+            "No prometas disponibilidad permanente si depende del inventario del día."
+          ]
+        },
+        {
+          "heading": "Diseña primero para la experiencia en celular",
+          "paragraphs": [
+            "En una pantalla pequeña, el cliente debe poder leer sin ampliar, tocar botones sin equivocarse y regresar a la categoría anterior sin perder su selección. Los controles principales —categorías, carrito y pedido— necesitan nombres claros y áreas táctiles cómodas. Los avisos importantes no deben quedar cubiertos por barras flotantes, ventanas de promoción o el teclado.",
+            "Prueba el menú con distintos tamaños de pantalla y con una conexión lenta. Revisa que los títulos largos se acomoden, que los precios no se corten y que el carrito siga siendo accesible al aumentar el tamaño del texto. También navega usando teclado y verifica que el foco sea visible; la accesibilidad mejora la experiencia de muchas personas y suele revelar problemas de interfaz antes de publicar."
+          ]
+        },
+        {
+          "heading": "Convierte el carrito en un pedido claro por WhatsApp",
+          "paragraphs": [
+            "WhatsApp puede ser el canal de confirmación sin obligar al cliente a redactar todo desde cero. El carrito debe preparar un mensaje legible con productos, cantidades, variantes, extras, notas y total estimado. Antes de abrir la conversación, muestra un resumen para que la persona pueda corregir un artículo o cambiar una cantidad.",
+            "Aclara que enviar el mensaje es una solicitud y explica cuándo queda confirmado el pedido. El restaurante aún puede necesitar validar disponibilidad, zona de entrega, costo de envío y tiempo de preparación. Esa precisión evita que el cliente interprete el carrito como un pago o una confirmación automática cuando el proceso depende de una respuesta humana."
+          ],
+          "bullets": [
+            "Incluye el nombre del cliente solo si es necesario para atender el pedido.",
+            "Pide dirección y referencias dentro del chat, no en campos públicos.",
+            "Separa subtotal, envío y total cuando esos importes ya sean conocidos.",
+            "Muestra el horario de atención antes de enviar a WhatsApp.",
+            "Usa un número empresarial que el equipo pueda revisar con constancia."
+          ]
+        },
+        {
+          "heading": "Mantén precios, horarios y disponibilidad bajo control",
+          "paragraphs": [
+            "Un menú útil requiere mantenimiento. Define quién actualiza precios, pausa productos agotados y revisa mensajes pendientes. Si varias personas atienden WhatsApp, acuerden cómo marcar solicitudes nuevas, confirmadas, en preparación, enviadas y canceladas. No hace falta un sistema complejo al inicio, pero sí una responsabilidad clara para evitar pedidos duplicados o sin respuesta.",
+            "Publica horarios de cocina, zonas de entrega, métodos de pago aceptados y condiciones relevantes antes de que el cliente termine el pedido. Si un precio o costo de envío puede variar, dilo con lenguaje directo. Revisa también promociones con fecha de término: una oferta vencida en el menú genera fricción y obliga al equipo a negociar una expectativa que pudo prevenirse."
+          ]
+        },
+        {
+          "heading": "Publica una versión sencilla, pruébala y mejora con evidencia",
+          "paragraphs": [
+            "Antes de compartir el enlace, realiza pedidos de prueba desde al menos dos celulares. Pide a otra persona que encuentre un producto específico, agregue una variante y llegue a WhatsApp sin recibir instrucciones. Observa dónde duda: esa pausa suele indicar una etiqueta confusa, información ausente o un control poco visible.",
+            "Después de publicar, registra preguntas repetidas, productos buscados y solicitudes abandonadas. No necesitas medir cada toque para aprender. Si varias personas preguntan si un combo incluye bebida, agrega el dato. Si el equipo recibe mensajes fuera de horario, mejora el aviso. Los cambios pequeños y frecuentes mantienen el menú alineado con la operación real y con la manera en que compran tus clientes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Necesito aceptar pagos en línea para usar un menú digital?",
+          "answer": "No. Puedes usar el menú para organizar productos y preparar solicitudes por WhatsApp, y después confirmar disponibilidad, entrega y forma de pago con el cliente. Si incorporas pagos en línea más adelante, explica claramente en qué momento se cobra y cuándo se confirma el pedido."
+        },
+        {
+          "question": "¿Cuántas fotos debe tener cada producto?",
+          "answer": "Una fotografía buena y fiel suele ser suficiente. Prioriza luz, encuadre consistente y semejanza con la porción entregada. Si no tienes una imagen representativa, publica una descripción precisa y añade la foto cuando puedas producirla con calidad."
+        },
+        {
+          "question": "¿Cada cuánto conviene actualizar el menú?",
+          "answer": "Actualiza de inmediato cualquier cambio de precio, disponibilidad u horario. Además, haz una revisión breve al inicio de la jornada y una revisión completa semanal para detectar promociones vencidas, enlaces rotos, descripciones incompletas o datos de contacto incorrectos."
+        }
+      ],
+      "answer": "Organiza categorías, productos, precios y pedidos para que tus clientes encuentren lo que buscan y envíen una solicitud completa.",
+      "sources": [
+        {
+          "href": "/kb.html#help-create-first-store",
+          "label": "Guía de MiniTiendAI revisada con el flujo del producto"
+        }
+      ]
+    },
+    "en": {
+      "slug": "digital-menu-restaurant-whatsapp",
+      "title": "What a restaurant digital menu should include",
+      "description": "A practical guide to building a clear, mobile-friendly digital menu that sends well-organized order requests to WhatsApp.",
+      "summary": "Structure categories, product details, pricing, and the ordering flow so customers can find what they want and send a complete request.",
+      "cta": "Create a digital menu",
+      "sections": [
+        {
+          "heading": "Publish and test a MiniTiendAI digital menu",
+          "image": { "src": "/assets/images/guides/restaurant-en.png", "alt": "MiniTiendAI restaurant demonstration in English with categories and WhatsApp ordering", "width": 1280, "height": 900, "caption": "Actual interface of the MiniTiendAI demonstration menu. The restaurant, dishes and prices are editable examples, not a business’s results." },
+          "paragraphs": [
+            "Choose Digital menu when creating the business so its format is correct. Start with AI or a template, then edit dishes and categories in the dashboard. Review ingredients, portions, prices and availability with the person preparing the food; remove any information invented by AI. Publish the link and test its QR code at a table or counter on another phone. Add a drink and a dish to the cart and check the WhatsApp summary. Confirm substitutions, payment and preparation time in the conversation."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-create-first-store",
+              "label": "See the steps in the help center"
+            },
+            {
+              "href": "/store.html?demo=restaurant&lang=en",
+              "label": "Try the demonstration"
+            }
+          ]
+        },
+        {
+          "heading": "A digital menu should support a decision, not just display items",
+          "paragraphs": [
+            "A digital menu is not a photograph of a printed menu or an endless list of dishes. It is both a sales and an operations tool: it should help customers understand the offer, compare choices, answer basic questions, and submit an order without unnecessary effort. Clear information also reduces messages asking about prices, serving sizes, or ingredients.",
+            "Start with the real setting in which people will use it. Many customers will open the link on a phone, with a limited connection, while talking to someone else or choosing a meal in a few minutes. Speed, readable content, and obvious actions matter more than decoration. An impressive animation cannot make up for confusing categories, hidden prices, or a hard-to-find order button."
+          ]
+        },
+        {
+          "heading": "Organize the menu around the way customers shop",
+          "paragraphs": [
+            "Categories are mental shortcuts. A restaurant might use breakfast, starters, mains, drinks, desserts, and extras; a coffee shop may be clearer with hot drinks, cold drinks, food, and bundles. Avoid creating a separate category for one or two items when that forces customers to jump through too many screens.",
+            "Within each category, lead with popular choices, available items, and bundles that are easy to understand. If there is a natural sequence—such as choosing a size, flavor, and side—reflect it in the menu order. Keep naming consistent: if one item says “medium,” do not switch to an unexplained “M” on the next one."
+          ],
+          "bullets": [
+            "Keep the main navigation to roughly five to eight categories when practical.",
+            "Separate add-ons and sides from complete products.",
+            "Temporarily hide sold-out items before they reach the order.",
+            "Add search when the catalog is large.",
+            "Use filters only when they genuinely shorten the decision."
+          ]
+        },
+        {
+          "heading": "Write product details that answer real questions",
+          "paragraphs": [
+            "Every item needs a recognizable name, current price, and short description. State what is included, the size or serving, and the feature that makes it distinct. “Special burger” offers little guidance; “beef burger with cheese, caramelized onions, and fries” helps someone decide. Avoid empty claims such as “amazing” or “the best” when they provide no useful evidence.",
+            "Photos should resemble what you actually serve. A bright, well-framed image helps, but a generic picture with different ingredients or portion sizes creates the wrong expectation. Compress images so the page loads quickly and use a consistent aspect ratio. Until you have strong photography, accurate written information is more useful than a misleading image."
+          ],
+          "bullets": [
+            "Explain when the price changes by size, option, or add-on.",
+            "Name the main ingredients and available customizations.",
+            "Identify spicy, vegetarian, or otherwise useful product attributes.",
+            "Handle allergen information carefully and follow rules that apply to your business.",
+            "Do not promise permanent availability when stock changes daily."
+          ]
+        },
+        {
+          "heading": "Design for the mobile experience first",
+          "paragraphs": [
+            "On a small screen, customers should be able to read without zooming, tap without repeated mistakes, and return to a category without losing their selection. Primary controls—categories, cart, and ordering—need plain labels and comfortable touch areas. Floating bars, promotion windows, and the keyboard should not cover important notices or actions.",
+            "Test several screen sizes and a slower connection. Check that long titles wrap properly, prices remain visible, and the cart still works when text size is increased. Navigate with a keyboard as well and confirm that focus is visible. Accessibility supports more customers and often exposes interface problems before launch."
+          ]
+        },
+        {
+          "heading": "Turn the cart into a clear WhatsApp request",
+          "paragraphs": [
+            "WhatsApp can be the confirmation channel without making customers type the entire order again. The cart should prepare a readable message with items, quantities, options, add-ons, notes, and an estimated total. Show a review step before opening the conversation so the customer can remove an item or correct a quantity.",
+            "State that sending the message submits a request, and explain when the order becomes confirmed. The restaurant may still need to verify stock, delivery area, delivery fee, and preparation time. This distinction prevents customers from treating a cart submission as payment or automatic acceptance when a staff response is still required."
+          ],
+          "bullets": [
+            "Collect a customer name only when it is needed to handle the request.",
+            "Ask for an address and directions inside the private chat, not in public fields.",
+            "Separate subtotal, delivery, and total when those amounts are already known.",
+            "Display service hours before sending customers to WhatsApp.",
+            "Use a business number that the team can monitor consistently."
+          ]
+        },
+        {
+          "heading": "Keep prices, hours, and availability under control",
+          "paragraphs": [
+            "A useful menu requires ownership. Decide who updates prices, pauses sold-out products, and reviews unanswered messages. If several people handle WhatsApp, agree on how to mark requests as new, confirmed, preparing, dispatched, or canceled. A small restaurant may not need complex software at first, but it does need clear responsibility to prevent duplicate or missed orders.",
+            "Publish kitchen hours, delivery areas, accepted payment methods, and important conditions before the customer finishes the request. If a price or delivery fee may change, say so directly. Review time-limited promotions too: an expired offer creates friction and forces staff to resolve an expectation that the menu could have prevented."
+          ]
+        },
+        {
+          "heading": "Launch a simple version, test it, and improve from evidence",
+          "paragraphs": [
+            "Before sharing the link, place test orders from at least two phones. Ask another person to find a specific dish, choose an option, and reach WhatsApp without coaching. Watch where they pause. That hesitation often points to a confusing label, missing detail, or control that is not visible enough.",
+            "After launch, keep track of repeated questions, frequently requested products, and incomplete requests. You do not need to measure every tap to learn. If several people ask whether a bundle includes a drink, add the answer. If messages arrive outside service hours, improve the notice. Small, regular updates keep the menu aligned with actual operations and customer behavior."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do I need to accept online payments to use a digital menu?",
+          "answer": "No. The menu can organize products and prepare WhatsApp requests while you confirm availability, delivery, and payment with each customer. If you add online payments later, clearly explain when the charge occurs and when the order is accepted."
+        },
+        {
+          "question": "How many photos should each item have?",
+          "answer": "One accurate, high-quality photo is usually enough. Prioritize good light, consistent framing, and a portion that matches what customers receive. If you do not have a representative image, use a precise description and add photography when you can produce it properly."
+        },
+        {
+          "question": "How often should a digital menu be updated?",
+          "answer": "Update price, availability, and service-hour changes immediately. Also run a brief check before service and a complete weekly review for expired offers, broken links, missing details, and incorrect contact information."
+        }
+      ],
+      "answer": "Structure categories, product details, pricing, and the ordering flow so customers can find what they want and send a complete request.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-create-first-store",
+          "label": "MiniTiendAI guide reviewed against the product workflow"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "cardapio-digital-restaurante-whatsapp",
+      "title": "O que um cardápio digital de restaurante deve ter",
+      "description": "Guia prático para criar um cardápio digital claro, rápido no celular e preparado para enviar pedidos bem detalhados pelo WhatsApp.",
+      "summary": "Organize categorias, produtos, preços e o fluxo do pedido para o cliente encontrar o que deseja e enviar uma solicitação completa.",
+      "cta": "Criar um cardápio digital",
+      "sections": [
+        {
+          "heading": "Publique e teste um cardápio digital do MiniTiendAI",
+          "image": { "src": "/assets/images/guides/restaurant-pt.png", "alt": "Demonstração de restaurante do MiniTiendAI em português com categorias e pedidos pelo WhatsApp", "width": 1280, "height": 900, "caption": "Interface real do cardápio de demonstração do MiniTiendAI. O restaurante, os pratos e os preços são exemplos editáveis, não resultados de um negócio." },
+          "paragraphs": [
+            "Escolha Cardápio digital ao criar o negócio para manter o formato correto. Comece com IA ou um modelo e depois edite pratos e categorias no painel. Confira ingredientes, porções, preços e disponibilidade com quem prepara a comida; remova informações inventadas pela IA. Publique o link e teste o QR code em uma mesa ou balcão com outro celular. Adicione uma bebida e um prato ao carrinho e confira o resumo do WhatsApp. Confirme substituições, pagamento e tempo de preparo na conversa."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-create-first-store",
+              "label": "Veja os passos na central de ajuda"
+            },
+            {
+              "href": "/store.html?demo=restaurant&lang=pt",
+              "label": "Testar a demonstração"
+            }
+          ]
+        },
+        {
+          "heading": "Um cardápio digital deve ajudar na decisão, não apenas exibir itens",
+          "paragraphs": [
+            "Um cardápio digital não é uma fotografia do menu impresso nem uma lista interminável de pratos. Ele é uma ferramenta de venda e de operação: deve ajudar o cliente a entender a oferta, comparar opções, resolver dúvidas básicas e enviar um pedido sem esforço desnecessário. Informações claras também reduzem mensagens perguntando preço, tamanho da porção ou ingredientes.",
+            "Comece pensando na situação real de uso. Muitas pessoas abrirão o link pelo celular, com conexão limitada, enquanto conversam com alguém ou decidem o que comer em poucos minutos. Velocidade, leitura simples e ações evidentes valem mais do que decoração. Uma animação bonita não compensa categorias confusas, preços escondidos ou um botão de pedido difícil de encontrar."
+          ]
+        },
+        {
+          "heading": "Organize o cardápio de acordo com a forma de compra do cliente",
+          "paragraphs": [
+            "As categorias funcionam como atalhos mentais. Um restaurante pode usar café da manhã, entradas, pratos principais, bebidas, sobremesas e adicionais; para uma cafeteria, talvez seja melhor separar bebidas quentes, bebidas geladas, alimentos e combos. Evite criar uma categoria para apenas um ou dois itens quando isso obriga o cliente a navegar por telas demais.",
+            "Dentro de cada categoria, apresente primeiro as opções mais procuradas, os itens disponíveis e os combos fáceis de entender. Se houver uma sequência natural — como escolher tamanho, sabor e acompanhamento — reflita essa ordem no cardápio. Mantenha os nomes consistentes: se você usa “tamanho médio” em um produto, não troque por um “M” sem explicação no seguinte."
+          ],
+          "bullets": [
+            "Mantenha aproximadamente cinco a oito categorias principais quando for viável.",
+            "Separe adicionais e acompanhamentos dos produtos completos.",
+            "Oculte temporariamente itens esgotados antes que cheguem ao pedido.",
+            "Inclua uma busca quando o catálogo for grande.",
+            "Use filtros apenas quando eles realmente reduzirem o tempo de decisão."
+          ]
+        },
+        {
+          "heading": "Escreva detalhes de produto que respondam a dúvidas reais",
+          "paragraphs": [
+            "Cada item precisa de nome reconhecível, preço atualizado e descrição curta. Informe o que está incluído, o tamanho ou a porção e a característica que o diferencia. “Hambúrguer especial” explica pouco; “hambúrguer bovino com queijo, cebola caramelizada e fritas” ajuda a decidir. Evite afirmações vazias como “incrível” ou “o melhor” quando elas não acrescentam informação útil.",
+            "As fotos devem se parecer com o que você realmente entrega. Uma imagem clara e bem enquadrada ajuda, mas uma foto genérica com ingredientes ou porções diferentes cria a expectativa errada. Comprima os arquivos para que a página carregue rápido e mantenha uma proporção visual consistente. Até ter boas fotos, uma descrição fiel é melhor do que uma imagem enganosa."
+          ],
+          "bullets": [
+            "Explique quando o preço muda conforme tamanho, opção ou adicional.",
+            "Informe os ingredientes principais e as personalizações disponíveis.",
+            "Identifique itens picantes, vegetarianos ou outras características úteis.",
+            "Trate informações sobre alérgenos com cuidado e siga as regras aplicáveis ao negócio.",
+            "Não prometa disponibilidade permanente quando o estoque muda todos os dias."
+          ]
+        },
+        {
+          "heading": "Projete primeiro para a experiência no celular",
+          "paragraphs": [
+            "Em uma tela pequena, o cliente deve conseguir ler sem ampliar, tocar sem errar repetidamente e voltar para a categoria sem perder a seleção. Os controles principais — categorias, carrinho e pedido — precisam de nomes diretos e áreas de toque confortáveis. Barras flutuantes, janelas promocionais e o teclado não devem cobrir avisos ou ações importantes.",
+            "Teste diferentes tamanhos de tela e uma conexão mais lenta. Confira se títulos longos quebram corretamente, se os preços continuam visíveis e se o carrinho funciona ao aumentar o tamanho do texto. Navegue também com o teclado e verifique se o foco aparece. A acessibilidade atende mais pessoas e costuma revelar problemas da interface antes da publicação."
+          ]
+        },
+        {
+          "heading": "Transforme o carrinho em uma solicitação clara no WhatsApp",
+          "paragraphs": [
+            "O WhatsApp pode ser o canal de confirmação sem obrigar o cliente a digitar o pedido inteiro novamente. O carrinho deve preparar uma mensagem legível com itens, quantidades, opções, adicionais, observações e total estimado. Mostre uma etapa de revisão antes de abrir a conversa para a pessoa remover um produto ou corrigir uma quantidade.",
+            "Deixe claro que o envio da mensagem cria uma solicitação e explique quando o pedido será confirmado. O restaurante ainda pode precisar validar estoque, área de entrega, taxa e tempo de preparo. Essa distinção evita que o cliente interprete o carrinho como pagamento ou aceite automático quando ainda é necessária uma resposta da equipe."
+          ],
+          "bullets": [
+            "Peça o nome do cliente apenas quando ele for necessário para atender a solicitação.",
+            "Solicite endereço e referências dentro da conversa privada, não em campos públicos.",
+            "Separe subtotal, entrega e total quando esses valores já forem conhecidos.",
+            "Mostre o horário de atendimento antes de encaminhar o cliente ao WhatsApp.",
+            "Use um número comercial que a equipe consiga acompanhar com frequência."
+          ]
+        },
+        {
+          "heading": "Mantenha preços, horários e disponibilidade sob controle",
+          "paragraphs": [
+            "Um cardápio útil exige responsabilidade definida. Decida quem atualiza preços, pausa produtos esgotados e revisa mensagens sem resposta. Se várias pessoas atendem pelo WhatsApp, combinem como marcar solicitações novas, confirmadas, em preparo, enviadas ou canceladas. Um pequeno restaurante talvez não precise de um sistema complexo no início, mas precisa de clareza para evitar pedidos duplicados ou esquecidos.",
+            "Publique horários da cozinha, áreas de entrega, formas de pagamento aceitas e condições importantes antes de o cliente concluir a solicitação. Se um preço ou taxa puder variar, informe isso diretamente. Revise também as promoções com prazo: uma oferta vencida gera atrito e obriga a equipe a resolver uma expectativa que o cardápio poderia ter evitado."
+          ]
+        },
+        {
+          "heading": "Publique uma versão simples, teste e melhore com evidências",
+          "paragraphs": [
+            "Antes de compartilhar o link, faça pedidos de teste em pelo menos dois celulares. Peça para outra pessoa encontrar um prato específico, escolher uma opção e chegar ao WhatsApp sem receber instruções. Observe onde ela hesita. Essa pausa costuma indicar um nome confuso, uma informação ausente ou um controle pouco visível.",
+            "Depois da publicação, registre perguntas repetidas, produtos procurados e solicitações incompletas. Você não precisa medir cada toque para aprender. Se várias pessoas perguntam se um combo inclui bebida, acrescente a resposta. Se chegam mensagens fora do horário, melhore o aviso. Ajustes pequenos e frequentes mantêm o cardápio alinhado à operação real e ao comportamento dos clientes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Preciso aceitar pagamentos online para usar um cardápio digital?",
+          "answer": "Não. O cardápio pode organizar produtos e preparar solicitações pelo WhatsApp enquanto você confirma disponibilidade, entrega e pagamento com o cliente. Se adicionar pagamentos online depois, explique com clareza quando ocorre a cobrança e quando o pedido é aceito."
+        },
+        {
+          "question": "Quantas fotos cada produto deve ter?",
+          "answer": "Uma foto fiel e de boa qualidade costuma ser suficiente. Priorize boa luz, enquadramento consistente e uma porção semelhante à que será entregue. Se não houver uma imagem representativa, use uma descrição precisa e acrescente a foto quando puder produzi-la corretamente."
+        },
+        {
+          "question": "Com que frequência devo atualizar o cardápio?",
+          "answer": "Atualize imediatamente qualquer mudança de preço, disponibilidade ou horário. Além disso, faça uma verificação breve antes do atendimento e uma revisão semanal completa para encontrar promoções vencidas, links quebrados, informações incompletas ou dados de contato incorretos."
+        }
+      ],
+      "answer": "Organize categorias, produtos, preços e o fluxo do pedido para o cliente encontrar o que deseja e enviar uma solicitação completa.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-create-first-store",
+          "label": "Guia do MiniTiendAI revisado com o fluxo do produto"
+        }
+      ]
+    }
+  },
+  "reviewedAt": "2026-09-05",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "product-catalog-conversion",
+    "first-online-sales"
+  ],
+  "starter": {
+    "topic": "digital-menu",
+    "templateId": "mexican-restaurant",
+    "method": "ai",
+    "storeType": "menu"
+  }
+}

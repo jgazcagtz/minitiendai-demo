@@ -1,0 +1,35 @@
+/* Store — Footer */
+
+/* ============================================
+   STORE FOOTER
+   ============================================ */
+.store-footer {
+  text-align: center;
+  padding: var(--space-8) var(--space-6);
+  color: var(--text-light);
+  font-size: var(--text-sm);
+  margin-top: auto;
+}
+
+.store-footer a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-min-size);
+  padding: 0 var(--space-2);
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+@media (hover: hover) {
+  .store-footer a:hover {
+    color: var(--primary-dark);
+  }
+}
+
+.store-footer a:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}

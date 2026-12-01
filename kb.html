@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script src="/js/theme-prepaint.js"></script>
+  <title>Centro de ayuda | MiniTiendAI</title>
+  <meta name="description" content="Guías verificadas de MiniTiendAI para crear, publicar y administrar tu tienda en español, inglés y portugués.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#c81e1e">
+  <link rel="canonical" href="https://minitiendai.com/kb.html">
+  <meta property="og:title" content="Centro de ayuda | MiniTiendAI">
+  <meta property="og:description" content="Guías verificadas para crear, publicar y administrar tu tienda.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://minitiendai.com/kb.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/js/font-loader.js"></script>
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link rel="stylesheet" href="css/components/buttons.css">
+  <link rel="stylesheet" href="css/components/forms.css">
+  <link rel="stylesheet" href="css/components/cards.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/kb.css">
+  <link rel="stylesheet" href="css/forced-colors.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+  <header class="kb-topbar">
+    <a href="/" class="kb-logo" aria-label="MiniTiendAI, inicio">
+      <i class="fas fa-store" aria-hidden="true"></i>
+      <span>MiniTiendAI</span>
+    </a>
+    <div class="kb-topbar-actions">
+      <div class="kb-lang-switch" role="group" aria-label="Idioma">
+        <button type="button" class="kb-lang-btn active" data-kb-locale="es" aria-pressed="true">ES</button>
+        <button type="button" class="kb-lang-btn" data-kb-locale="en" aria-pressed="false">EN</button>
+        <button type="button" class="kb-lang-btn" data-kb-locale="pt" aria-pressed="false">PT</button>
+      </div>
+      <button type="button" class="kb-theme-toggle" aria-label="Cambiar al modo oscuro" aria-pressed="false">
+        <i class="fas fa-moon" aria-hidden="true"></i>
+      </button>
+      <a class="kb-dashboard-link" href="/dashboard.html">Dashboard</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="kb-hero" aria-labelledby="kb-heading">
+      <p class="kb-eyebrow" id="kb-eyebrow">Guías verificadas</p>
+      <h1 id="kb-heading">¿Cómo podemos ayudarte?</h1>
+      <p id="kb-intro">Encuentra instrucciones actualizadas para administrar tu tienda.</p>
+      <div class="kb-search-wrapper">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <label class="sr-only" for="kb-search">Buscar en el centro de ayuda</label>
+        <input id="kb-search" class="kb-search-input" type="search" maxlength="120" autocomplete="off"
+          placeholder="Buscar dominios, productos, pedidos…">
+      </div>
+    </section>
+
+    <div class="kb-container">
+      <nav class="kb-quick-links" id="kb-quick-links" aria-label="Categorías de ayuda">
+        <!--KB_CATEGORY_LINKS-->
+      </nav>
+      <p class="kb-result-status" id="kb-result-status" role="status" aria-live="polite"></p>
+      <div id="kb-articles">
+        <!--KB_ARTICLES-->
+      </div>
+      <section class="kb-no-results" id="kb-no-results" aria-labelledby="kb-no-results-title" hidden>
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <h2 id="kb-no-results-title">No encontramos una guía</h2>
+        <p id="kb-no-results-text">Prueba otras palabras o abre Soporte desde tu dashboard.</p>
+        <a href="/dashboard.html#support" class="kb-support-link" id="kb-support-link">Ir a Soporte</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="kb-footer">
+    <p>© 2026 MiniTiendAI™ · <a href="/terms.html">Términos</a> · <a href="/privacy.html">Privacidad</a></p>
+    <p id="kb-footer-note">La disponibilidad de funciones depende de lo que muestre tu cuenta.</p>
+  </footer>
+
+  <button type="button" class="kb-back-to-top" id="kb-back-to-top" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script id="kb-content-data" type="application/json"><!--KB_DATA--></script>
+  <script src="js/gtag-init.js"></script>
+  <script defer src="/js/growth.js"></script>
+  <script src="js/debug.js"></script>
+  <script src="js/toast.js" defer></script>
+  <script src="js/error-handler.js"></script>
+  <script src="js/darkmode.js"></script>
+  <script src="js/kb.js"></script>
+  <script type="module" src="js/affiliate-config.js"></script>
+</body>
+</html>

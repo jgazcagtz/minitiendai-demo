@@ -1,0 +1,245 @@
+/* Dashboard — Mobile bottom navigation */
+
+/* =========================================
+   NEW FEATURE: Mobile Bottom Navigation
+   ========================================= */
+.mobile-bottom-nav {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  min-height: calc(64px + env(safe-area-inset-bottom, 0px));
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-top: 1px solid var(--border-color);
+  z-index: var(--z-dropdown);
+  padding: 0 max(var(--space-2), env(safe-area-inset-right, 0px)) 0 max(var(--space-2), env(safe-area-inset-left, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.06);
+}
+
+.mobile-bottom-nav-items {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-decoration: none;
+  color: var(--text-tertiary);
+  font-size: var(--text-2xs);
+  font-weight: 600;
+  flex: 1 1 20%;
+  min-height: 44px;
+  min-width: 0;
+  padding: var(--space-2) var(--space-1);
+  border-radius: var(--radius-md);
+  transition: var(--transition-fast);
+  position: relative;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+.mobile-nav-item i {
+  font-size: var(--text-xl);
+  transition: var(--transition-fast);
+}
+
+.mobile-nav-item span {
+  white-space: nowrap;
+}
+
+/* Pending-orders count on the mobile Orders button (2026-11 growth sprint).
+   The sidebar #orders-badge equivalent for the phone layout. */
+.mobile-nav-item .nav-cart-badge {
+  position: absolute;
+  top: 2px;
+  right: 50%;
+  transform: translateX(140%);
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--primary-color, #ff3131);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+}
+
+.mobile-nav-item .nav-cart-badge.hidden {
+  display: none;
+}
+
+.mobile-nav-item.active {
+  color: var(--primary-color);
+}
+
+.mobile-nav-item.active i {
+  transform: scale(1.15);
+}
+
+.mobile-nav-item.active::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 3px;
+  background: var(--primary-gradient);
+  border-radius: 0 0 3px 3px;
+}
+
+.mobile-nav-item:active {
+  transform: scale(0.92);
+}
+
+.mobile-section-switcher {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -12px 32px rgba(15, 23, 42, 0.18);
+  display: none;
+  left: 0;
+  max-height: min(80dvh, calc(100dvh - 64px - env(safe-area-inset-bottom, 0px)));
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-4);
+  position: fixed;
+  right: 0;
+  z-index: calc(var(--z-dropdown) + 1);
+}
+
+.mobile-section-switcher:not(.hidden) {
+  display: block;
+}
+
+.mobile-section-switcher-header {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+  min-height: 44px;
+  position: sticky;
+  top: calc(var(--space-4) * -1);
+  z-index: 1;
+  background: var(--bg-surface);
+  padding-block: var(--space-2);
+}
+
+.mobile-section-switcher-header button {
+  align-items: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+  flex: 0 0 44px;
+}
+
+.mobile-section-switcher-header button:focus-visible,
+.mobile-section-switcher-grid button:focus-visible,
+.mobile-nav-item:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.mobile-section-switcher-grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.mobile-section-switcher-grid button {
+  align-items: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  gap: var(--space-2);
+  min-height: 72px;
+  padding: var(--space-3) var(--space-2);
+}
+
+.mobile-section-switcher-grid button i {
+  color: var(--primary-color);
+  font-size: var(--text-lg);
+}
+
+.workflow-mobile-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mobile-section-group {
+  background: color-mix(in srgb, var(--bg-secondary) 82%, var(--bg-surface));
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.mobile-section-group > span {
+  color: var(--text-tertiary);
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.mobile-section-switcher-grid .mobile-section-group button {
+  background: var(--bg-surface);
+  min-height: 56px;
+}
+
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    display: block;
+  }
+
+  /* Add padding so content doesn't hide behind bottom nav */
+  .content-wrapper {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px) + 1rem);
+  }
+
+  /* Support already lives inside Más; remove competing commercial FABs. */
+  .mt-wa-widget,
+  #floating-upgrade-cta,
+  .floating-upgrade-cta {
+    display: none !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .mobile-section-switcher-grid,
+  .workflow-mobile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workflow-mobile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

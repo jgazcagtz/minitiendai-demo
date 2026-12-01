@@ -1,0 +1,241 @@
+/* Dashboard — Stats & Cards */
+
+/* =========================================
+   Stats & Cards — compact, token-driven
+   (ui audit 2026-11: gradient bars, shine overlays, per-card color rotation
+   and icon scale/rotate removed; the dashboard stays task-focused)
+   ========================================= */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.stat-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  transition: var(--transition-base);
+  position: relative;
+  min-width: 0;
+}
+
+@media (hover: hover) {
+  .stat-card:hover {
+    border-color: var(--control-border-hover);
+    box-shadow: var(--shadow);
+  }
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-lg);
+  background: color-mix(in srgb, var(--primary-color) 10%, transparent);
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.stat-content {
+  min-width: 0;
+}
+
+.stat-content h3 {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-1);
+  line-height: var(--leading-tight);
+  overflow-wrap: anywhere;
+}
+
+.stat-content p {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+/* =========================================
+   NEW FEATURE: Animated Counter Stats
+   ========================================= */
+.stat-content h3 {
+  transition: all 0.3s ease;
+}
+
+.stat-value-animate {
+  animation: statCountUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes statCountUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   NEW FEATURE: Badge Pulse Animation
+   ========================================= */
+.nav-link .badge {
+  animation: none;
+}
+
+.nav-link .badge.has-items {
+  animation: badgePulse 2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes badgePulse {
+  0%, 100% {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 2px 12px color-mix(in oklch, var(--primary-color) 40%, transparent);
+    transform: scale(1.1);
+  }
+}
+
+/* Trend indicators: the merchant dashboard renders trends only from real
+   comparison data (ui audit 2026-11); admin-dashboard owns its own styles. */
+
+/* =========================================
+   NEW FEATURE: Skeleton Loading States
+   ========================================= */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.skeleton::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  animation: skeletonShimmer 1.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+
+.skeleton-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.skeleton-image {
+  height: 200px;
+  background: var(--border-color);
+}
+
+.skeleton-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.4) 50%, transparent 100%);
+  animation: skeletonShimmer 1.5s ease-in-out infinite;
+}
+
+.skeleton-text {
+  height: 14px;
+  margin-bottom: var(--space-2);
+  border-radius: var(--radius-sm);
+}
+
+.skeleton-text.short {
+  width: 60%;
+}
+
+.skeleton-text.medium {
+  width: 80%;
+}
+
+.skeleton-stat {
+  padding: var(--space-5);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.skeleton-stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton-stat-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* =========================================
+   Reduced Motion Preferences
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .stat-value-animate {
+    animation: none;
+  }
+
+  .nav-link .badge.has-items {
+    animation: none;
+  }
+
+  .skeleton::after,
+  .skeleton-image::after {
+    animation: none;
+  }
+}
+
+/* =========================================
+   Semantic stat-icon accents
+   (replace per-card inline styles; color-mix keeps both themes readable)
+   ========================================= */
+.dashboard-stats .stat-card .stat-icon.stat-icon--warning {
+  background: color-mix(in srgb, var(--warning-color) 14%, transparent);
+  color: var(--warning-color);
+}
+
+.dashboard-stats .stat-card .stat-icon.stat-icon--info {
+  background: color-mix(in srgb, var(--info-color) 14%, transparent);
+  color: var(--info-color);
+}
+
+.dashboard-stats .stat-card .stat-icon.stat-icon--success {
+  background: color-mix(in srgb, var(--success-color) 14%, transparent);
+  color: var(--success-color);
+}
+
+.dashboard-stats .stat-card .stat-icon.stat-icon--indigo {
+  background: color-mix(in srgb, var(--secondary-color) 14%, transparent);
+  color: var(--secondary-color);
+}

@@ -1,0 +1,175 @@
+/* Dashboard — Business Switcher */
+
+/* =========================================
+   Component: Business Switcher
+   ========================================= */
+.business-switcher {
+  position: relative;
+}
+
+.business-switcher-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  transition: var(--transition-base);
+  min-width: 0;
+}
+
+@media (min-width: 769px) {
+  .business-switcher-btn {
+    min-width: 200px;
+  }
+}
+
+.business-switcher-btn:hover {
+  background: var(--bg-body);
+  color: var(--primary-color);
+}
+
+.business-switcher-dropdown {
+  position: absolute;
+  top: calc(100% + 16px);
+  right: 0;
+  /* Clamp so a right-anchored panel never runs past the left viewport edge on phones. */
+  width: min(340px, calc(100vw - 2 * var(--space-4)));
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--border-color);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px) scale(0.98);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: var(--z-modal);
+  overflow: hidden;
+}
+
+.business-switcher.active .business-switcher-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+.business-switcher-header {
+  padding: var(--space-4) var(--space-5);
+  background: var(--bg-body);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.business-switcher-header h4 {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin: 0;
+}
+
+.business-list {
+  padding: var(--space-2);
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.business-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  margin-bottom: var(--space-1);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.business-item-select {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: calc(var(--radius-md) - 2px);
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex: 1;
+  font: inherit;
+  gap: var(--space-3);
+  min-height: 52px;
+  min-width: 0;
+  padding: var(--space-2);
+  text-align: left;
+}
+
+.business-item-select:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--primary-color) 55%, transparent);
+  outline-offset: 1px;
+}
+
+.business-item-info {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.business-item-actions .view-store-btn {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.business-item:hover {
+  background: var(--bg-muted);
+}
+
+.business-item.active {
+  background: color-mix(in oklch, var(--primary-color) 5%, transparent);
+  border: 1px solid color-mix(in oklch, var(--primary-color) 10%, transparent);
+}
+
+.business-item-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-tertiary);
+  transition: var(--transition-base);
+}
+
+.business-item.active .business-item-icon {
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 10px color-mix(in oklch, var(--primary-color) 25%, transparent);
+}
+
+.business-item-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.business-item-type {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}

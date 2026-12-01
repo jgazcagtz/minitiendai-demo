@@ -1,0 +1,842 @@
+/* Dashboard — Responsive breakpoints */
+
+/* =========================================
+   Responsive Design
+   ========================================= */
+.dashboard-container,
+.main-content,
+.content-wrapper,
+.top-bar-content,
+.section-header,
+.dashboard-stats,
+.products-grid,
+.categories-grid,
+.orders-list,
+.modal-content {
+  min-width: 0;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.section-header {
+  gap: var(--space-4);
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  margin-top: var(--space-2);
+}
+
+.storecraft-workspace {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-8);
+}
+
+.section-header-actions,
+.toolbar-left,
+.toolbar-right,
+.top-bar-actions {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.data-table,
+.orders-table-wrapper,
+.import-preview-table {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .upgrade-cta-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .upgrade-cta-icon {
+    margin: 0 auto;
+  }
+
+  .upgrade-cta-content p {
+    margin: 0 auto var(--space-8);
+  }
+}
+
+@media (max-width: 768px) {
+  .content-wrapper {
+    padding: var(--space-5);
+  }
+
+  /* 2-col middle step; #overview-section keeps its own 3-col rule below.
+     Stacks to 1 col at 480px. */
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: var(--space-5);
+    margin-bottom: var(--space-6);
+  }
+
+  .section-header-actions {
+    width: 100%;
+  }
+
+  .section-header-actions .btn,
+  .section-header-actions button {
+    flex: 1 1 180px;
+  }
+
+  .top-bar {
+    min-height: var(--header-height);
+    height: auto;
+    padding-block: var(--space-3);
+  }
+
+  .top-bar-content {
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+
+  /* The email is the lowest-value item in the bar; drop it before the crowding starts. */
+  .user-info {
+    display: none;
+  }
+
+  .storecraft-workspace {
+    padding: var(--space-4);
+  }
+
+  #ai-assistant-section .ai-modal-section {
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .storecraft-workspace {
+    margin-inline: calc(var(--space-2) * -1);
+    padding: var(--space-3);
+  }
+
+  #ai-assistant-section .ai-input-container {
+    gap: var(--space-4);
+  }
+
+  #ai-assistant-section .ai-language-selector {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #ai-whatsapp-input-embedded {
+    border-color: var(--border-color) !important;
+  }
+}
+
+/* Enterprise upgrade responsive */
+@media (max-width: 900px) {
+  .enterprise-upgrade-card {
+    flex-direction: column;
+    padding: var(--space-8);
+    gap: var(--space-8);
+    text-align: center;
+  }
+
+  .enterprise-upgrade-features {
+    justify-content: center;
+  }
+
+  .enterprise-upgrade-pricing {
+    justify-content: center;
+  }
+}
+
+/* Responsive adjustment for tutorial modal */
+@media (max-width: 640px) {
+  .sharing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .success-message {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-6);
+  }
+}
+
+/* Mobile Responsive Fixes */
+
+/* 1. Modal Responsiveness */
+@media (max-width: 768px) {
+  .business-type-selector {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .business-type-option {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  .creation-method-options {
+    flex-direction: column;
+  }
+
+  .creation-method-option {
+    flex: none;
+    width: 100%;
+    justify-content: flex-start;
+    min-height: 72px;
+  }
+
+  #business-creation-modal {
+    padding: var(--space-2);
+    padding-block: max(var(--space-2), var(--safe-area-inset-top)) max(var(--space-2), var(--safe-area-inset-bottom));
+    padding-inline: max(var(--space-2), var(--safe-area-inset-left)) max(var(--space-2), var(--safe-area-inset-right));
+  }
+
+  #business-creation-modal .modal-content {
+    max-height: calc(100vh - var(--space-2) - var(--space-2));
+    max-height: calc(100dvh - max(var(--space-2), var(--safe-area-inset-top)) - max(var(--space-2), var(--safe-area-inset-bottom)));
+    width: 100%;
+  }
+
+  #business-creation-modal .modal-body {
+    padding: var(--space-5);
+  }
+
+  #business-creation-modal .modal-footer {
+    gap: var(--space-2);
+    padding: var(--space-4) var(--space-5);
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  #business-creation-modal .modal-footer .btn {
+    flex: 1;
+    justify-content: center;
+    min-width: 0;
+    width: auto;
+    min-height: 44px;
+    padding-inline: 0.65rem;
+    font-size: 0.875rem;
+  }
+
+  .theme-swatch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .design-preset-choice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .theme-swatch {
+    min-height: 44px;
+  }
+
+  .design-preset-choice {
+    min-height: 108px;
+    padding: 0.6rem;
+    overflow-wrap: anywhere;
+  }
+
+  .business-manager-header {
+    align-items: stretch;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-6);
+  }
+
+  .business-manager-header > .btn {
+    width: 100%;
+  }
+
+  .quick-actions,
+  .recent-activity,
+  .store-creation-info {
+    padding: var(--space-5);
+    margin-bottom: var(--space-6);
+  }
+
+  #overview-section .dashboard-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+  }
+
+  #overview-section .stat-card {
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  #overview-section .stat-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    font-size: var(--text-lg);
+  }
+
+  #overview-section .stat-content {
+    min-width: 0;
+  }
+
+  #overview-section .stat-content h3 {
+    font-size: var(--text-2xl);
+    overflow-wrap: anywhere;
+  }
+
+  #overview-section .stat-content p {
+    font-size: var(--text-xs);
+    overflow-wrap: anywhere;
+  }
+
+  .creation-ai-brief-card {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .creation-ai-brief-score {
+    width: fit-content;
+  }
+
+  .creation-success-panel {
+    bottom: var(--space-3);
+    left: var(--space-3);
+    max-width: none;
+    right: var(--space-3);
+  }
+
+  .creation-success-actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* Make modals fill more screen on mobile for better usability */
+  .modal-content {
+    width: 100%;
+    margin: 0;
+  }
+
+  .modal-header {
+    padding: var(--space-4) calc(var(--space-6) + var(--control-min-size) + var(--space-3)) var(--space-4) var(--space-6);
+  }
+
+  .modal-header h2 {
+    font-size: var(--text-xl);
+  }
+}
+
+/* 480px — Small phones */
+@media (max-width: 480px) {
+  .content-wrapper {
+    padding: var(--space-4);
+  }
+
+  .modal {
+    padding: var(--space-2);
+    padding-block: max(var(--space-2), var(--safe-area-inset-top)) max(var(--space-2), var(--safe-area-inset-bottom));
+    padding-inline: max(var(--space-2), var(--safe-area-inset-left)) max(var(--space-2), var(--safe-area-inset-right));
+  }
+
+  .modal-content {
+    width: 100%;
+    border-radius: var(--radius-lg);
+  }
+
+  .modal-header {
+    padding: var(--space-4) calc(var(--space-4) + var(--control-min-size) + var(--space-2)) var(--space-4) var(--space-4);
+  }
+
+  .modal-header h2 {
+    font-size: var(--text-lg);
+  }
+
+  .modal-body {
+    padding: var(--space-4);
+  }
+
+  .modal-footer {
+    padding: var(--space-4);
+    flex-direction: column;
+  }
+
+  .modal-footer .btn {
+    width: 100%;
+  }
+
+  .order-detail-title {
+    flex-wrap: wrap;
+  }
+
+  .order-detail-title h2 {
+    flex: 1 1 100%;
+  }
+
+  .order-detail-actions-top {
+    flex-wrap: wrap;
+  }
+}
+
+/* 2. Sidebar Drawer Logic */
+@media (max-width: 900px) {
+  .sidebar {
+    transform: translateX(-100%);
+    width: min(86vw, 320px);
+    height: 100%;
+    height: 100dvh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: var(--z-modal);
+  }
+
+  .sidebar:not(.open) {
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .sidebar,
+  [data-theme] .sidebar {
+    background: var(--bg-surface);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+    box-shadow: var(--shadow-lg), 0 0 0 100vmax rgb(15 23 42 / 40%);
+  }
+
+  /* Drawer = touch input: give every row a comfortable target. */
+  .sidebar .nav-link {
+    min-height: 46px;
+    font-size: var(--text-base);
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  body[data-sidebar-state="collapsed"] .sidebar {
+    width: min(86vw, 320px);
+  }
+
+  body[data-sidebar-state="collapsed"] .main-content {
+    margin-left: 0;
+  }
+
+  body[data-sidebar-state="collapsed"] .sidebar-header {
+    padding: 0 var(--space-5) 0 var(--space-8);
+    justify-content: space-between;
+  }
+
+  body[data-sidebar-state="collapsed"] .sidebar-header .logo,
+  body[data-sidebar-state="collapsed"] .nav-link span:not(.badge) {
+    display: initial;
+  }
+
+  body[data-sidebar-state="collapsed"] .nav-group-label {
+    display: flex;
+  }
+
+  /* The icon-only rail footer must return to its labelled layout in the drawer. */
+  body[data-sidebar-state="collapsed"] .sidebar-footer {
+    padding: var(--space-4);
+    padding-bottom: max(var(--space-4), env(safe-area-inset-bottom, 0px));
+  }
+
+  body[data-sidebar-state="collapsed"] .sidebar-footer-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body[data-sidebar-state="collapsed"] .sidebar-footer-btn {
+    width: auto;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    margin: 0;
+  }
+
+  body[data-sidebar-state="collapsed"] .sidebar-footer-btn span {
+    display: inline;
+  }
+
+  .sidebar-rail-toggle,
+  body[data-sidebar-state="collapsed"] .sidebar-rail-toggle {
+    display: none;
+  }
+
+  .close-sidebar {
+    display: inline-flex;
+  }
+
+  body[data-sidebar-state="collapsed"] .nav-link {
+    width: auto;
+    min-height: 46px;
+    justify-content: flex-start;
+    gap: var(--space-4);
+    padding: var(--space-2) var(--space-4);
+    margin: 0 0 2px;
+  }
+
+  /* Overlay when sidebar is open */
+  .sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: var(--z-modal);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .sidebar.open+.sidebar-overlay {
+    display: block;
+    opacity: 1;
+  }
+
+  .top-bar {
+    padding: 0 var(--space-4);
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    /* Ensure menu toggle is visible */
+    margin-right: var(--space-4);
+    background: none;
+    border: none;
+    font-size: var(--text-2xl);
+    cursor: pointer;
+    color: var(--text-primary);
+  }
+}
+
+/* Keep the navigation useful on landscape phones and compact screens. */
+@media (max-width: 900px) and (max-height: 700px) {
+  .sidebar {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-padding-top: calc(var(--header-height) + var(--space-2));
+    scroll-padding-bottom: var(--space-4);
+  }
+
+  .sidebar-header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    flex-shrink: 0;
+    background: inherit;
+  }
+
+  .sidebar-nav {
+    flex: 0 0 auto;
+    overflow-y: visible;
+  }
+
+  .sidebar-footer {
+    flex-shrink: 0;
+  }
+}
+
+/* 3. General Mobile Improvements */
+@media (max-width: 480px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: var(--space-6);
+  }
+
+  .stat-content h3 {
+    font-size: var(--text-2xl);
+  }
+
+  .top-bar-actions {
+    gap: var(--space-2);
+    padding: var(--space-1);
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+
+  .user-info {
+    display: none;
+    /* Hide email on small screens to save space */
+  }
+
+  .business-switcher-btn {
+    min-width: auto;
+    width: 100%;
+  }
+
+  .business-switcher-btn span {
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .section-header h2 {
+    font-size: var(--text-xl);
+  }
+
+  .products-grid,
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .bulk-actions-buttons {
+    width: 100%;
+  }
+
+  .bulk-actions-buttons .btn,
+  .bulk-actions-buttons button {
+    flex: 1 1 140px;
+  }
+}
+
+/* Mobile responsive for import modal */
+@media (max-width: 768px) {
+  .import-modal-content {
+    margin: 0;
+  }
+
+  .import-preview-stats {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .instruction-cards {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .import-preview-table {
+    font-size: var(--text-xs);
+  }
+
+  .import-preview-table th,
+  .import-preview-table td {
+    padding: var(--space-2);
+  }
+
+  .import-header {
+    padding: var(--space-5) calc(var(--space-5) + var(--control-min-size) + var(--space-3)) var(--space-5) var(--space-5);
+    gap: var(--space-4);
+  }
+
+  .import-step {
+    padding: var(--space-6);
+  }
+
+  .upload-area {
+    padding: var(--space-10) var(--space-4);
+  }
+}
+
+@media (max-width: 480px) {
+  .import-header {
+    padding-left: var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .import-icon {
+    display: none;
+  }
+
+  .import-title h2 { font-size: var(--text-xl); }
+  .import-title p { font-size: var(--text-sm); }
+
+  .import-progress-container,
+  .import-step,
+  .import-actions {
+    padding: var(--space-4);
+  }
+
+  .import-actions {
+    gap: var(--space-2);
+  }
+}
+
+@media (max-height: 500px) {
+  .import-header {
+    padding-top: var(--space-3);
+    padding-bottom: var(--space-3);
+  }
+
+  .import-progress-container,
+  .import-actions {
+    padding-top: var(--space-3);
+    padding-bottom: var(--space-3);
+  }
+}
+
+/* Mobile Responsive for QR Modal */
+@media (max-width: 768px) {
+  .qr-modal-content {
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .qr-modal-body {
+    padding: var(--space-5);
+  }
+
+  .qr-preview-container {
+    padding: var(--space-5);
+  }
+
+  .qr-code-display {
+    min-height: 220px;
+  }
+
+  .qr-code-display canvas {
+    max-width: 220px;
+    max-height: 220px;
+  }
+
+  .qr-store-info h3 {
+    font-size: var(--text-lg);
+  }
+
+  .qr-instructions {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-2);
+    padding: var(--space-4);
+  }
+
+  .qr-modal-footer {
+    padding: var(--space-4);
+    gap: var(--space-2);
+  }
+
+  .qr-modal-footer .btn {
+    min-width: 100px;
+    padding: var(--space-3) var(--space-4);
+    font-size: var(--text-sm);
+  }
+}
+
+@media (max-width: 480px) {
+  .qr-modal-footer {
+    flex-direction: column;
+  }
+
+  .qr-modal-footer .btn {
+    max-width: none;
+    width: 100%;
+  }
+}
+
+/* Mobile responsive improvements for orders grid */
+@media (max-width: 768px) {
+  .orders-list[data-view="grid"] {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .orders-toolbar {
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+
+  .toolbar-left,
+  .toolbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .order-card-body {
+    padding: var(--space-4);
+  }
+
+  .order-card-header {
+    padding: var(--space-4);
+  }
+
+  .order-card-footer {
+    padding: var(--space-3) var(--space-4);
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .order-card-footer .order-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .bulk-actions-bar {
+    flex-direction: column;
+    gap: var(--space-3);
+    text-align: center;
+  }
+
+  .bulk-actions-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Order detail modal mobile */
+  .order-detail-modal-content {
+    margin: 0;
+    max-width: 100%;
+    max-height: calc(100vh - var(--space-2) - var(--space-2));
+    max-height: calc(100dvh - max(var(--space-2), var(--safe-area-inset-top)) - max(var(--space-2), var(--safe-area-inset-bottom)));
+  }
+
+  .order-detail .order-actions {
+    flex-direction: column;
+  }
+
+  .order-detail .order-actions .btn,
+  .order-detail .order-actions a {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Domain option actions responsive */
+@media (max-width: 600px) {
+  .domain-option-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .domain-option-actions .btn-whatsapp-cta,
+  .domain-option-actions .btn-outline-soft {
+    flex: 1;
+    justify-content: center;
+  }
+}

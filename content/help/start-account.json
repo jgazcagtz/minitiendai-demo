@@ -1,0 +1,29 @@
+{
+  "id": "start-account",
+  "category": "getting-started",
+  "updatedAt": "2026-08-31",
+  "destination": "overview",
+  "translations": {
+    "es": {
+      "title": "Crear tu cuenta y entrar al dashboard",
+      "summary": "Inicia sesión, confirma que estás en tu propia cuenta y usa el dashboard como centro de trabajo.",
+      "body": ["MiniTiendAI organiza tus tiendas, pedidos y herramientas dentro del dashboard. Mantén tus datos de acceso privados y cierra sesión en equipos compartidos."],
+      "steps": ["Abre MiniTiendAI y elige la opción para iniciar sesión o crear una cuenta.", "Completa el método de acceso disponible y espera a que cargue el dashboard.", "Revisa la vista general antes de crear o seleccionar una tienda."],
+      "keywords": ["cuenta", "iniciar sesión", "dashboard", "acceso", "primeros pasos"]
+    },
+    "en": {
+      "title": "Create your account and enter the dashboard",
+      "summary": "Sign in, confirm that you are using your own account, and use the dashboard as your workspace.",
+      "body": ["MiniTiendAI organizes your stores, orders, and tools inside the dashboard. Keep sign-in details private and sign out on shared devices."],
+      "steps": ["Open MiniTiendAI and choose the sign-in or account creation option.", "Complete the available sign-in method and wait for the dashboard to load.", "Review the overview before creating or selecting a store."],
+      "keywords": ["account", "sign in", "dashboard", "access", "getting started"]
+    },
+    "pt": {
+      "title": "Crie sua conta e entre no painel",
+      "summary": "Entre, confirme que está usando sua própria conta e use o painel como área de trabalho.",
+      "body": ["O MiniTiendAI organiza suas lojas, pedidos e ferramentas dentro do painel. Mantenha os dados de acesso privados e encerre a sessão em dispositivos compartilhados."],
+      "steps": ["Abra o MiniTiendAI e escolha a opção de entrar ou criar uma conta.", "Conclua o método de acesso disponível e aguarde o painel carregar.", "Revise a visão geral antes de criar ou selecionar uma loja."],
+      "keywords": ["conta", "entrar", "painel", "acesso", "primeiros passos"]
+    }
+  }
+}

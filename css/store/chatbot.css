@@ -1,0 +1,431 @@
+/* Store AI Chatbot Widget */
+
+#store-chatbot {
+  position: fixed;
+  bottom: var(--space-6);
+  right: var(--space-6);
+  z-index: var(--z-popover, 1100);
+  font-family: inherit;
+}
+
+.chatbot-fab {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  color: var(--primary-text, #fff);
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xl);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chatbot-fab:hover {
+  transform: scale(1.08);
+  box-shadow: var(--primary-shadow-lg);
+}
+
+.chatbot-fab.hidden {
+  display: none;
+}
+
+.chatbot-panel {
+  position: fixed;
+  bottom: var(--space-6);
+  right: var(--space-6);
+  width: 360px;
+  max-width: calc(100vw - var(--space-8));
+  height: 480px;
+  max-height: 70vh;
+  background: var(--bg-surface, #fff);
+  border-radius: var(--radius-lg, 16px);
+  box-shadow: var(--shadow-xl);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.chatbot-panel.open {
+  display: flex;
+  animation: chatbotSlideIn 0.25s ease-out;
+}
+
+@keyframes chatbotSlideIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.chatbot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  background: var(--primary-gradient);
+  color: var(--primary-text, #fff);
+}
+
+.chatbot-title {
+  font-weight: 600;
+  font-size: var(--text-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.chatbot-close {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: var(--text-2xl);
+  cursor: pointer;
+  line-height: 1;
+  opacity: 0.8;
+  padding: 0;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.chatbot-close:hover {
+  opacity: 1;
+}
+
+.chatbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.chatbot-msg {
+  max-width: 85%;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal, 1.5);
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.chatbot-msg-user {
+  align-self: flex-end;
+  background: var(--primary-color);
+  color: var(--primary-text, #fff);
+  border-bottom-right-radius: var(--radius-sm, 4px);
+}
+
+.chatbot-msg-assistant {
+  align-self: flex-start;
+  background: var(--bg-muted, #f1f5f9);
+  color: var(--text-primary);
+  border-bottom-left-radius: var(--radius-sm, 4px);
+}
+
+.chatbot-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3) 0;
+  background: var(--bg-surface, #fff);
+}
+
+.chatbot-quick[hidden] {
+  display: none;
+}
+
+.chatbot-quick button {
+  border: 1px solid var(--border-color);
+  background: var(--bg-muted, #f1f5f9);
+  color: var(--text-primary);
+  border-radius: 999px;
+  padding: var(--space-1, 4px) var(--space-3);
+  font-size: var(--text-sm);
+  font-family: inherit;
+  cursor: pointer;
+  min-height: var(--control-min-size, 44px);
+}
+
+.chatbot-quick button:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.chatbot-quick button:focus-visible {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: var(--primary-focus-ring);
+}
+
+.chatbot-input {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-surface, #fff);
+  padding-bottom: max(var(--space-3), env(safe-area-inset-bottom, 0px));
+}
+
+.chatbot-input input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: var(--text-sm);
+  font-family: inherit;
+  background: var(--bg-surface, #fff);
+  color: var(--text-primary);
+}
+
+/* 16px on coarse pointers stops iOS Safari from auto-zooming the field. */
+@media (hover: none) and (pointer: coarse) {
+  .chatbot-input input {
+    font-size: max(16px, 1rem);
+  }
+}
+
+.chatbot-input input:focus-visible {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: var(--primary-focus-ring);
+}
+
+/* Character counter (appears past the 400th character). */
+.chatbot-counter {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.chatbot-counter[hidden] {
+  display: none;
+}
+
+.chatbot-input button {
+  width: var(--control-min-size);
+  height: var(--control-min-size);
+  min-width: var(--control-min-size);
+  min-height: var(--control-min-size);
+  border-radius: var(--radius);
+  background: var(--primary-gradient);
+  color: var(--primary-text, #fff);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.chatbot-input button:hover {
+  transform: scale(1.05);
+}
+
+/* Dark mode */
+[data-theme="dark"] .chatbot-panel {
+  background: var(--dark-surface-solid, #0f172a);
+  border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .chatbot-msg-assistant {
+  background: var(--dark-surface-bg, rgba(15, 23, 42, 0.8));
+  color: var(--text-dark-body);
+}
+
+[data-theme="dark"] .chatbot-input {
+  background: var(--dark-surface-solid, #0f172a);
+  border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .chatbot-input input {
+  background: var(--dark-surface-bg);
+  border-color: var(--dark-border);
+  color: var(--text-dark-body);
+}
+
+/* Mobile fixed-action stack: nav, cart, then chat. Reserving the cart row keeps
+   the assistant clear even while the bar animates in or out. */
+@media (max-width: 768px) {
+  .chatbot-fab {
+    display: none;
+  }
+
+  #store-chatbot {
+    bottom: calc(
+      var(--store-mobile-nav-height, 64px) +
+      var(--store-mobile-cart-height, 64px) +
+      (var(--store-mobile-fixed-gap, 12px) * 2) +
+      env(safe-area-inset-bottom, 0px)
+    );
+    right: max(var(--store-mobile-fixed-gap, 12px), env(safe-area-inset-right, 0px));
+  }
+
+  .chatbot-panel {
+    bottom: calc(
+      var(--store-mobile-nav-height, 64px) +
+      var(--store-mobile-cart-height, 64px) +
+      (var(--store-mobile-fixed-gap, 12px) * 2) +
+      env(safe-area-inset-bottom, 0px)
+    );
+    height: min(60dvh, calc(100dvh - 176px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)));
+    max-height: calc(100dvh - 176px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    right: max(var(--store-mobile-fixed-gap, 12px), env(safe-area-inset-right, 0px));
+  }
+}
+
+/* Shallow landscape keeps the desktop cart treatment but needs the same
+   deterministic action stack: cart, gap, then chatbot. */
+@media (min-width: 769px) and (max-height: 500px) and (orientation: landscape) {
+  #store-chatbot,
+  .chatbot-panel {
+    bottom: calc(
+      var(--space-5, 20px) + var(--store-mobile-cart-height, 64px) + var(--store-mobile-fixed-gap, 12px) +
+        env(safe-area-inset-bottom, 0px)
+    );
+    right: max(var(--space-6, 24px), env(safe-area-inset-right, 0px));
+  }
+
+  .chatbot-panel {
+    max-height: calc(
+      100dvh - var(--space-5, 20px) - var(--store-mobile-cart-height, 64px) -
+        (var(--store-mobile-fixed-gap, 12px) * 2) - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)
+    );
+  }
+}
+
+@media (max-width: 480px) {
+  /* Full-screen takeover: with the keyboard up there is no room for a
+     floating panel; --chatbot-kb (px) is set by the visualViewport handler
+     so the input row always sits above the on-screen keyboard. Viewport
+     units (not %) keep the panel pinned to the real window regardless of
+     which ancestor forms its containing block. */
+  .chatbot-panel {
+    inset: 0;
+    width: 100vw;
+    max-width: 100vw;
+    height: calc(100dvh - var(--chatbot-kb, 0px));
+    max-height: calc(100dvh - var(--chatbot-kb, 0px));
+    border-radius: 0;
+    border: none;
+  }
+}
+
+/* Pending/typing indicator: three animated dots instead of static '...'. */
+.chatbot-msg.chatbot-typing {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  min-height: 1.5em;
+}
+
+.chatbot-typing-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.45;
+  animation: chatbotTyping 1.2s ease-in-out infinite;
+}
+
+.chatbot-typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.chatbot-typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes chatbotTyping {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.45; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+
+/* Trusted bot action buttons (commerce deep links under a reply). */
+.chatbot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  align-self: flex-start;
+  max-width: 100%;
+}
+
+.chatbot-action-btn {
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface, #fff);
+  color: var(--primary-color);
+  border-radius: 999px;
+  padding: var(--space-1, 4px) var(--space-3);
+  font-size: var(--text-sm);
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: var(--control-min-size, 44px);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  text-align: left;
+}
+
+.chatbot-action-btn:hover {
+  border-color: var(--primary-color);
+  background: color-mix(in oklch, var(--primary-color) 8%, transparent);
+}
+
+.chatbot-action-btn:focus-visible {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: var(--primary-focus-ring);
+}
+
+[data-theme="dark"] .chatbot-action-btn {
+  background: var(--dark-surface-bg, rgba(15, 23, 42, 0.8));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chatbot-panel.open {
+    animation: none;
+  }
+
+  .chatbot-typing-dot {
+    animation: none;
+  }
+}
+
+/* Merchant emoji avatar (assistant persona): replaces the FAB and header
+   icons when configured. Sized to keep the original icon metrics. */
+.chatbot-fab-icon,
+.chatbot-title-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.chatbot-fab-icon {
+  font-size: inherit;
+}
+
+.chatbot-title-icon {
+  font-size: inherit;
+}
+
+/* Honest-state badge: the server answered 200 with a canned reply because
+   every AI provider failed (fallback:true) — never disguise that as AI. */
+.chatbot-fallback-note {
+  margin-top: var(--space-2, 8px);
+  padding-top: var(--space-1, 4px);
+  border-top: 1px dashed var(--border-color, #e2e8f0);
+  font-size: var(--text-xs, 0.75rem);
+  opacity: 0.8;
+  white-space: normal;
+}

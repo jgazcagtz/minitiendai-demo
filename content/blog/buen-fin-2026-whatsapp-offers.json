@@ -1,0 +1,386 @@
+{
+  "id": "buen-fin-2026-whatsapp-offers",
+  "publishedAt": "2026-10-18",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "online-sales",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "what-to-sell-whatsapp",
+    "collect-payments-whatsapp"
+  ],
+  "starter": {
+    "topic": "first-sales",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "ofertas-descuentos-buen-fin-whatsapp",
+      "title": "Ofertas Buen Fin 2026: cómo montarlas por WhatsApp",
+      "description": "Cómo armar ofertas de Buen Fin que no te cuesten dinero (2x1, envío gratis, paquetes), con ejemplos en pesos, y cómo promoverlas por WhatsApp sin spam.",
+      "summary": "Un descuento plano en todo el catálogo es la forma más rápida de perder dinero en el Buen Fin 2026 (13 al 17 de noviembre). Este artículo muestra cómo funcionan las ofertas con estructura —2x1, envío gratis a partir de cierto monto, paquetes por presupuesto— con la cuenta en pesos para cada una, y cómo difundirlas por WhatsApp sin quemar tus contactos.",
+      "cta": "Montar mis ofertas del Buen Fin",
+      "sections": [
+        {
+          "heading": "La regla antes de cualquier oferta: la resta del margen",
+          "paragraphs": [
+            "Cada oferta del Buen Fin se aprueba con una resta, no con un entusiasmo: precio de oferta menos costo del producto, menos empaque, menos entrega y menos comisión si cobras con enlace de pago. Si el resultado es negativo o tan pequeño que un solo pedido fallido te lo come, la oferta no sube. Haz la cuenta por producto, no por categoría, porque dentro de la misma categoría hay piezas que aguantan el descuento y piezas que no.",
+            "La segunda regla: el precio anterior debe ser real. La PROFECO vigila las promociones del evento y sanciona los precios inflados días antes del descuento; y tus clientes de toda la vida recuerdan cuánto les cobrabas en septiembre. Un precio anterior real también hace que tu descuento se vea creíble junto al de las cadenas."
+          ]
+        },
+        {
+          "heading": "2x1 y segunda pieza a mitad de precio, con la cuenta a la vista",
+          "paragraphs": [
+            "El 2x1 parece agresivo y funciona cuando el costo de la segunda pieza es bajo. Ejemplo con números redondos: si tu producto cuesta 150 pesos y te cuesta 60, en un 2x1 cobras 150 por dos piezas que te cuestan 120; te quedan 30 pesos para empaque, entrega y tu ganancia. Es justo, no generoso: el 2x1 solo funciona en productos con costo bajo relativo al precio, y sirve para liquidar rotación lenta o para dar a conocer una variante nueva.",
+            "La segunda pieza a mitad de precio es la versión más amable: con el mismo ejemplo, cobras 150 + 75 = 225 por dos piezas que te cuestan 120. Proteges mejor el margen promedio y el cliente que solo quería una pieza no siente que la oferta lo obligue a comprar dos."
+          ],
+          "bullets": [
+            "2x1: para productos de costo bajo relativo al precio o liquidación",
+            "Segunda pieza a mitad de precio: cuando quieres proteger el margen promedio",
+            "Limita las piezas por cliente ('hasta 2 promociones por persona') para evitar revendedores",
+            "Calcula siempre el peor caso: las dos piezas al costo más alto de tu lote"
+          ]
+        },
+        {
+          "heading": "Envío gratis a partir de cierto monto",
+          "paragraphs": [
+            "El envío gratis desde cierto monto no es un regalo: es una palanca para subir el ticket promedio. La referencia del umbral: tu ticket promedio más entre 15 y 30 por ciento. Si tu pedido típico ronda los 180 pesos, el envío gratis desde 250 empuja a que agreguen una pieza más; si tu entrega te cuesta 35 o 40 pesos, ese sobreprecio del ticket lo absorbe y todavía te sobra. Publica el monto con número cerrado ('envío gratis desde 250'), no con letra chica."
+          ],
+          "bullets": [
+            "Umbral = ticket promedio + 15 a 30 por ciento, número redondo",
+            "Aclara la zona: 'envío gratis en la colonia y alrededores desde 250'",
+            "Si el pedido no llega al umbral, cobra el envío con precio visible, no lo absorbas en silencio",
+            "Con pedidos grandes, el anticipo sigue siendo legítimo"
+          ]
+        },
+        {
+          "heading": "Paquetes por presupuesto y regalo con compra",
+          "paragraphs": [
+            "Los paquetes por presupuesto convierten la duda '¿qué le regalo?' en una venta rápida: arma kits cerrados de 300, 500 y 800 pesos con productos que ya tienes, calculando el margen del kit completo antes de publicarlo. El regalo con compra es la oferta más barata de todas: un detalle de bajo costo y alto valor percibido (una barra de chocolate con el pedido de despensa, un par de pilas con el juguete) que diferencia tu catálogo sin tocar el precio, que es donde la gente compara.",
+            "En el catálogo, cada oferta se muestra igual: foto real, precio anterior tachado, precio de oferta y la condición en una línea ('2x1 en playeras lisas', 'envío gratis desde 250', 'kit regalo 500'). Si la condición no se lee en la tarjeta, la pregunta te llega al chat y te cuesta minutos que en el Buen Fin no tienes."
+          ],
+          "links": [
+            {
+              "href": "/blog/que-vender-por-whatsapp/",
+              "label": "Qué vender por WhatsApp: 25 ideas y cómo elegir"
+            },
+            {
+              "href": "/blog/guia-buen-fin-2026-tienda-online/",
+              "label": "La guía con fechas para preparar toda la tienda"
+            }
+          ]
+        },
+        {
+          "heading": "Cómo promocionar las ofertas por WhatsApp sin spam",
+          "paragraphs": [
+            "El canal importa tanto como la oferta. La difusión que funciona en WhatsApp respeta tres reglas: la gente te escribió antes o te sigue (no compras listas ni agregas desconocidos), el mensaje sirve aunque no compren (recuerda fechas, condición de la oferta y enlace) y la frecuencia no pasa de dos o tres avisos en todo el evento. Un mensaje modelo corto: 'Buen Fin en [tu negocio]: 2x1 en playeras y envío gratis desde 250, del 13 al 17 de noviembre. Catálogo aquí: [enlace]. Pídeme por este chat.'",
+            "Estados y listas de difusión primero; grupos, solo si el grupo es tuyo o ya hablaste con el administrador. Enviar el mismo texto a diez grupos donde no te conocen no genera ventas: genera bloqueos, y un contacto bloqueado no ve ni el Buen Fin 2027. El catálogo con enlace propio hace el resto: quien lo abre recorre las ofertas solo y te llega el pedido armado."
+          ],
+          "bullets": [
+            "Dos o tres avisos en todo el evento: apertura (13), mejor momento (15) y última llamada (17)",
+            "Estados y listas de difusión antes que grupos ajenos",
+            "Cada aviso lleva el enlace del catálogo y la condición de la oferta en una línea",
+            "Nadie que te escribió deja de recibir respuesta por estar en promo: contestar rápido es parte de la promoción"
+          ]
+        },
+        {
+          "heading": "Después del 17: apaga las ofertas a tiempo",
+          "paragraphs": [
+            "El martes 17 en la noche, el catálogo vuelve a precios normales o cambia a campaña de Navidad; dejar el 2x1 vivo una semana extra es regalar margen sin el volumen del evento. Revisa también los pendientes: entregas comprometidas, pagos sin reflejar y devoluciones. Y guarda los números por oferta: cuántas piezas se vendieron con el 2x1, cuántos pedidos alcanzaron el envío gratis. Ese registro decide qué repites en 2027.",
+            "A los clientes que compraron, un mensaje corto de seguimiento (entrega confirmada, gracias) cierra el ciclo y los deja listos para tu campaña de diciembre, que en México arranca apenas se apaga el Buen Fin."
+          ],
+          "links": [
+            {
+              "href": "/blog/buen-fin-2026-cifras-ventas-online/",
+              "label": "Cifras del Buen Fin: cuánto se vende en línea"
+            },
+            {
+              "href": "/blog/buen-fin-2026-guia-pequenas-empresas/",
+              "label": "Guía general del Buen Fin para negocios pequeños"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿El 2x1 no me hace perder dinero?",
+          "answer": "Depende del costo. Con un producto de 150 pesos que te cuesta 60, el 2x1 deja 30 pesos por dos piezas para empaque, entrega y ganancia: justo, no generoso. Haz la resta por producto y aplícalo solo donde el costo relativo sea bajo o donde quieras liquidar."
+        },
+        {
+          "question": "¿Cuántos mensajes de promoción puedo enviar por WhatsApp?",
+          "answer": "Con buen recibimiento, dos o tres avisos en todo el evento: apertura, mejor momento y última llamada, siempre por estados o listas de difusión a gente que ya te escribió. Más frecuencia o grupos ajenos te gana bloqueos, no ventas."
+        },
+        {
+          "question": "¿Puedo subir el precio antes del Buen Fin para descontar después?",
+          "answer": "No. El precio anterior debe ser el real: la PROFECO sanciona los precios inflados antes de las promociones y tus clientes habituales conocen tus precios de memoria. La credibilidad de tu oferta vale más que el descuento que aparentas."
+        },
+        {
+          "question": "¿Mejor catálogo de WhatsApp Business o un enlace de tienda propio?",
+          "answer": "Se complementan. El catálogo dentro de WhatsApp muestra fotos y precios; el enlace de tienda con carrito arma el pedido solo (productos, cantidades, total) y te llega listo para confirmar. En el Buen Fin, la diferencia entre contestar en minutos y copiar precios a mano es la diferencia entre vender y perder la venta."
+        }
+      ],
+      "answer": "Para el Buen Fin 2026 (13 al 17 de noviembre), monta ofertas con estructura —2x1 o segunda pieza a mitad de precio donde el costo relativo sea bajo, envío gratis desde tu ticket promedio más 20 por ciento, kits por presupuesto— con la resta de margen hecha por producto, y difúndelas por WhatsApp en dos o tres avisos con estados y listas de difusión, nunca en grupos ajenos.",
+      "sources": [
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, sitio oficial (fechas 2026, consultado el 18 de octubre de 2026)"
+        },
+        {
+          "href": "https://www.profeco.gob.mx/",
+          "label": "PROFECO, regulación de precios y promociones"
+        },
+        {
+          "href": "/blog/buen-fin-2026-guia-pequenas-empresas/",
+          "label": "MiniTiendAI, guía del Buen Fin para negocios pequeños"
+        }
+      ]
+    },
+    "en": {
+      "slug": "buen-fin-2026-deals-whatsapp",
+      "title": "Buen Fin 2026 deals: set them up on WhatsApp",
+      "description": "Buen Fin offers that keep their margin (2-for-1, free shipping, bundles) with worked examples, and WhatsApp promotion that doesn't turn into spam.",
+      "summary": "A flat discount across the catalog is the fastest way to lose money during Buen Fin 2026, Mexico's biggest sales event (November 13–17, its Black Friday). This article shows how structured offers work — 2-for-1, free shipping above a threshold, budget bundles — with the math for each, and how to promote them on WhatsApp without burning your contacts. The same playbook applies to Black Friday.",
+      "cta": "Set up my event offers",
+      "sections": [
+        {
+          "heading": "The rule before any offer: the margin subtraction",
+          "paragraphs": [
+            "Every event offer gets approved with a subtraction, not with enthusiasm: sale price minus product cost, minus packaging, minus delivery, minus fees if you charge through a payment link. If the result is negative, or so thin that one failed delivery eats it, the offer doesn't go up. Run the math per product, not per category — inside the same category some pieces can take the discount and some can't.",
+            "The second rule: the regular price must be real. Mexico's consumer protection agency PROFECO watches event promotions and penalizes prices inflated days before the discount; and your regulars remember exactly what you charged in September. A genuine regular price also makes your discount look credible next to the big chains'."
+          ]
+        },
+        {
+          "heading": "2-for-1 and half-off-the-second, with the math on the table",
+          "paragraphs": [
+            "2-for-1 looks aggressive and works when the cost of the second unit is low. With round numbers: if your product sells for the equivalent of 150 pesos and costs you 60, a 2-for-1 collects 150 for two units that cost you 120 — leaving 30 for packaging, delivery, and your profit. Fair, not generous: 2-for-1 only works on products with a low cost relative to price, and it's best for clearing slow movers or introducing a new variant.",
+            "Half-off-the-second-item is the kinder version: same example, you collect 150 + 75 = 225 for two units costing 120. It protects your average margin better, and the customer who only wanted one piece doesn't feel forced into two."
+          ],
+          "bullets": [
+            "2-for-1: for low-relative-cost products or clearance",
+            "Half off the second item: when you want to protect average margin",
+            "Cap units per customer ('limit 2 per person') to keep resellers out",
+            "Always calculate the worst case: both units at the highest cost in your batch"
+          ]
+        },
+        {
+          "heading": "Free shipping above a threshold",
+          "paragraphs": [
+            "Free shipping over a threshold isn't a gift; it's a lever to raise average ticket. The reference: your average order plus 15 to 30 percent. If a typical order runs about 180 in your currency, free shipping from 250 pushes customers to add one more item; if delivery costs you the equivalent of 35–40, the bigger ticket absorbs it and still leaves you ahead. Publish a round number ('free shipping over 250'), not fine print."
+          ],
+          "bullets": [
+            "Threshold = average ticket + 15 to 30 percent, rounded",
+            "State the zone: 'free delivery in the neighborhood and nearby from 250'",
+            "Below the threshold, charge delivery visibly — don't silently absorb it",
+            "Deposits remain legitimate for large orders"
+          ]
+        },
+        {
+          "heading": "Budget bundles and gift-with-purchase",
+          "paragraphs": [
+            "Budget bundles turn 'what should I gift?' into a fast sale: build closed kits at three price points with products you already carry, computing the full kit's margin before publishing. Gift-with-purchase is the cheapest offer of all: a small, low-cost, high-perceived-value extra (chocolate with a groceries order, batteries with a toy) that differentiates your catalog without touching the price, which is where people compare.",
+            "In the catalog, every offer displays the same way: real photo, struck-through regular price, sale price, and the condition in one line ('2-for-1 on plain t-shirts', 'free shipping over 250', '500 gift kit'). If the condition isn't readable on the card, the question lands in your chat and costs you minutes you won't have on Black Friday."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/what-to-sell-on-whatsapp/",
+              "label": "What to sell on WhatsApp: 25 ideas and how to pick"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-online-store-prep/",
+              "label": "The dated checklist to prep the whole store"
+            }
+          ]
+        },
+        {
+          "heading": "Promoting the offers on WhatsApp without spamming",
+          "paragraphs": [
+            "The channel matters as much as the offer. WhatsApp promotion that works follows three rules: people wrote to you first or follow you (never buy lists or add strangers), the message is useful even without a purchase (dates, offer conditions, link), and frequency stays at two or three notices for the whole event. A short template: 'Black Friday at [your business]: 2-for-1 on t-shirts and free shipping over [amount], November 27–30. Catalog here: [link]. Order in this chat.'",
+            "Status updates and broadcast lists first; groups only if you own the group or cleared it with the admin. Sending the same text to ten groups where nobody knows you doesn't generate sales — it generates blocks, and a blocked contact won't see next year's event either. A catalog on its own link does the rest: whoever opens it browses the offers alone and the assembled order lands in your chat."
+          ],
+          "bullets": [
+            "Two or three notices per event: opening day, best moment, last call",
+            "Status updates and broadcast lists before anyone else's groups",
+            "Every notice carries the catalog link and the offer condition in one line",
+            "Nobody who writes to you goes unanswered during a promo: fast replies are part of the promotion"
+          ]
+        },
+        {
+          "heading": "After the event: turn the offers off on time",
+          "paragraphs": [
+            "The last event night, the catalog goes back to regular prices or switches to the holiday campaign; leaving the 2-for-1 alive an extra week is giving away margin without the event's volume. Check the loose ends too: committed deliveries, payments not yet cleared, returns. And keep the numbers per offer: units sold at 2-for-1, orders that reached free shipping. That record decides what you repeat next year.",
+            "To everyone who bought, one short follow-up message (delivery confirmed, thank you) closes the loop and leaves them ready for your December campaign — which starts the moment the sales event fades."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/buen-fin-2026-online-sales-figures/",
+              "label": "Buen Fin online sales figures, edition by edition"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-guide-small-business/",
+              "label": "The general Buen Fin guide for small businesses"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Doesn't 2-for-1 lose money?",
+          "answer": "Depends on cost. With a product at 150 that costs 60, 2-for-1 leaves 30 for two units to cover packaging, delivery, and profit: fair, not generous. Run the subtraction per product and apply it only where relative cost is low or where you want to clear stock."
+        },
+        {
+          "question": "How many promo messages can I send on WhatsApp?",
+          "answer": "Well-received is two or three notices per event: opening, best moment, and last call — always via status updates or broadcast lists to people who already wrote to you. More frequency, or other people's groups, earns you blocks, not sales."
+        },
+        {
+          "question": "Can I raise prices before the event to discount deeper?",
+          "answer": "No. The regular price must be genuine: consumer-protection rules penalize pre-event price inflation (PROFECO actively enforces this in Mexico), and your regulars know your prices by heart. Your offer's credibility is worth more than the discount you'd fake."
+        },
+        {
+          "question": "WhatsApp Business catalog or a store link of my own?",
+          "answer": "They complement each other. The in-WhatsApp catalog shows photos and prices; a store link with a cart assembles the order by itself (products, quantities, total) and arrives ready to confirm. During a sales weekend, the difference between replying in minutes and copying prices by hand is the difference between selling and losing the sale."
+        }
+      ],
+      "answer": "For Buen Fin 2026 (November 13–17) or Black Friday, build structured offers — 2-for-1 or half-off-second where relative cost is low, free shipping from your average ticket plus 20 percent, budget bundles — with the margin subtraction done per product, and promote them on WhatsApp in two or three notices via status updates and broadcast lists, never in other people's groups.",
+      "sources": [
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, official site (2026 dates, consulted October 18, 2026)"
+        },
+        {
+          "href": "https://www.profeco.gob.mx/",
+          "label": "PROFECO, Mexico's consumer protection agency (pricing and promotion rules)"
+        },
+        {
+          "href": "/en/blog/buen-fin-2026-guide-small-business/",
+          "label": "MiniTiendAI, the Buen Fin guide for small businesses"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "ofertas-descontos-buen-fin-whatsapp",
+      "title": "Ofertas Buen Fin 2026: como divulgar no WhatsApp",
+      "description": "Como montar ofertas que não custam dinheiro (2x1, frete grátis, kits), com a conta de cada uma, e divulgá-las no WhatsApp sem encher de spam.",
+      "summary": "Desconto plano em todo o catálogo é o caminho mais rápido para perder dinheiro no Buen Fin 2026 (13 a 17 de novembro), a Black Friday mexicana. Este artigo mostra como funcionam as ofertas com estrutura —2x1, frete grátis acima de um valor, kits por orçamento— com a conta de cada uma, e como divulgá-las no WhatsApp sem queimar seus contatos.",
+      "cta": "Montar minhas ofertas",
+      "sections": [
+        {
+          "heading": "A regra antes de qualquer oferta: a subtração da margem",
+          "paragraphs": [
+            "Toda oferta de evento se aprova com uma subtração, não com entusiasmo: preço promocional menos custo do produto, menos embalagem, menos entrega e menos taxas se você cobra por link de pagamento. Se o resultado é negativo, ou tão fino que um pedido errado come tudo, a oferta não sobe. Faça a conta por produto, não por categoria — dentro da mesma categoria há peças que aguentam o desconto e peças que não.",
+            "A segunda regra: o preço anterior precisa ser o real. No México, o órgão de proteção ao consumidor (PROFECO) fiscaliza as promoções do evento e pune preços inflados dias antes do desconto; e a sua clientela fiel lembra exatamente quanto você cobrava em setembro. Preço anterior real também faz seu desconto parecer crível ao lado das grandes redes."
+          ]
+        },
+        {
+          "heading": "2x1 e segunda peça com metade do preço, com a conta na mesa",
+          "paragraphs": [
+            "O 2x1 parece agressivo e funciona quando o custo da segunda peça é baixo. Com números redondos: se o produto vende por 150 e te custa 60, no 2x1 você recebe 150 por duas peças que custam 120 — sobram 30 para embalagem, entrega e lucro. Justo, não generoso: 2x1 só funciona em produtos de custo baixo relativo ao preço, e serve para liquidar o que gira devagar ou apresentar uma variante nova.",
+            "Segunda peça com metade do preço é a versão mais gentil: no mesmo exemplo, você recebe 150 + 75 = 225 por duas peças que custam 120. Protege melhor a margem média, e quem só queria uma peça não se sente obrigado a levar duas."
+          ],
+          "bullets": [
+            "2x1: para produtos de custo baixo relativo ao preço ou liquidação",
+            "Segunda peça com metade do preço: quando a prioridade é proteger a margem média",
+            "Limite as peças por cliente ('até 2 por pessoa') para afastar revendedores",
+            "Calcule sempre o pior caso: as duas peças no custo mais alto do lote"
+          ]
+        },
+        {
+          "heading": "Frete grátis a partir de certo valor",
+          "paragraphs": [
+            "Frete grátis acima de um valor não é presente: é alavanca para subir o ticket médio. A referência do limite: seu ticket médio mais 15 a 30 por cento. Se o pedido típico fica em 180, o frete grátis a partir de 250 empurra o cliente a acrescentar mais uma peça; se a entrega te custa 35 ou 40, esse ticket maior absorve o custo e ainda sobra. Publique o número redondo ('frete grátis acima de 250'), não letra miúda."
+          ],
+          "bullets": [
+            "Limite = ticket médio + 15 a 30 por cento, número redondo",
+            "Diga a zona: 'entrega grátis no bairro e arredores acima de 250'",
+            "Abaixo do limite, cobre a entrega com preço visível — não absorva em silêncio",
+            "Em pedidos grandes, o sinal continua sendo legítimo"
+          ]
+        },
+        {
+          "heading": "Kits por orçamento e brinde na compra",
+          "paragraphs": [
+            "Os kits por orçamento transformam o 'o que eu dou de presente?' em venda rápida: monte kits fechados em três faixas de preço com produtos que você já tem, calculando a margem do kit completo antes de publicar. O brinde na compra é a oferta mais barata de todas: um detalhe de baixo custo e alto valor percebido (um chocolate com o pedido de mantimentos, pilhas com o brinquedo) que diferencia seu catálogo sem mexer no preço, que é onde o cliente compara.",
+            "No catálogo, toda oferta aparece igual: foto real, preço anterior riscado, preço de oferta e a condição em uma linha ('2x1 em camisetas lisas', 'frete grátis acima de 250', 'kit presente 500'). Se a condição não dá para ler no card, a pergunta cai no seu chat e custa minutos que na Black Friday você não tem."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/o-que-vender-pelo-whatsapp/",
+              "label": "O que vender pelo WhatsApp: 25 ideias e como escolher"
+            },
+            {
+              "href": "/pt/blog/guia-buen-fin-2026-loja-online/",
+              "label": "O checklist com datas para preparar a loja inteira"
+            }
+          ]
+        },
+        {
+          "heading": "Como divulgar as ofertas no WhatsApp sem virar spam",
+          "paragraphs": [
+            "O canal importa tanto quanto a oferta. A divulgação que funciona no WhatsApp respeita três regras: a pessoa já te escreveu ou te segue (não compre listas nem adicione desconhecidos), a mensagem serve mesmo sem compra (datas, condição da oferta e link) e a frequência não passa de dois ou três avisos no evento inteiro. Um modelo curto: 'Black Friday na [sua loja]: 2x1 em camisetas e frete grátis acima de [valor], de 27 a 30 de novembro. Catálogo aqui: [link]. Peça por este chat.'",
+            "Status e listas de transmissão primeiro; grupos, só se o grupo é seu ou se o administrador autorizou. Mandar o mesmo texto em dez grupos onde ninguém te conhece não gera venda: gera bloqueio, e contato bloqueado não vê nem a Black Friday do ano que vem. O catálogo com link próprio faz o resto: quem abre navega nas ofertas sozinho e o pedido montado chega no seu chat."
+          ],
+          "bullets": [
+            "Dois ou três avisos no evento inteiro: abertura, melhor momento e última chamada",
+            "Status e listas de transmissão antes de grupos de terceiros",
+            "Cada aviso leva o link do catálogo e a condição da oferta em uma linha",
+            "Quem te escreveu não fica sem resposta na promoção: responder rápido é parte da promoção"
+          ]
+        },
+        {
+          "heading": "Depois do evento: desligue as ofertas na hora",
+          "paragraphs": [
+            "Na última noite do evento, o catálogo volta aos preços normais ou muda para a campanha de Natal; deixar o 2x1 vivo uma semana extra é regalar margem sem o volume do evento. Revise também as pontas soltas: entregas comprometidas, pagamentos não compensados, trocas. E guarde os números por oferta: quantas peças saíram no 2x1, quantos pedidos alcançaram o frete grátis. Esse registro decide o que você repete no ano seguinte.",
+            "Para quem comprou, uma mensagem curta de acompanhamento (entrega confirmada, obrigado) fecha o ciclo e deixa o cliente pronto para a campanha de dezembro, que começa assim que o evento de descontos se apaga."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/buen-fin-2026-numeros-vendas-online/",
+              "label": "Números das vendas online do Buen Fin, edição por edição"
+            },
+            {
+              "href": "/pt/blog/buen-fin-2026-guia-pequenos-negocios/",
+              "label": "Guia geral do Buen Fin para pequenos negócios"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "O 2x1 não dá prejuízo?",
+          "answer": "Depende do custo. Com um produto de 150 que custa 60, o 2x1 deixa 30 por duas peças para embalagem, entrega e lucro: justo, não generoso. Faça a subtração por produto e aplique só onde o custo relativo é baixo ou onde você quer girar estoque."
+        },
+        {
+          "question": "Quantas mensagens de divulgação posso mandar no WhatsApp?",
+          "answer": "Com boa recepção, dois ou três avisos no evento inteiro: abertura, melhor momento e última chamada — sempre por status ou listas de transmissão para quem já te escreveu. Mais frequência, ou grupos de terceiros, rende bloqueio, não venda."
+        },
+        {
+          "question": "Posso subir o preço antes do evento para dar mais desconto?",
+          "answer": "Não. O preço anterior precisa ser o real: as regras de proteção ao consumidor punem a inflação de preço antes da promoção (no México a PROFECO fiscaliza isso de perto), e a clientela fiel sabe de cor seus preços. A credibilidade da oferta vale mais que o desconto de fachada."
+        },
+        {
+          "question": "Catálogo do WhatsApp Business ou link de loja próprio?",
+          "answer": "Um complementa o outro. O catálogo dentro do WhatsApp mostra fotos e preços; o link de loja com carrinho monta o pedido sozinho (produtos, quantidades, total) e chega pronto para confirmar. Num fim de semana de evento, a diferença entre responder em minutos e copiar preços à mão é a diferença entre vender e perder a venda."
+        }
+      ],
+      "answer": "Para o Buen Fin 2026 (13 a 17 de novembro) ou a Black Friday, monte ofertas com estrutura —2x1 ou segunda peça com metade do preço onde o custo relativo é baixo, frete grátis a partir do ticket médio mais 20 por cento, kits por orçamento— com a subtração de margem feita por produto, e divulgue no WhatsApp em dois ou três avisos por status e listas de transmissão, nunca em grupos de terceiros.",
+      "sources": [
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, site oficial (datas 2026, consultado em 18 de outubro de 2026)"
+        },
+        {
+          "href": "https://www.profeco.gob.mx/",
+          "label": "PROFECO, agência mexicana de proteção ao consumidor (regras de preço e promoção)"
+        },
+        {
+          "href": "/pt/blog/buen-fin-2026-guia-pequenos-negocios/",
+          "label": "MiniTiendAI, guia do Buen Fin para pequenos negócios"
+        }
+      ]
+    }
+  }
+}

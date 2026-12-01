@@ -1,0 +1,29 @@
+{
+  "id": "shipping",
+  "category": "commerce",
+  "updatedAt": "2026-08-31",
+  "destination": "store",
+  "translations": {
+    "es": {
+      "title": "Configurar envío y recolección",
+      "summary": "Define si hay envío, una tarifa fija, un umbral gratuito o recolección según lo que puedas cumplir.",
+      "body": ["La configuración comunica opciones al cliente, pero no contrata ni rastrea por sí sola a una paquetería. Mantén costos, cobertura, tiempos y dirección de recolección actualizados."],
+      "steps": ["Abre Store Studio y localiza la configuración de entrega.", "Activa solo las opciones que ofreces.", "Completa tarifa, umbral o dirección cuando correspondan.", "Guarda y prueba un carrito para confirmar el cálculo y el texto mostrado."],
+      "keywords": ["envío", "recolección", "tarifa fija", "envío gratis", "entrega"]
+    },
+    "en": {
+      "title": "Configure shipping and pickup",
+      "summary": "Define shipping, a flat rate, a free threshold, or pickup according to what you can fulfill.",
+      "body": ["The settings communicate choices to customers, but do not hire or track a carrier by themselves. Keep costs, coverage, timing, and pickup address current."],
+      "steps": ["Open Store Studio and find delivery settings.", "Enable only the choices you offer.", "Complete the rate, threshold, or address when relevant.", "Save and test a cart to confirm the calculation and displayed text."],
+      "keywords": ["shipping", "pickup", "flat rate", "free shipping", "delivery"]
+    },
+    "pt": {
+      "title": "Configure entrega e retirada",
+      "summary": "Defina entrega, tarifa fixa, limite para frete grátis ou retirada conforme o que pode cumprir.",
+      "body": ["A configuração comunica opções ao cliente, mas não contrata nem rastreia uma transportadora por si só. Mantenha custos, cobertura, prazos e endereço de retirada atualizados."],
+      "steps": ["Abra o Store Studio e localize as configurações de entrega.", "Ative somente as opções oferecidas.", "Complete tarifa, limite ou endereço quando necessário.", "Salve e teste um carrinho para confirmar cálculo e texto exibido."],
+      "keywords": ["entrega", "retirada", "tarifa fixa", "frete grátis", "envio"]
+    }
+  }
+}

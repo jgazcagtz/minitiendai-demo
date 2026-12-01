@@ -1,0 +1,407 @@
+/* Dashboard — Import wizard (steps, preview, validation, results) */
+
+/* =========================================
+   Import Modal Styles
+   ========================================= */
+.import-modal-content {
+  max-width: 800px;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.import-header {
+  padding: var(--space-6) calc(var(--space-5) + var(--control-min-size) + var(--space-4)) var(--space-6) var(--space-8);
+  background: linear-gradient(135deg, var(--bg-body) 0%, var(--bg-surface) 100%);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  flex-shrink: 0;
+}
+
+.import-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius);
+  background: color-mix(in oklch, var(--secondary-color) 10%, transparent);
+  color: var(--secondary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-2xl);
+  flex-shrink: 0;
+}
+
+.import-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.import-title h2 {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-1);
+}
+
+.import-progress-container {
+  padding: var(--space-4) var(--space-8);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.import-progress-bar {
+  height: 6px;
+  background: var(--border-color);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: var(--space-2);
+}
+
+.import-progress-bar .progress-fill {
+  height: 100%;
+  background: var(--primary-gradient);
+  transition: width 0.4s ease;
+}
+
+.import-progress-text {
+  text-align: right;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.import-step {
+  display: none;
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: var(--space-10);
+  min-height: 0;
+}
+
+.import-step.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Step 1: Instructions */
+.instruction-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.instruction-card {
+  background: var(--bg-body);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  text-align: center;
+}
+
+.instruction-card i {
+  font-size: var(--text-3xl);
+  color: var(--secondary-color);
+  margin-bottom: var(--space-4);
+}
+
+.instruction-card h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-2);
+}
+
+/* Step 2: Upload */
+.upload-area {
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: var(--space-16) var(--space-8);
+  text-align: center;
+  background: var(--bg-body);
+  transition: var(--transition-base);
+  cursor: pointer;
+}
+
+.upload-area:hover,
+.upload-area.drag-over {
+  border-color: var(--primary-color);
+  background: color-mix(in oklch, var(--primary-color) 5%, transparent);
+}
+
+.upload-icon {
+  font-size: var(--text-6xl);
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-6);
+  transition: var(--transition-base);
+}
+
+.upload-area:hover .upload-icon {
+  color: var(--primary-color);
+  transform: translateY(-5px);
+}
+
+/* Preview Table */
+.preview-container {
+  overflow-x: auto;
+}
+
+.import-actions {
+  padding: var(--space-4) var(--space-8);
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-body);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.import-actions .btn {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Step 5: Success */
+
+/* =========================================
+   Import Preview & Validation Styles
+   ========================================= */
+.import-preview-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.import-stat-card {
+  background: var(--bg-body);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.import-stat-card i {
+  font-size: var(--text-2xl);
+  color: var(--success-color);
+}
+
+.import-stat-card.success i {
+  color: var(--success-color);
+}
+
+.import-stat-card.error i {
+  color: var(--error-color);
+}
+
+.import-stat-card.warning i {
+  color: var(--warning-color);
+}
+
+.import-stat-card strong {
+  font-size: var(--text-2xl);
+  display: block;
+  line-height: 1;
+}
+
+.import-stat-card span {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.import-errors,
+.import-warnings {
+  background: color-mix(in oklch, var(--error-color) 5%, white);
+  border: 1px solid color-mix(in oklch, var(--error-color) 15%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-6);
+  margin-bottom: var(--space-4);
+}
+
+.import-errors h4 {
+  color: var(--error-color);
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.import-warnings {
+  background: color-mix(in oklch, var(--warning-color) 8%, white);
+  border-color: color-mix(in oklch, var(--warning-color) 20%, transparent);
+}
+
+.import-warnings h4 {
+  color: var(--warning-color);
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.import-errors ul,
+.import-warnings ul {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.import-errors ul li,
+.import-warnings ul li {
+  margin-bottom: var(--space-1);
+}
+
+.import-preview-table-container {
+  margin-top: var(--space-4);
+}
+
+.import-preview-table-container h4 {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-base);
+  color: var(--text-primary);
+}
+
+.import-preview-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  font-size: var(--text-sm);
+}
+
+.import-preview-table th {
+  background: var(--bg-muted);
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  font-size: var(--text-xs);
+  letter-spacing: 0.05em;
+}
+
+.import-preview-table td {
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-surface);
+}
+
+.import-preview-table tr:hover td {
+  background: var(--bg-body);
+}
+
+.import-preview-more {
+  padding: var(--space-3);
+  text-align: center;
+  color: var(--text-secondary);
+  font-style: italic;
+  font-size: var(--text-sm);
+}
+
+.validation-summary {
+  background: color-mix(in oklch, var(--success-color) 5%, white);
+  border: 1px solid color-mix(in oklch, var(--success-color) 20%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  margin-top: var(--space-6);
+}
+
+.validation-summary .summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-2) 0;
+  border-bottom: 1px dashed color-mix(in oklch, var(--success-color) 20%, transparent);
+}
+
+.validation-summary .summary-item:last-child {
+  border-bottom: none;
+}
+
+.validation-summary .label {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.validation-summary .value {
+  font-weight: 700;
+  color: var(--success-color);
+  font-size: var(--text-lg);
+}
+
+/* Dragover styling */
+.upload-area.dragover {
+  border-color: var(--primary-color);
+  background: color-mix(in oklch, var(--primary-color) 8%, transparent);
+}
+
+.upload-area.dragover .upload-icon {
+  color: var(--primary-color);
+  transform: scale(1.1);
+}
+
+/* Loading overlay for import */
+#import-loading {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--z-toast);
+  color: white;
+}
+
+#import-loading .spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: var(--radius-full);
+  animation: spin 1s linear infinite;
+  margin-bottom: var(--space-4);
+}
+
+
+/* Step content centered */
+.import-step .step-content.centered {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* =========================================
+   Disabled States for Import Buttons
+   ========================================= */
+.import-actions .btn:disabled,
+.import-actions .btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+  filter: grayscale(30%);
+}
+
+/* =========================================
+   Reduced Motion Preferences
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .import-step.active {
+    animation: none;
+  }
+
+  #import-loading .spinner {
+    animation: none;
+  }
+}

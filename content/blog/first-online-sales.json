@@ -1,0 +1,332 @@
+{
+  "id": "first-online-sales",
+  "publishedAt": "2026-08-26",
+  "updatedAt": "2026-09-05",
+  "category": "online-sales",
+  "translations": {
+    "es": {
+      "slug": "conseguir-primeras-ventas-online",
+      "title": "Cómo conseguir tus primeras ventas online: 10 acciones prácticas",
+      "description": "Un plan realista para presentar tu oferta, generar confianza, encontrar clientes iniciales y aprender de cada conversación de venta.",
+      "summary": "Diez acciones concretas para pasar de publicar una tienda a buscar ventas con enfoque, seguimiento respetuoso y métricas útiles.",
+      "cta": "Crear mi tienda online",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-es.png",
+            "alt": "Catálogo de la demostración de abarrotes de MiniTiendAI con productos, precios y existencias de ejemplo.",
+            "caption": "Captura real de la interfaz de demostración de abarrotes de MiniTiendAI, utilizada como ilustración. Los precios y las existencias son datos de ejemplo; no representan resultados de un comercio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Haz una prueba de lanzamiento con tu tienda real",
+          "paragraphs": [
+            "Publica tu tienda de MiniTiendAI y copia su enlace desde Publicar. Abre el enlace sin sesión, revisa precios y disponibilidad, completa un carrito y confirma que el WhatsApp pertenece a tu negocio. Comparte primero con una persona que pueda darte comentarios concretos sobre la compra. Revisa después Pedidos y Clientes en el dashboard y registra el resultado real de la conversación. Un clic a WhatsApp no prueba que exista una venta pagada: usa el estado del pedido y tu confirmación de pago para evaluar el lanzamiento."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-publish-share",
+              "label": "Ver los pasos en el centro de ayuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=es",
+              "label": "Probar la demostración"
+            }
+          ]
+        },
+        {
+          "heading": "Antes de promocionar: define qué significa una primera venta útil",
+          "paragraphs": [
+            "Abrir una tienda no crea demanda por sí solo. Las primeras ventas suelen llegar después de conversaciones, pruebas y ajustes: alguien entiende la oferta, confía lo suficiente y encuentra una forma sencilla de comprar. No existe una táctica que garantice resultados, pero sí puedes reducir la incertidumbre con acciones pequeñas que produzcan información real.",
+            "Durante las primeras semanas, busca algo más valioso que un número grande de visitas. Intenta descubrir quién responde, qué producto despierta interés, qué objeción detiene la compra y qué canal facilita el contacto. Define una meta de proceso —por ejemplo, sostener veinte conversaciones relevantes y completar diez pedidos de prueba— además de una meta de ingresos. Así podrás aprender incluso si la venta tarda en llegar."
+          ]
+        },
+        {
+          "heading": "1. Elige un cliente concreto y 2. formula una oferta fácil de explicar",
+          "paragraphs": [
+            "Describe a la primera persona a la que quieres venderle por su situación, no solo por edad o género. “Personas que necesitan un regalo local para entregar mañana” orienta mejor que “adultos de 25 a 45 años”. Una necesidad concreta te ayuda a elegir productos, fotos, mensajes y canales sin intentar hablarle a todo el mundo.",
+            "Después, convierte tu producto en una oferta comprensible en una frase: qué recibe el cliente, para qué le sirve, cuánto cuesta y cómo lo obtiene. Empieza con una selección pequeña que puedas cumplir bien. Si manejas demasiadas variantes, arma un paquete inicial o destaca un producto principal. La claridad facilita la decisión y también simplifica inventario, preparación y atención."
+          ]
+        },
+        {
+          "heading": "3. Destaca un producto principal y 4. publica una tienda que genere confianza",
+          "paragraphs": [
+            "Un producto principal da un punto de entrada a la tienda. Elígelo por demanda observable, margen razonable, disponibilidad y facilidad de entrega, no solo por preferencia personal. Muéstralo con un nombre directo, fotografías fieles, precio completo y una descripción que responda qué incluye, para quién es y por qué podría convenir frente a otras opciones.",
+            "La confianza también depende de los detalles operativos. Publica un medio de contacto activo, horarios de respuesta, zonas de entrega, métodos de pago y reglas básicas de cambios o cancelaciones. No inventes reseñas, contadores de ventas ni descuentos permanentes. Si tu negocio es nuevo, dilo con tranquilidad y compensa la falta de historial con información precisa, respuestas puntuales y un proceso transparente."
+          ]
+        },
+        {
+          "heading": "5. Haz un pedido completo desde el celular antes de invitar tráfico",
+          "paragraphs": [
+            "Recorre la experiencia como cliente: abre el enlace desde una red móvil, encuentra el producto, elige una opción, agrégalo al carrito y envía la solicitud. Comprueba que nombres, cantidades, notas y total lleguen legibles. También prueba qué ocurre con un artículo agotado, una dirección fuera de cobertura y un mensaje enviado fuera de horario.",
+            "Pide a dos personas que hagan la misma prueba sin instrucciones. Observa dónde dudan y escucha cómo describen el problema; no defiendas la interfaz. Corrige primero lo que impide comprar, como un botón oculto o un precio ambiguo. Después atiende mejoras menores. Llevar visitantes a un flujo roto desperdicia atención y dificulta saber si falló la oferta o la experiencia."
+          ]
+        },
+        {
+          "heading": "6. Habla con tu red cercana y 7. participa en comunidades relevantes",
+          "paragraphs": [
+            "Tu red cercana puede ofrecer las primeras conversaciones, pero no debe convertirse en una lista para enviar spam. Contacta de forma individual a quienes realmente podrían necesitar la oferta. Explica que estás comenzando, comparte por qué pensaste en esa persona y permite que diga que no. Pregunta qué le resulta claro o confuso aunque no compre.",
+            "Busca también comunidades relacionadas con la necesidad: grupos vecinales, mercados locales, asociaciones, eventos o conversaciones temáticas. Lee sus reglas antes de publicar y aporta información útil. En vez de pegar el enlace sin contexto, responde una pregunta, muestra el proceso o comparte disponibilidad específica. La meta es ser relevante, no aparecer en todos los grupos posibles."
+          ]
+        },
+        {
+          "heading": "8. Crea contenido que resuelva dudas y 9. pide testimonios auténticos",
+          "paragraphs": [
+            "El contenido inicial no necesita una producción costosa. Muestra cómo elegir una variante, cómo cuidar el producto, qué incluye un paquete o cómo preparas un pedido. Cada pieza debe responder una pregunta que ya escuchaste. Termina con una acción razonable: consultar disponibilidad, ver el catálogo o enviar una solicitud. Alterna demostraciones, preguntas frecuentes y casos de uso en lugar de repetir descuentos.",
+            "Después de entregar bien, pregunta al cliente si desea compartir una opinión. Solicita permiso antes de publicar su nombre, foto o mensaje, y acepta una respuesta breve. No edites el sentido de la reseña ni ofrezcas un premio condicionado a que sea positiva. También puedes pedir una recomendación concreta: “¿Conoces a alguien que necesite un regalo para esta semana?” suele ser más fácil de responder que una petición genérica."
+          ]
+        },
+        {
+          "heading": "10. Da seguimiento con respeto y mide el recorrido completo",
+          "paragraphs": [
+            "Una persona puede interesarse y distraerse sin haber rechazado la oferta. Si dejó una conversación abierta, envía un seguimiento breve que aporte algo: confirma disponibilidad, responde la duda pendiente o informa la fecha límite real de entrega. Un segundo contacto puede ser razonable; una cadena insistente daña la confianza. Facilita que la persona cierre la conversación sin presión.",
+            "Lleva un registro sencillo de visitas, conversaciones calificadas, solicitudes, pedidos confirmados, valor vendido, cancelaciones y tiempo de respuesta. Las métricas deben ayudarte a encontrar el siguiente ajuste. Muchas visitas sin conversaciones pueden señalar una oferta poco clara; conversaciones sin pedidos pueden indicar precio, confianza o entrega; pedidos cancelados revelan una promesa operativa que revisar.",
+            "Repite el ciclo cada semana: conserva el canal que trae conversaciones relevantes, mejora la pregunta que más se repite y elimina una fricción del pedido. Las primeras ventas no prueban todavía que el negocio escalará, pero sí ofrecen evidencia para decidir qué mantener, qué cambiar y dónde invertir el siguiente esfuerzo."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuánto tiempo se tarda en conseguir la primera venta online?",
+          "answer": "No hay un plazo universal. Depende de la demanda, el precio, la confianza, el alcance y la facilidad de compra. En lugar de esperar una fecha garantizada, fija una cantidad semanal de conversaciones y pruebas, registra objeciones y mejora el proceso con esa evidencia."
+        },
+        {
+          "question": "¿Necesito pagar anuncios desde el principio?",
+          "answer": "No necesariamente. Primero valida que la oferta sea comprensible y que el pedido funcione con conversaciones directas, contenido útil y comunidades relevantes. Si después usas anuncios, empieza con un presupuesto que puedas controlar y mide pedidos confirmados, no solo clics."
+        },
+        {
+          "question": "¿Debo ofrecer descuentos para lograr las primeras compras?",
+          "answer": "Un descuento puede ayudar en un caso específico, pero no sustituye una oferta clara. Prueba también paquetes, entrega conveniente, muestras o un servicio mejor explicado. Si descuentas, comunica el precio real, la vigencia y las condiciones sin urgencia artificial."
+        }
+      ],
+      "answer": "Diez acciones concretas para pasar de publicar una tienda a buscar ventas con enfoque, seguimiento respetuoso y métricas útiles.",
+      "sources": [
+        {
+          "href": "/kb.html#help-publish-share",
+          "label": "Guía de MiniTiendAI revisada con el flujo del producto"
+        }
+      ]
+    },
+    "en": {
+      "slug": "get-first-online-sales",
+      "title": "How to get your first online sales: 10 practical actions",
+      "description": "A realistic plan for presenting your offer, building trust, finding early customers, and learning from every sales conversation.",
+      "summary": "Ten concrete actions for moving beyond publishing a store and pursuing sales with focus, respectful follow-up, and useful metrics.",
+      "cta": "Create my online store",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-en.png",
+            "alt": "MiniTiendAI grocery demo catalog with sample products, prices and stock.",
+            "caption": "Actual screenshot of the MiniTiendAI grocery demo interface, used as an illustration. Prices and stock are sample data and do not represent merchant results.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Run a launch check with your actual store",
+          "paragraphs": [
+            "Publish your MiniTiendAI store and copy its link from Publish. Open it while signed out, review prices and availability, fill a cart and confirm that WhatsApp points to your business. Share first with someone who can give specific feedback about the shopping experience. Then review Orders and Customers in the dashboard and record the actual outcome of the conversation. A WhatsApp click does not prove a paid sale: evaluate the launch using the order status and your payment confirmation."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-publish-share",
+              "label": "See the steps in the help center"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=en",
+              "label": "Try the demonstration"
+            }
+          ]
+        },
+        {
+          "heading": "Before you promote: define what a useful first sale means",
+          "paragraphs": [
+            "Opening a store does not create demand on its own. Early sales usually follow conversations, tests, and adjustments: someone understands the offer, trusts the business enough, and finds an easy way to buy. No tactic can guarantee results, but small actions that produce real information can reduce uncertainty.",
+            "For the first few weeks, look for something more valuable than a large visitor count. Learn who responds, which product earns attention, what objection stops a purchase, and which channel makes contact easier. Set a process target—such as holding twenty relevant conversations and completing ten test orders—alongside a revenue target. That way, you can learn even when a sale takes longer than expected."
+          ]
+        },
+        {
+          "heading": "1. Choose a specific customer and 2. shape an offer that is easy to explain",
+          "paragraphs": [
+            "Describe the first person you want to serve by their situation, not only by age or gender. “People who need a local gift delivered tomorrow” provides more direction than “adults aged 25 to 45.” A specific need helps you choose products, photography, messages, and channels without trying to appeal to everyone.",
+            "Then turn the product into an offer you can explain in one sentence: what the customer receives, what it helps them do, how much it costs, and how they get it. Start with a small selection you can fulfill reliably. If there are too many options, create a starter bundle or feature one main product. Clarity makes buying easier and simplifies inventory, preparation, and support."
+          ]
+        },
+        {
+          "heading": "3. Feature one lead product and 4. publish a store that earns trust",
+          "paragraphs": [
+            "A lead product gives people a clear place to start. Choose it based on observable demand, workable margin, availability, and delivery effort—not personal preference alone. Present it with a direct name, accurate photos, a complete price, and a description that answers what is included, who it suits, and why it may be useful compared with other choices.",
+            "Trust also comes from operational details. Publish an active contact method, response hours, delivery areas, accepted payment methods, and basic change or cancellation terms. Do not invent reviews, sales counters, or permanent discounts. If the business is new, say so calmly and make up for the short history with precise information, timely responses, and a transparent process."
+          ]
+        },
+        {
+          "heading": "5. Complete a mobile order before inviting traffic",
+          "paragraphs": [
+            "Walk through the experience as a customer: open the link on a mobile network, find the item, choose an option, add it to the cart, and send the request. Confirm that names, quantities, notes, and totals arrive in a readable format. Test what happens with a sold-out item, an address outside your delivery area, and a message sent after service hours.",
+            "Ask two people to run the same test without instructions. Watch where they hesitate and listen to how they describe the issue; do not defend the interface. Fix purchase blockers first, such as a hidden button or ambiguous price, then address minor improvements. Sending visitors into a broken flow wastes attention and makes it hard to know whether the offer or the experience failed."
+          ]
+        },
+        {
+          "heading": "6. Speak with your existing network and 7. join relevant communities",
+          "paragraphs": [
+            "Your existing network can provide the first conversations, but it should not become a list for spam. Contact people individually when the offer genuinely fits their needs. Explain that you are starting, share why you thought of them, and make it easy to decline. Ask what feels clear or confusing even if they do not buy.",
+            "Look for communities connected to the need as well: neighborhood groups, local markets, associations, events, or focused discussions. Read the rules before posting and contribute useful information. Instead of dropping a link without context, answer a question, show your process, or share specific availability. The goal is to be relevant, not to appear in every group you can find."
+          ]
+        },
+        {
+          "heading": "8. Create content that answers questions and 9. ask for authentic feedback",
+          "paragraphs": [
+            "Early content does not need expensive production. Show how to choose an option, care for the product, understand a bundle, or see an order being prepared. Every piece should answer a question you have actually heard. End with a reasonable next step: check availability, browse the catalog, or submit a request. Rotate demonstrations, frequently asked questions, and use cases instead of repeating discounts.",
+            "After a successful delivery, ask whether the customer would like to share feedback. Get permission before publishing their name, photo, or message, and welcome a short response. Do not alter the meaning of a review or offer a reward that depends on it being positive. You can also ask for a specific referral: “Do you know someone who needs a gift this week?” is easier to answer than a vague request."
+          ]
+        },
+        {
+          "heading": "10. Follow up respectfully and measure the full journey",
+          "paragraphs": [
+            "Someone can show interest and become distracted without rejecting the offer. If they left a conversation open, send one short follow-up that adds value: confirm availability, answer the pending question, or share a genuine delivery deadline. A second contact may be reasonable; a persistent sequence damages trust. Give the person an easy way to close the conversation without pressure.",
+            "Keep a simple record of visits, qualified conversations, requests, confirmed orders, sales value, cancellations, and response time. Metrics should point to the next adjustment. Many visits with no conversations may signal an unclear offer; conversations without orders can indicate price, trust, or delivery concerns; canceled orders expose an operational promise worth reviewing.",
+            "Repeat the cycle each week: keep the channel that creates relevant conversations, improve the answer to the most common question, and remove one ordering obstacle. Early sales do not prove that the business will scale, but they provide evidence for deciding what to keep, what to change, and where to invest the next effort."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How long does it take to get a first online sale?",
+          "answer": "There is no universal timeline. Demand, price, trust, reach, and ease of purchase all matter. Instead of expecting a guaranteed date, set a weekly number of conversations and tests, record objections, and improve the process from that evidence."
+        },
+        {
+          "question": "Do I need to pay for ads from the beginning?",
+          "answer": "Not necessarily. First verify that the offer is understandable and the ordering flow works through direct conversations, helpful content, and relevant communities. If you later use ads, start with a budget you can control and measure confirmed orders rather than clicks alone."
+        },
+        {
+          "question": "Should I discount products to win the first customers?",
+          "answer": "A discount may help in a specific situation, but it cannot replace a clear offer. Test bundles, convenient delivery, samples, or a better-explained service too. If you discount, state the real price, duration, and conditions without artificial urgency."
+        }
+      ],
+      "answer": "Ten concrete actions for moving beyond publishing a store and pursuing sales with focus, respectful follow-up, and useful metrics.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-publish-share",
+          "label": "MiniTiendAI guide reviewed against the product workflow"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "conseguir-primeiras-vendas-online",
+      "title": "Como conseguir as primeiras vendas online: 10 ações práticas",
+      "description": "Um plano realista para apresentar sua oferta, gerar confiança, encontrar os primeiros clientes e aprender com cada conversa de venda.",
+      "summary": "Dez ações concretas para ir além de publicar uma loja e buscar vendas com foco, acompanhamento respeitoso e métricas úteis.",
+      "cta": "Criar minha loja online",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-pt.png",
+            "alt": "Catálogo da demonstração de mercadinho do MiniTiendAI com produtos, preços e estoque de exemplo.",
+            "caption": "Captura real da interface de demonstração de mercadinho do MiniTiendAI, usada como ilustração. Preços e estoque são dados de exemplo e não representam resultados de um negócio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Faça um teste de lançamento com sua loja real",
+          "paragraphs": [
+            "Publique a loja no MiniTiendAI e copie o link em Publicar. Abra sem estar conectado, revise preços e disponibilidade, monte um carrinho e confirme que o WhatsApp pertence ao seu negócio. Compartilhe primeiro com alguém que possa comentar a experiência de compra. Depois, revise Pedidos e Clientes no painel e registre o resultado real da conversa. Um clique no WhatsApp não comprova uma venda paga: avalie o lançamento pelo status do pedido e pela confirmação do pagamento."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-publish-share",
+              "label": "Veja os passos na central de ajuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=pt",
+              "label": "Testar a demonstração"
+            }
+          ]
+        },
+        {
+          "heading": "Antes de divulgar: defina o que significa uma primeira venda útil",
+          "paragraphs": [
+            "Abrir uma loja não cria demanda por conta própria. As primeiras vendas costumam surgir depois de conversas, testes e ajustes: alguém entende a oferta, confia o suficiente no negócio e encontra uma forma simples de comprar. Nenhuma tática garante resultados, mas ações pequenas que produzem informações reais podem reduzir a incerteza.",
+            "Nas primeiras semanas, procure algo mais valioso do que um grande número de visitas. Descubra quem responde, qual produto chama atenção, que objeção interrompe a compra e qual canal facilita o contato. Defina uma meta de processo — como manter vinte conversas relevantes e concluir dez pedidos de teste — junto da meta de faturamento. Assim, você aprende mesmo quando a venda demora mais do que esperava."
+          ]
+        },
+        {
+          "heading": "1. Escolha um cliente específico e 2. monte uma oferta fácil de explicar",
+          "paragraphs": [
+            "Descreva a primeira pessoa que você deseja atender pela situação dela, não apenas por idade ou gênero. “Pessoas que precisam de um presente local para entregar amanhã” orienta melhor do que “adultos de 25 a 45 anos”. Uma necessidade específica ajuda a escolher produtos, fotos, mensagens e canais sem tentar agradar a todo mundo.",
+            "Depois, transforme o produto em uma oferta que caiba em uma frase: o que o cliente recebe, para que serve, quanto custa e como será entregue. Comece com uma seleção pequena que você consiga atender bem. Se houver opções demais, crie um combo inicial ou destaque um produto principal. A clareza facilita a compra e simplifica estoque, preparo e atendimento."
+          ]
+        },
+        {
+          "heading": "3. Destaque um produto principal e 4. publique uma loja que gere confiança",
+          "paragraphs": [
+            "Um produto principal oferece um ponto de entrada para a loja. Escolha com base em demanda observável, margem viável, disponibilidade e facilidade de entrega — não apenas por gosto pessoal. Apresente nome direto, fotos fiéis, preço completo e uma descrição que explique o que está incluído, para quem serve e por que pode ser uma boa escolha diante das alternativas.",
+            "A confiança também depende de detalhes operacionais. Publique um canal de contato ativo, horários de resposta, áreas de entrega, formas de pagamento aceitas e regras básicas para troca ou cancelamento. Não invente avaliações, contadores de vendas ou descontos permanentes. Se o negócio é novo, diga isso com tranquilidade e compense o pouco histórico com informações precisas, respostas pontuais e um processo transparente."
+          ]
+        },
+        {
+          "heading": "5. Faça um pedido completo pelo celular antes de atrair visitas",
+          "paragraphs": [
+            "Percorra a experiência como cliente: abra o link pela rede móvel, encontre o produto, escolha uma opção, adicione ao carrinho e envie a solicitação. Confirme se nomes, quantidades, observações e total chegam em formato legível. Teste também o que acontece com um item esgotado, um endereço fora da área de entrega e uma mensagem enviada após o horário.",
+            "Peça a duas pessoas que façam o mesmo teste sem instruções. Observe onde elas hesitam e ouça como descrevem o problema; não tente defender a interface. Corrija primeiro aquilo que impede a compra, como um botão escondido ou preço ambíguo, e depois faça melhorias menores. Enviar visitantes para um fluxo quebrado desperdiça atenção e dificulta saber se a falha está na oferta ou na experiência."
+          ]
+        },
+        {
+          "heading": "6. Converse com sua rede próxima e 7. participe de comunidades relevantes",
+          "paragraphs": [
+            "Sua rede próxima pode gerar as primeiras conversas, mas não deve virar uma lista de spam. Entre em contato individualmente com quem realmente possa precisar da oferta. Explique que está começando, diga por que pensou naquela pessoa e deixe fácil recusar. Pergunte o que parece claro ou confuso mesmo quando ela não comprar.",
+            "Procure também comunidades relacionadas à necessidade: grupos de bairro, feiras locais, associações, eventos ou conversas temáticas. Leia as regras antes de publicar e contribua com informação útil. Em vez de soltar o link sem contexto, responda a uma pergunta, mostre o processo ou compartilhe uma disponibilidade específica. A meta é ser relevante, não aparecer no maior número possível de grupos."
+          ]
+        },
+        {
+          "heading": "8. Crie conteúdo que responda dúvidas e 9. peça depoimentos autênticos",
+          "paragraphs": [
+            "O conteúdo inicial não exige uma produção cara. Mostre como escolher uma opção, cuidar do produto, entender um combo ou acompanhar o preparo de um pedido. Cada conteúdo deve responder a uma pergunta que você realmente ouviu. Termine com um próximo passo razoável: consultar disponibilidade, ver o catálogo ou enviar uma solicitação. Alterne demonstrações, dúvidas frequentes e situações de uso em vez de repetir descontos.",
+            "Depois de uma boa entrega, pergunte se o cliente deseja compartilhar uma opinião. Peça autorização antes de publicar nome, foto ou mensagem e aceite uma resposta curta. Não mude o sentido da avaliação nem ofereça recompensa condicionada a um elogio. Você também pode pedir uma indicação específica: “Você conhece alguém que precise de um presente nesta semana?” é mais fácil de responder do que um pedido genérico."
+          ]
+        },
+        {
+          "heading": "10. Faça acompanhamento com respeito e meça a jornada completa",
+          "paragraphs": [
+            "Uma pessoa pode demonstrar interesse e se distrair sem ter rejeitado a oferta. Se ela deixou a conversa aberta, envie um acompanhamento curto que acrescente valor: confirme a disponibilidade, responda à dúvida pendente ou informe o prazo real de entrega. Um segundo contato pode ser adequado; uma sequência insistente prejudica a confiança. Facilite o encerramento da conversa sem pressão.",
+            "Mantenha um registro simples de visitas, conversas qualificadas, solicitações, pedidos confirmados, valor vendido, cancelamentos e tempo de resposta. As métricas devem indicar o próximo ajuste. Muitas visitas sem conversas podem revelar uma oferta confusa; conversas sem pedidos podem apontar preço, confiança ou entrega; pedidos cancelados mostram uma promessa operacional que precisa ser revista.",
+            "Repita o ciclo a cada semana: mantenha o canal que gera conversas relevantes, melhore a resposta à pergunta mais frequente e remova um obstáculo do pedido. As primeiras vendas ainda não provam que o negócio vai escalar, mas oferecem evidências para decidir o que manter, o que mudar e onde investir o próximo esforço."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quanto tempo leva para conseguir a primeira venda online?",
+          "answer": "Não existe um prazo universal. Demanda, preço, confiança, alcance e facilidade de compra influenciam o resultado. Em vez de esperar uma data garantida, defina uma quantidade semanal de conversas e testes, registre objeções e melhore o processo com essas evidências."
+        },
+        {
+          "question": "Preciso pagar anúncios desde o início?",
+          "answer": "Não necessariamente. Primeiro valide se a oferta é compreensível e se o pedido funciona por meio de conversas diretas, conteúdo útil e comunidades relevantes. Se usar anúncios depois, comece com um orçamento controlável e meça pedidos confirmados, não apenas cliques."
+        },
+        {
+          "question": "Devo dar descontos para conquistar as primeiras compras?",
+          "answer": "Um desconto pode ajudar em uma situação específica, mas não substitui uma oferta clara. Teste também combos, entrega conveniente, amostras ou um serviço mais bem explicado. Se aplicar desconto, informe preço real, validade e condições sem urgência artificial."
+        }
+      ],
+      "answer": "Dez ações concretas para ir além de publicar uma loja e buscar vendas com foco, acompanhamento respeitoso e métricas úteis.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-publish-share",
+          "label": "Guia do MiniTiendAI revisado com o fluxo do produto"
+        }
+      ]
+    }
+  },
+  "reviewedAt": "2026-09-05",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "online-store-whatsapp",
+    "collect-payments-whatsapp"
+  ],
+  "starter": {
+    "topic": "first-sales",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  }
+}

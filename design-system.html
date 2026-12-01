@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es-MX" data-theme="light">
+<head>
+  <script src="/js/theme-prepaint.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>MiniTiendAI — Galería del sistema de diseño</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/themes.css">
+  <link rel="stylesheet" href="/css/dark-mode.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components/buttons.css">
+  <link rel="stylesheet" href="/css/components/forms.css">
+  <link rel="stylesheet" href="/css/components/cards.css">
+  <link rel="stylesheet" href="/css/components/modals.css">
+  <link rel="stylesheet" href="/css/design-system-gallery.css">
+  <link rel="stylesheet" href="/css/forced-colors.css">
+</head>
+<body>
+  <a class="skip-link" href="#gallery-main">Saltar a componentes</a>
+  <header class="gallery-header">
+    <div>
+      <p class="gallery-kicker">MiniTiendAI UI</p>
+      <h1>Galería del sistema de diseño</h1>
+      <p>Fixtures versionados para revisar componentes, temas y estados sin Storybook.</p>
+    </div>
+    <div class="gallery-header-actions">
+      <label for="gallery-theme">Paleta de tienda</label>
+      <select id="gallery-theme"></select>
+      <button class="btn btn-outline dark-mode-toggle" id="gallery-mode" type="button">Cambiar modo</button>
+    </div>
+  </header>
+
+  <main id="gallery-main" class="gallery-main">
+    <section class="gallery-section" aria-labelledby="palette-title">
+      <h2 id="palette-title">11 paletas accesibles</h2>
+      <p>El texto de acción se valida contra ambos extremos del gradiente primario.</p>
+      <div class="palette-grid" id="palette-grid"></div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="buttons-title">
+      <h2 id="buttons-title">Botones</h2>
+      <div class="fixture-row">
+        <button class="btn btn-primary" type="button">Acción primaria</button>
+        <button class="btn btn-secondary" type="button">Acción secundaria</button>
+        <button class="btn btn-outline" type="button">Acción discreta</button>
+        <button class="btn btn-confirm" type="button">Confirmar</button>
+        <button class="btn btn-primary" type="button" disabled>Cargando…</button>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="forms-title">
+      <h2 id="forms-title">Formulario y validación</h2>
+      <form class="fixture-form" novalidate>
+        <div class="form-group">
+          <label for="fixture-name">Nombre del producto</label>
+          <input id="fixture-name" type="text" value="Café de especialidad">
+          <span class="input-hint">Texto de ayuda persistente.</span>
+        </div>
+        <div class="form-group">
+          <label for="fixture-email">Correo con error</label>
+          <input id="fixture-email" type="email" value="correo-invalido" aria-invalid="true" aria-describedby="fixture-email-error">
+          <span id="fixture-email-error" class="fixture-error">Escribe un correo válido.</span>
+        </div>
+        <div class="form-group">
+          <label for="fixture-state">Estado</label>
+          <select id="fixture-state"><option>Publicado</option><option>Borrador</option></select>
+        </div>
+      </form>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="cards-title">
+      <h2 id="cards-title">Tarjetas y estados</h2>
+      <div class="card-grid gallery-card-grid">
+        <article class="card"><h3>Pedido pendiente</h3><p>Un resumen operativo con jerarquía clara.</p><span class="state-chip state-chip--warning">Pendiente</span></article>
+        <article class="card"><h3>Catálogo publicado</h3><p>La tienda está disponible para clientes.</p><span class="state-chip state-chip--success">En línea</span></article>
+        <article class="card"><h3>No se pudo cargar</h3><p>El error permanece visible hasta recuperarse.</p><button class="btn btn-outline" type="button">Reintentar</button></article>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Feedback y diálogo</h2>
+      <div class="fixture-row">
+        <button class="btn btn-primary" id="gallery-open-modal" type="button">Abrir diálogo</button>
+        <div class="fixture-live" role="status" aria-live="polite">Los cambios se guardaron.</div>
+        <div class="fixture-live fixture-live--error" role="alert">No se pudo guardar. Reintenta.</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="gallery-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="gallery-modal-title" inert>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="gallery-modal-title">Diálogo accesible</h2>
+        <button class="close-modal" type="button" aria-label="Cerrar diálogo">×</button>
+      </div>
+      <div class="modal-body">
+        <p>Escape cierra, Tab queda contenido y el foco vuelve al disparador.</p>
+        <label for="gallery-modal-input">Nombre</label>
+        <input id="gallery-modal-input" type="text" data-autofocus>
+      </div>
+      <div class="modal-footer"><button class="btn btn-primary" type="button" data-modal-close>Aceptar</button></div>
+    </div>
+  </div>
+
+  <script src="/js/store-design-registry.js"></script>
+  <script src="/js/modal-helpers.js"></script>
+  <script src="/js/darkmode.js"></script>
+  <script src="/js/design-system-gallery.js"></script>
+</body>
+</html>

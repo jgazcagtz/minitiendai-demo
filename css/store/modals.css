@@ -1,0 +1,510 @@
+/* Store — Modals */
+
+/* ============================================
+   NOTIFICATIONS - Premium Toasts
+   ============================================ */
+.notification {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  background: var(--bg-surface);
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xl), 0 0 40px color-mix(in oklch, black 5%, transparent);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  z-index: var(--z-toast);
+  transform: translateX(calc(100% + 40px));
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border-left: 4px solid var(--primary-color);
+  max-width: 400px;
+}
+
+.notification.show {
+  transform: translateX(0);
+}
+
+.notification-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.notification-content i {
+  font-size: var(--text-xl);
+}
+
+.notification-content span {
+  font-weight: 500;
+  line-height: var(--leading-snug);
+}
+
+.notification-success {
+  border-color: var(--success-color);
+}
+
+.notification-success i {
+  color: var(--success-color);
+}
+
+.notification-error {
+  border-color: var(--error-color);
+}
+
+.notification-error i {
+  color: var(--error-color);
+}
+
+.notification-warning {
+  border-color: var(--warning-color);
+}
+
+.notification-warning i {
+  color: var(--warning-color);
+}
+
+.notification-info {
+  border-color: var(--secondary-color);
+}
+
+.notification-info i {
+  color: var(--secondary-color);
+}
+
+
+/* ============================================
+   PAYMENT MODAL FIXES - Ensure all content visible
+   ============================================ */
+
+/* Order items list in payment modal - limit height */
+.order-items-list {
+  max-height: 120px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+  margin-top: var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+.order-items-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.order-items-list::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 2px;
+}
+
+/* Ensure payment summary doesn't take too much space */
+.payment-summary {
+  padding-bottom: var(--space-4);
+}
+
+/* Cart summary in payment modal */
+.cart-summary {
+  padding: var(--space-5) var(--space-6);
+  background: linear-gradient(180deg, var(--background-color) 0%, var(--bg-muted) 100%);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Payment actions with back button */
+.payment-actions {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-light);
+  margin-top: var(--space-4);
+}
+
+/* Larger screens - ensure modals are well sized */
+@media (min-width: 769px) {
+  .modal-content {
+    min-height: 300px;
+  }
+
+  /* Cart items should not take more than needed */
+  .cart-items {
+    max-height: 280px;
+  }
+
+  /* Order items in payment modal */
+  .order-items-list {
+    max-height: 150px;
+  }
+}
+
+/* Smaller screens - optimize for mobile */
+@media (max-width: 480px) {
+  .modal-content {
+    max-height: 90vh;
+    border-radius: var(--radius-lg);
+    margin: var(--space-3);
+  }
+
+  .modal {
+    padding: var(--space-3);
+  }
+
+  .cart-items {
+    max-height: 25vh;
+  }
+
+  .order-items-list {
+    max-height: 100px;
+  }
+
+  .payment-methods {
+    padding: var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .payment-option {
+    padding: var(--space-4);
+  }
+
+  .payment-option-icon {
+    width: 44px;
+    height: 44px;
+    font-size: var(--text-xl);
+    margin-right: var(--space-3);
+  }
+
+  .cart-actions {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .cart-summary {
+    padding: var(--space-4);
+  }
+}
+
+
+/* ============================================
+   PRODUCT QUICK VIEW MODAL
+   ============================================ */
+.quick-view-modal .modal-content {
+  max-width: 800px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .quick-view-modal .modal-content {
+    grid-template-columns: 1fr;
+    max-height: 90vh;
+  }
+}
+
+.quick-view-image {
+  position: relative;
+  background: var(--background-color);
+}
+
+.quick-view-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.quick-view-details {
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+}
+
+.quick-view-details .product-category {
+  margin-bottom: var(--space-2);
+}
+
+.quick-view-details .product-name {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-3);
+}
+
+.quick-view-details .product-description {
+  flex: 1;
+  margin-bottom: var(--space-5);
+  -webkit-line-clamp: unset;
+  line-clamp: unset;
+  overflow: visible;
+}
+
+.quick-view-details .product-price {
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-6);
+}
+
+/* Quantity Selector - Modern */
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  background: var(--background-color);
+  padding: var(--space-2);
+  border-radius: var(--radius);
+  width: fit-content;
+  margin-bottom: var(--space-5);
+}
+
+.quantity-selector button {
+  width: var(--control-min-size, 44px);
+  height: var(--control-min-size, 44px);
+  border: none;
+  background: var(--bg-surface);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--text-color);
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantity-selector button:hover {
+  background: var(--primary-gradient);
+  color: white;
+}
+
+.quantity-selector button:active {
+  transform: scale(0.9);
+}
+
+.quantity-selector .quantity-value {
+  min-width: 48px;
+  text-align: center;
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+/* ============================================
+   OPERATING HOURS DISPLAY
+   ============================================ */
+
+/* ============================================
+   CHECKOUT SURFACES — migrated from store.html inline styles
+   (coupon, shipping notices, order tracking) so css/store/mobile.css,
+   which loads after this sheet, can own responsive overrides
+   (storefront ux audit 2026-10-31, B10).
+   ============================================ */
+.coupon-input-section {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: var(--bg-surface, #ffffff);
+  border-radius: 10px;
+  border: 1px solid var(--border-color, #e2e8f0);
+}
+
+.coupon-input-section .coupon-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-color);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.coupon-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+#coupon-code-input {
+  flex: 1;
+  min-width: 0;
+  text-transform: uppercase;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color, #ddd);
+  border-radius: 8px;
+  font-size: max(16px, 0.9rem);
+}
+
+#apply-coupon-btn {
+  white-space: nowrap;
+  padding: 8px 16px;
+}
+
+#coupon-message {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  display: none;
+}
+
+#coupon-message[data-type='error'] {
+  color: var(--error-color, #dc2626);
+}
+
+#coupon-message[data-type='info'] {
+  color: var(--primary-color, #c81e1e);
+}
+
+#coupon-message[data-type='success'] {
+  color: var(--success-color, #16a34a);
+}
+
+#coupon-applied-info {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: color-mix(in srgb, var(--success-color, #16a34a) 14%, transparent);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: var(--success-color, #16a34a);
+  display: none;
+}
+
+.coupon-applied-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.coupon-remove-btn {
+  background: none;
+  border: none;
+  color: var(--error-color, #dc2626);
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 2px 6px;
+  min-height: var(--control-min-size, 44px);
+}
+
+#coupon-discount-line {
+  padding: 8px 0;
+  border-top: 1px dashed var(--border-color, #e2e8f0);
+  margin-top: 8px;
+}
+
+.coupon-discount-row {
+  display: flex;
+  justify-content: space-between;
+  color: var(--success-color, #16a34a);
+  font-weight: 500;
+}
+
+/* Shipping / pickup notices in the customer-info modal. */
+.checkout-notice {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: var(--bg-surface, #ffffff);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+.checkout-notice--muted {
+  color: var(--text-secondary);
+}
+
+.checkout-notice .free-shipping-line {
+  color: var(--success-color, #16a34a);
+}
+
+#shipping-line-preview {
+  padding: 6px 0;
+  border-top: 1px dashed var(--border-color, #e2e8f0);
+  margin-top: 6px;
+}
+
+.shipping-line-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Confirm-modal summary lines (display toggling stays inline/JS-owned). */
+.confirm-coupon-line {
+  padding: 6px 0;
+  color: var(--success-color, #16a34a);
+  font-size: 0.9rem;
+}
+
+.confirm-shipping-line {
+  padding: 6px 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.confirm-line-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Order tracking panel. */
+#order-tracking-section {
+  max-width: 500px;
+  margin: 0 auto 32px;
+  padding: 24px;
+  background: var(--bg-surface, #fff);
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-color, #e2e8f0);
+}
+
+#order-tracking-section .tracking-title {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-color, #222);
+  text-align: center;
+}
+
+#track-last-order-btn {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+#order-tracking-form .tracking-field {
+  margin-bottom: 12px;
+}
+
+#order-tracking-form .tracking-field--last {
+  margin-bottom: 16px;
+}
+
+#order-tracking-form label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-color, #333);
+}
+
+#order-tracking-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color, #ddd);
+  border-radius: 10px;
+  font-size: max(16px, 0.95rem);
+  box-sizing: border-box;
+}
+
+#track-order-contact-hint {
+  margin: 6px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-secondary, #666);
+}
+
+#track-order-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+}
+
+#order-tracking-results {
+  margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+  #order-tracking-section {
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+}

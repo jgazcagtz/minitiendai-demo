@@ -1,0 +1,62 @@
+/* Shared decorative-preview state contract for store-design thumbnails.
+   Injected by js/store-design-thumbnails.js on mount() so every surface
+   (landing template gallery, Store Studio, AI wizard) renders the same
+   loading / ready / failed states. Surface stylesheets keep owning the
+   wrapper's dimensions and frame scaling; only the state layer lives here. */
+
+.store-design-rendered-thumbnail .store-design-thumbnail-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--text-secondary, #64748b);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: var(--space-2, 0.5rem);
+}
+
+/* Ready: the storefront frame painted its design — drop the label. */
+.store-design-rendered-thumbnail.is-ready .store-design-thumbnail-loading {
+  display: none;
+}
+
+/* Failed: the frame never loaded (network error or timeout). Surfaces pick
+   the fallback look; the label is honest instead of a perpetual "loading". */
+.store-design-rendered-thumbnail .store-design-thumbnail-failed {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  color: var(--text-secondary, #64748b);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+  padding: var(--space-3, 0.75rem);
+  background: var(--bg-muted, #f1f5f9);
+}
+
+.store-design-rendered-thumbnail.is-failed .store-design-thumbnail-failed {
+  display: grid;
+}
+
+.store-design-rendered-thumbnail.is-failed .store-design-thumbnail-loading {
+  display: none;
+}
+
+.store-design-rendered-thumbnail.is-failed iframe {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .store-design-rendered-thumbnail:not(.is-ready):not(.is-failed) .store-design-thumbnail-loading {
+    animation: design-thumbnail-pulse 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes design-thumbnail-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}

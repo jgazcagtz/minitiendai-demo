@@ -1,0 +1,80 @@
+/* Landing theme tokens */
+
+body.landing-page {
+  --landing-muted: #334155;
+  --landing-muted-soft: #475569;
+  --landing-primary-text: #991b1b;
+  --landing-whatsapp: #0f766e;
+  --landing-whatsapp-bright: #34d399;
+  --landing-whatsapp-text: #0f766e;
+  --landing-telegram: #0369a1;
+  --landing-telegram-bright: #60a5fa;
+  --landing-telegram-text: #0369a1;
+}
+
+[data-theme="dark"] body.landing-page {
+  --landing-primary-text: #fca5a5;
+  --landing-whatsapp-text: #5eead4;
+  --landing-telegram-text: #93c5fd;
+}
+
+/* The landing consumes the shared brand tokens from css/tokens.css (primary
+   red, gradients, focus rings) instead of re-declaring a competing red: the
+   hero CTA and the dashboard now render the same brand color. Only genuinely
+   landing-specific neutrals and channel colors are mapped here. */
+:root:not([data-theme="dark"]) body.landing-page {
+  --ai-accent: #4f46e5;
+  --ai-accent-dark: #4c1d95;
+  --success-color: #047857;
+  --success-light: #059669;
+  --success-dark: #065f46;
+  --whatsapp-color: var(--landing-whatsapp);
+  --info-color: var(--landing-telegram);
+  --text-light: var(--landing-muted);
+  --text-secondary: var(--landing-muted-soft);
+  --text-muted: var(--landing-muted-soft);
+}
+
+:root[data-theme="dark"] body.landing-page {
+  --ai-accent: #818cf8;
+  --ai-accent-dark: #6366f1;
+  --success-color: #34d399;
+  --success-light: #6ee7b7;
+  --success-dark: #059669;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.landing-page {
+    --landing-primary-text: #fca5a5;
+    --ai-accent: #818cf8;
+    --ai-accent-dark: #6366f1;
+    --success-color: #34d399;
+    --success-light: #6ee7b7;
+    --success-dark: #059669;
+  }
+}
+
+.landing-info-updated {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary, #777);
+}
+
+.hero-proof-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.6rem auto 0;
+  font-size: 0.9rem;
+}
+
+.hero-proof-link i {
+  color: var(--primary-color, #c81e1e);
+}
+
+.hero-proof-link a {
+  color: var(--landing-primary-text, #991b1b);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

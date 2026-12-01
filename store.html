@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <script src="/js/theme-prepaint.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Mi Tienda">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#c81e1e">
+  <meta name="msapplication-TileColor" content="#c81e1e">
+  <!-- store-seo:start -->
+  <title>Mi tienda | MiniTiendAI</title>
+  <meta name="description" content="Tienda en línea creada con MiniTiendAI">
+  <meta name="robots" content="noindex, nofollow">
+  <!-- store-seo:end -->
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmMzEzMSIvPgo8c3ZnIHg9IjgiIHk9IjgiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+">
+  <link rel="apple-touch-icon"
+    href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiByeD0iMjAiIGZpbGw9IiNmZjMxMzEiLz4KPHN2ZyB4PSI0NSIgeT0iNDUiIHdpZHRoPSI5MCIgaGVpZ2h0PSI5MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <!-- Preload the Font Awesome subsets the storefront actually paints with:
+       the all.min.css file only names them, so without this the icon font
+       lands late and every FA glyph reflows (lab CLS ~0.13 on storefronts).
+       fa-solid-900 covers UI icons; fa-brands-400 covers WhatsApp/social. -->
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/webfonts/fa-solid-900.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/webfonts/fa-brands-400.woff2">
+  <script src="js/darkmode.js"></script>
+  <script src="js/font-loader.js"></script>
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <!-- Modern CSS Libraries -->
+  <link rel="stylesheet" href="css/components/buttons.css">
+  <link rel="stylesheet" href="css/components/forms.css">
+  <link rel="stylesheet" href="css/components/cards.css">
+  <link rel="stylesheet" href="css/store.css?v=6">
+  <link rel="stylesheet" href="css/store/layout.css">
+  <link rel="stylesheet" href="css/store/categories.css">
+  <link rel="stylesheet" href="css/store/search.css">
+  <link rel="stylesheet" href="css/store/products.css">
+  <link rel="stylesheet" href="css/store/design-presets.css">
+  <link rel="stylesheet" href="css/store/design-v2.css">
+  <link rel="stylesheet" href="css/store/buttons.css">
+  <link rel="stylesheet" href="css/store/modals.css">
+  <link rel="stylesheet" href="css/store/integrations.css">
+  <link rel="stylesheet" href="css/store/mobile.css">
+  <link rel="stylesheet" href="css/store/dark-mode.css">
+  <link rel="stylesheet" href="css/store/design-v3.css">
+  <script src="js/debug.js" defer></script>
+  <script src="js/error-handler.js" defer></script>
+  <script src="/js/sw-register.js" defer></script>
+  <script src="/js/gtag-init.js"></script>
+  <script defer src="/js/growth.js"></script>
+</head>
+
+<body class="store-pending">
+  <div class="store-shell-loader" id="store-shell-loader" role="status" aria-live="polite">
+    <span class="store-shell-loader__spinner" aria-hidden="true"></span>
+    <span data-store-i18n="loadingStore">Cargando tienda...</span>
+  </div>
+  <!-- Without JavaScript the storefront cannot render its catalog: replace the
+       infinite spinner with an honest message plus a contact channel instead
+       of a dead loading state. Store name/WhatsApp are per-store and require
+       JS, so the fallback points at the platform support contact. -->
+  <noscript>
+    <style>
+      #store-shell-loader {
+        display: none !important;
+      }
+    </style>
+    <div class="store-noscript-notice" role="alert"
+      style="max-width: 420px; margin: 48px auto; padding: 24px; text-align: center; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; color: #1e293b;">
+      <h2 style="margin: 0 0 8px; font-size: 1.1rem;">Esta tienda necesita JavaScript</h2>
+      <p style="margin: 0 0 12px; font-size: 0.95rem; color: #475569;">
+        Activa JavaScript en tu navegador para ver el cat&aacute;logo y ordenar.
+        (Enable JavaScript to view this store.)
+      </p>
+      <a href="https://wa.me/14242345402?text=Hola%2C%20quiero%20comprar%20en%20una%20tienda%20MiniTiendAI%20pero%20no%20puedo%20abrir%20su%20cat%C3%A1logo"
+        style="display: inline-block; padding: 10px 18px; background: #25d366; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600;">
+        Contactar por WhatsApp
+      </a>
+    </div>
+  </noscript>
+  <!-- Dark Mode Toggle -->
+  <button class="store-dark-mode-toggle" id="store-theme-toggle" title="Cambiar tema / Toggle theme" aria-label="Toggle dark mode">
+    <i class="fas fa-moon" id="store-theme-icon"></i>
+  </button>
+  <nav class="store-language-toggle" id="store-language-toggle" hidden aria-label="Selector de idioma" data-store-i18n-aria-label="languageSelector">
+    <button type="button" data-store-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-store-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-store-lang="pt" aria-pressed="false">PT</button>
+  </nav>
+
+  <div class="store-container">
+    <aside class="store-announcement hidden" id="announcement-section" data-store-section="announcement" aria-live="polite"></aside>
+
+    <!-- Store Header -->
+    <header class="store-header" data-store-section="hero">
+      <div class="store-info">
+        <img id="store-logo" class="store-logo hidden" alt="Logo de la tienda"
+          style="max-height: 100px; max-width: 100%; border-radius: 8px; margin-bottom: 10px; display: none;">
+        <h1 class="store-name" id="store-name">Cargando...</h1>
+        <p class="store-description" id="store-description"></p>
+        <div class="store-contact">
+          <a href="#" class="contact-link" id="whatsapp-link">
+            <i class="fab fa-whatsapp"></i>
+            <span data-store-i18n="whatsappOrder">Ordenar por WhatsApp</span>
+          </a>
+          <div class="store-address" id="store-address"></div>
+        </div>
+      </div>
+
+      <!-- Cart Icon -->
+      <button type="button" class="cart-icon" id="cart-icon"
+        aria-label="Abrir carrito de compras" data-store-i18n-aria-label="openCart">
+        <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+        <span class="cart-count" id="cart-count" aria-label="0 productos en el carrito">0</span>
+      </button>
+
+      <!-- Share Store Button -->
+      <button class="share-store-btn" id="share-store-btn"
+        aria-label="Compartir tienda" data-store-i18n-aria-label="shareStore">
+        <i class="fas fa-qrcode" aria-hidden="true"></i>
+      </button>
+    </header>
+
+    <section class="store-trust-section hidden" id="trust-section" data-store-section="trust" aria-label="Beneficios de la tienda">
+      <div class="store-trust-badges" id="store-trust-badges"></div>
+    </section>
+
+    <!-- Categories Navigation -->
+    <div class="categories-section" id="categories-section" data-store-section="categories" role="region" aria-label="Categorías de productos" data-store-i18n-aria-label="categoriesAria">
+    <nav class="categories-nav" id="categories-nav" role="tablist" aria-label="Categorías de productos" data-store-i18n-aria-label="categoriesAria">
+      <button class="category-btn active" data-category="all" role="tab" aria-selected="true"
+        aria-controls="products-panel" id="tab-all">
+        <i class="fas fa-th" aria-hidden="true"></i>
+        <span>Todos</span>
+      </button>
+      <!-- Categories will be loaded here -->
+    </nav>
+    </div>
+
+    <!-- Featured Products Section -->
+    <section class="featured-section hidden" id="featured-section" data-store-section="featured" aria-labelledby="featured-products-title">
+      <div class="section-header">
+        <h2 class="section-title" id="featured-products-title">
+          <svg class="store-svg-icon store-svg-icon--flame" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M13.7 2.2c.4 2.7-.5 4.5-1.7 6.1-.8-1-1.2-2.2-1.1-3.7-2.9 2.2-5 5.2-5 8.7 0 4.3 3.4 7.7 7.8 7.7s7.8-3.2 7.8-7.5c0-3.4-2.1-6.1-4.1-8.1-.2 2.1-.9 3.2-1.8 4.2.2-2.5-.4-5.1-1.9-7.4z" />
+          </svg>
+          Productos Destacados
+        </h2>
+        <a href="#products-grid" class="see-all-link">
+          Ver todos <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+      <div class="featured-carousel" id="featured-carousel">
+        <!-- Featured products will be loaded here -->
+      </div>
+    </section>
+
+    <section class="store-catalog-section" id="catalog-section" data-store-section="catalog">
+    <!-- Search Bar -->
+    <div class="store-search-container" id="search-container" role="search" aria-label="Buscar en el catálogo" data-store-i18n-aria-label="searchCatalog">
+      <div class="store-search-box">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input type="text" id="product-search" placeholder="Buscar productos..." autocomplete="off"
+          aria-label="Buscar en el catálogo" data-store-i18n-aria-label="searchCatalog">
+        <button type="button" class="search-clear hidden" id="search-clear" aria-label="Limpiar búsqueda" data-store-i18n-aria-label="clearSearch">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- View Toggle & Products Count -->
+    <div class="view-toggle-container" id="view-toggle-container" role="region" aria-label="Controles del catálogo" data-store-i18n-aria-label="catalogControls">
+      <p class="products-count" data-store-i18n="available" role="status" aria-live="polite" aria-atomic="true">
+        <strong id="products-total">0</strong> productos disponibles
+      </p>
+      <div class="catalog-controls">
+        <label for="product-sort" data-store-i18n="sort">Ordenar</label>
+        <select id="product-sort" aria-label="Ordenar productos" data-store-i18n-aria-label="sortProducts">
+          <option value="recommended" data-store-i18n="recommended">Recomendados</option>
+          <option value="newest" data-store-i18n="newest">Más recientes</option>
+          <option value="price-asc" data-store-i18n="priceLowHigh">Precio: menor a mayor</option>
+          <option value="price-desc" data-store-i18n="priceHighLow">Precio: mayor a menor</option>
+        </select>
+        <label class="stock-filter" data-store-i18n="inStockOnly"><input type="checkbox" id="in-stock-only"> Solo disponibles</label>
+      </div>
+      <div class="view-toggle" role="group" aria-label="Cambiar vista de productos" data-store-i18n-aria-label="changeProductView">
+        <button class="view-toggle-btn active" data-view="grid" aria-label="Vista de cuadrícula"
+          title="Vista de cuadrícula" data-store-i18n-aria-label="gridView" data-store-i18n-title="gridView">
+          <i class="fas fa-th-large"></i>
+        </button>
+        <button class="view-toggle-btn" data-view="list" aria-label="Vista de lista" title="Vista de lista" data-store-i18n-aria-label="listView" data-store-i18n-title="listView">
+          <i class="fas fa-list"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Products Section -->
+    <main class="products-section" aria-label="Lista de productos" data-store-i18n-aria-label="productList">
+      <div class="products-grid" id="products-grid" role="tabpanel" aria-labelledby="tab-all">
+        <!-- Skeleton Loading State -->
+        <div class="loading-state" id="loading-state">
+          <div class="product-card-skeleton">
+            <div class="skeleton-image skeleton"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-title skeleton"></div>
+              <div class="skeleton-category skeleton"></div>
+              <div class="skeleton-text skeleton"></div>
+              <div class="skeleton-text skeleton"></div>
+              <div class="skeleton-price skeleton"></div>
+              <div class="skeleton-button skeleton"></div>
+            </div>
+          </div>
+          <div class="product-card-skeleton">
+            <div class="skeleton-image skeleton"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-title skeleton"></div>
+              <div class="skeleton-category skeleton"></div>
+              <div class="skeleton-text skeleton"></div>
+              <div class="skeleton-text skeleton"></div>
+              <div class="skeleton-price skeleton"></div>
+              <div class="skeleton-button skeleton"></div>
+            </div>
+          </div>
+          <div class="product-card-skeleton">
+            <div class="skeleton-image skeleton"></div>
+            <div class="skeleton-content">
+              <div class="skeleton-title skeleton"></div>
+              <div class="skeleton-category skeleton"></div>
+              <div class="skeleton-text skeleton"></div>
+              <div class="skeleton-text skeleton"></div>
+              <div class="skeleton-price skeleton"></div>
+              <div class="skeleton-button skeleton"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="empty-state hidden" id="empty-state">
+        <i class="fas fa-box-open" aria-hidden="true"></i>
+        <h2 data-store-i18n="noProducts">No hay productos disponibles</h2>
+        <p data-store-i18n="noProductsStore">Esta tienda aún no tiene productos. Vuelve más tarde.</p>
+        <button type="button" class="btn btn-outline hidden" id="empty-state-reset" data-store-i18n="clearFilters">Limpiar búsqueda y filtros</button>
+      </div>
+    </main>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cart-title" inert>
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="cart-title" data-store-i18n="cart"><i class="fas fa-shopping-cart" aria-hidden="true"></i> Carrito de Compras</h2>
+          <button class="close-modal" id="close-cart" aria-label="Cerrar carrito" data-store-i18n-aria-label="closeCart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+          <!-- Cart items will be loaded here -->
+        </div>
+
+        <div class="cart-summary" id="cart-summary">
+          <div class="cart-total">
+            <span data-store-i18n="total">Total:</span>
+            <span class="total-amount" id="total-amount">$0.00</span>
+          </div>
+
+          <div class="cart-actions">
+            <button class="btn btn-accent" id="clear-cart" data-store-i18n="clearCart">
+              <i class="fas fa-trash"></i>
+              Vaciar Carrito
+            </button>
+            <button class="btn btn-primary" id="checkout-btn" data-store-i18n="checkout">
+              <i class="fas fa-credit-card"></i>
+              Proceder al Pago
+            </button>
+            <button class="btn cart-whatsapp-btn" id="cart-whatsapp-btn" data-store-i18n="orderViaWhatsapp" hidden>
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              Pedir por WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="payment-title" inert>
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="payment-title" data-store-i18n="paymentMethod"><i class="fas fa-credit-card" aria-hidden="true"></i> Método de Pago</h2>
+          <button class="close-modal" id="close-payment" aria-label="Cerrar modal de pago" data-store-i18n-aria-label="closePayment">&times;</button>
+        </div>
+
+        <div class="payment-methods">
+          <h3 data-store-i18n="selectOption">Selecciona una opción:</h3>
+
+          <div class="payment-option" data-method="paypal" tabindex="0" role="button"
+            aria-label="Pagar con PayPal" data-store-i18n-aria-label="payPaypal">
+            <div class="payment-option-icon payment-icon-paypal">
+              <i class="fab fa-paypal" aria-hidden="true"></i>
+            </div>
+            <div class="payment-option-info">
+              <h4>PayPal</h4>
+              <p data-store-i18n="payPaypalLink">Pagar mediante enlace PayPal.me</p>
+            </div>
+          </div>
+
+          <div class="payment-option" data-method="mercadolibre" tabindex="0" role="button"
+            aria-label="Pagar con Mercado Pago" data-store-i18n-aria-label="payMercado">
+            <div class="payment-option-icon payment-icon-mercadopago">
+              <i class="fas fa-handshake" aria-hidden="true"></i>
+            </div>
+            <div class="payment-option-info">
+              <h4>Mercado Pago</h4>
+              <p data-store-i18n="payMercadoCopy">Paga con tarjeta, efectivo o transferencia</p>
+            </div>
+          </div>
+
+          <div class="payment-option" data-method="whatsapp" tabindex="0" role="button" aria-label="Pagar vía WhatsApp" data-store-i18n-aria-label="payWhatsapp">
+            <div class="payment-option-icon payment-icon-whatsapp">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="payment-option-info">
+              <h4 data-store-i18n="whatsappCash">WhatsApp / Efectivo</h4>
+              <p data-store-i18n="whatsappCashCopy">Acordar pago, efectivo y entrega directa</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-summary">
+          <div class="payment-summary">
+            <h3 data-store-i18n="orderSummary">Resumen del Pedido</h3>
+
+            <!-- Coupon Code Input -->
+            <div class="coupon-input-section" id="coupon-input-section">
+              <label data-store-i18n="discountCoupon" class="coupon-label">
+                <i class="fas fa-ticket-alt"></i> Cupón de Descuento
+              </label>
+              <div class="coupon-input-row">
+                <input type="text" id="coupon-code-input" placeholder="Ingresa tu cupón" data-store-i18n-placeholder="couponPlaceholder"
+                  maxlength="30" autocomplete="off">
+                <button type="button" class="btn btn-primary btn-small" id="apply-coupon-btn" data-action="applyCouponCode" data-store-i18n="apply">
+                  Aplicar
+                </button>
+              </div>
+              <div id="coupon-message"></div>
+              <div id="coupon-applied-info">
+                <div class="coupon-applied-row">
+                  <span id="coupon-applied-text"></span>
+                  <button type="button" data-action="removeCouponCode" class="coupon-remove-btn" data-store-i18n="couponRemove">
+                    <i class="fas fa-times"></i> Quitar
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div id="order-items" class="order-items-list"></div>
+
+            <!-- Discount Line (shown when coupon applied) -->
+            <div id="coupon-discount-line" style="display: none;">
+              <div class="coupon-discount-row">
+                <span><i class="fas fa-tag"></i> <span data-store-i18n="discount">Descuento</span> (<span id="discount-label"></span>)</span>
+                <span id="discount-amount">-$0.00</span>
+              </div>
+            </div>
+
+            <div class="order-total">
+              <span data-store-i18n="totalPayable">Total a Pagar:</span>
+              <span class="order-total-amount" id="order-total-amount">$0.00</span>
+            </div>
+          </div>
+
+          <div class="payment-actions">
+            <button class="btn btn-outline" id="back-to-cart" data-store-i18n="backContact">
+              <i class="fas fa-arrow-left"></i>
+              Volver a mis datos
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Customer Info Modal - Step 1 of Checkout -->
+    <div id="customer-info-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+      aria-labelledby="customer-info-title" inert>
+      <div class="modal-content customer-info-content">
+        <div class="modal-header">
+          <h2 id="customer-info-title" data-store-i18n="contactInfo"><i class="fas fa-user" aria-hidden="true"></i> Información de Contacto</h2>
+          <button class="close-modal" id="close-customer-info" aria-label="Cerrar modal" data-store-i18n-aria-label="closeDialog">&times;</button>
+        </div>
+
+        <div class="customer-form-section">
+          <form id="customer-info-form" novalidate>
+          <div class="checkout-scroll-body">
+          <div class="checkout-progress">
+            <div class="progress-step active">
+              <span class="step-number">1</span>
+              <span class="step-label" data-store-i18n="dataStep">Datos</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+              <span class="step-number">2</span>
+              <span class="step-label" data-store-i18n="payment">Pago</span>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+              <span class="step-number">3</span>
+              <span class="step-label" data-store-i18n="confirm">Confirmar</span>
+            </div>
+          </div>
+
+            <div id="checkout-validation-summary" class="checkout-validation-summary" role="alert" tabindex="-1" hidden></div>
+            <div class="form-group">
+              <label for="customer-name" data-store-i18n="yourName">
+                <i class="fas fa-user"></i>
+                Tu Nombre *
+              </label>
+              <input type="text" id="customer-name" name="customerName" placeholder="Ej: María García" data-store-i18n-placeholder="namePlaceholder" required
+                autocomplete="name" aria-describedby="customer-name-hint customer-name-error">
+              <span class="input-hint" id="customer-name-hint" data-store-i18n="nameHint">Para identificar tu pedido</span>
+              <span class="checkout-field-error" id="customer-name-error" hidden></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-phone" data-store-i18n="phone">
+                <i class="fas fa-phone"></i>
+                Número de WhatsApp *
+              </label>
+              <input type="tel" id="customer-phone" name="customerPhone" placeholder="Ej: 55 1234 5678" data-store-i18n-placeholder="phonePlaceholder" required
+                autocomplete="tel" inputmode="tel" aria-describedby="customer-phone-hint customer-phone-error">
+              <span class="input-hint" id="customer-phone-hint" data-store-i18n="phoneHint">Te contactaremos por aquí para tu pedido</span>
+              <span class="checkout-field-error" id="customer-phone-error" hidden></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-email" data-store-i18n="emailOptional">
+                <i class="fas fa-envelope"></i>
+                Correo Electrónico (opcional)
+              </label>
+              <input type="email" id="customer-email" name="customerEmail" placeholder="Ej: tu@email.com" data-store-i18n-placeholder="emailPlaceholder"
+                autocomplete="email" aria-describedby="customer-email-hint customer-email-error">
+              <span class="input-hint" id="customer-email-hint" data-store-i18n="emailHint">Para recibir confirmación de tu pedido</span>
+              <span class="checkout-field-error" id="customer-email-error" hidden></span>
+              <label class="checkout-consent-row" id="marketing-consent-row" hidden style="align-items:flex-start; gap:8px; margin-top:6px; font-size:0.8rem; color:var(--text-secondary, #888); cursor:pointer;">
+                <input type="checkbox" id="marketing-consent" style="margin-top:2px;">
+                <span data-store-i18n="marketingConsent">Quiero recibir noticias y promociones de esta tienda por email (opcional).</span>
+              </label>
+            </div>
+
+            <div class="form-group delivery-options" id="delivery-options-group">
+              <label data-store-i18n="deliveryType">
+                <i class="fas fa-truck"></i>
+                Tipo de Entrega *
+              </label>
+              <div class="delivery-type-selector" id="delivery-type-selector">
+                <!-- Options are populated dynamically by cart-checkout.js based on store shipping config -->
+                <label class="delivery-option">
+                  <input type="radio" name="delivery-type" value="pickup" id="delivery-type-pickup" checked>
+                  <div class="delivery-option-content">
+                    <i class="fas fa-store"></i>
+                    <span data-store-i18n="pickup">Recoger en Local</span>
+                  </div>
+                </label>
+                <label class="delivery-option">
+                  <input type="radio" name="delivery-type" value="delivery" id="delivery-type-delivery">
+                  <div class="delivery-option-content">
+                    <i class="fas fa-motorcycle"></i>
+                    <span data-store-i18n="delivery">Entrega a Domicilio</span>
+                  </div>
+                </label>
+              </div>
+              <!-- Shipping cost display -->
+              <div id="shipping-cost-display" class="checkout-notice" style="display: none;">
+              </div>
+              <!-- Pickup address display -->
+              <div id="pickup-address-display" class="checkout-notice checkout-notice--muted" style="display: none;">
+                <i class="fas fa-map-marker-alt"></i> <span id="pickup-address-text"></span>
+              </div>
+            </div>
+
+            <div class="form-group" id="address-group" style="display: none;">
+              <label for="customer-address" data-store-i18n="deliveryAddress">
+                <i class="fas fa-map-marker-alt"></i>
+                Direccion de Entrega *
+              </label>
+              <textarea id="customer-address" name="customerAddress"
+                placeholder="Calle, número, colonia, ciudad, código postal..." data-store-i18n-placeholder="addressPlaceholder" rows="2"
+                aria-describedby="customer-address-hint customer-address-error"></textarea>
+              <span class="input-hint" id="customer-address-hint" data-store-i18n="addressHint">Incluye referencias para facilitar la entrega</span>
+              <span class="checkout-field-error" id="customer-address-error" hidden></span>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-notes" data-store-i18n="notesOptional">
+                <i class="fas fa-sticky-note"></i>
+                Notas adicionales (opcional)
+              </label>
+              <textarea id="customer-notes" name="customerNotes" placeholder="Instrucciones especiales, alergias, etc." data-store-i18n-placeholder="notesPlaceholder"
+                rows="2"></textarea>
+            </div>
+
+            <label class="checkout-remember-option" style="display:flex; align-items:flex-start; gap:10px; margin:12px 0 16px; padding:12px; border:1px solid var(--border-color, #e2e8f0); border-radius:10px; background:var(--bg-surface, #fff);">
+              <input type="checkbox" id="remember-customer-info" name="rememberCustomerInfo" style="margin-top:3px;">
+              <span data-store-i18n="rememberCustomerInfo" style="font-size:0.9rem; color:var(--text-secondary, #555);">
+                Recordar mis datos en este dispositivo para esta tienda.
+              </span>
+            </label>
+
+            <div class="order-preview">
+              <h3 data-store-i18n="yourOrder"><i class="fas fa-shopping-bag"></i> Tu Pedido</h3>
+              <div id="customer-order-preview"></div>
+              <div id="shipping-line-preview" style="display: none;">
+                <div class="shipping-line-row">
+                  <span><i class="fas fa-truck"></i> <span id="shipping-line-label" data-store-i18n="shipping">Envío</span></span>
+                  <span id="shipping-line-amount">$0.00</span>
+                </div>
+              </div>
+              <div class="order-preview-total">
+                <span data-store-i18n="total">Total:</span>
+                <span id="customer-order-total">$0.00</span>
+              </div>
+            </div>
+
+          </div>
+            <div class="form-actions checkout-footer">
+              <button type="button" class="btn btn-outline" id="back-to-cart-from-info" data-store-i18n="backCart">
+                <i class="fas fa-arrow-left"></i>
+                Volver al Carrito
+              </button>
+              <button type="submit" class="btn btn-primary" id="continue-to-payment" data-store-i18n="continuePayment">
+                <i class="fas fa-arrow-right"></i>
+                Continuar al Pago
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Confirmation Modal - Step 3 of Checkout -->
+    <div id="order-confirm-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+      aria-labelledby="order-confirm-title" inert>
+      <div class="modal-content order-confirm-content">
+        <div class="modal-header success-header">
+          <h2 id="order-confirm-title" data-store-i18n="confirmOrder"><i class="fas fa-check-circle" aria-hidden="true"></i> Confirmar Pedido</h2>
+          <button class="close-modal" id="close-order-confirm" aria-label="Cerrar modal" data-store-i18n-aria-label="closeDialog">&times;</button>
+        </div>
+
+        <div class="order-confirm-section">
+          <div class="checkout-scroll-body" tabindex="0" role="region" aria-labelledby="order-confirm-title">
+          <div class="checkout-progress">
+            <div class="progress-step completed">
+              <span class="step-number"><i class="fas fa-check"></i></span>
+              <span class="step-label" data-store-i18n="dataStep">Datos</span>
+            </div>
+            <div class="progress-line active"></div>
+            <div class="progress-step completed">
+              <span class="step-number"><i class="fas fa-check"></i></span>
+              <span class="step-label" data-store-i18n="payment">Pago</span>
+            </div>
+            <div class="progress-line active"></div>
+            <div class="progress-step active">
+              <span class="step-number">3</span>
+              <span class="step-label" data-store-i18n="confirm">Confirmar</span>
+            </div>
+          </div>
+
+          <div class="confirm-summary">
+            <div class="confirm-section">
+              <h3 data-store-i18n="customerDetails"><i class="fas fa-user"></i> Tus Datos</h3>
+              <p id="confirm-customer-name"></p>
+              <p id="confirm-customer-phone"></p>
+              <p id="confirm-customer-email" style="display: none;"></p>
+              <p id="confirm-delivery-type"></p>
+              <p id="confirm-customer-address" style="display: none;"></p>
+              <p id="confirm-customer-notes" class="notes-text"></p>
+            </div>
+
+            <div class="confirm-section">
+              <h3 data-store-i18n="yourOrder"><i class="fas fa-shopping-bag"></i> Tu Pedido</h3>
+              <div id="confirm-order-items"></div>
+              <div id="confirm-coupon-line" class="confirm-coupon-line" style="display: none;">
+                <div class="confirm-line-row">
+                  <span><i class="fas fa-tag"></i> <span data-store-i18n="couponLabel">Cupón:</span> <strong id="confirm-coupon-code"></strong></span>
+                  <span id="confirm-discount-amount">-$0.00</span>
+                </div>
+              </div>
+              <div id="confirm-shipping-line" class="confirm-shipping-line" style="display: none;">
+                <div class="confirm-line-row">
+                  <span><i class="fas fa-truck"></i> <span data-store-i18n="shipping">Envío</span></span>
+                  <span id="confirm-shipping-amount">$0.00</span>
+                </div>
+              </div>
+              <div class="confirm-total">
+                <span data-store-i18n="totalPayable">Total a Pagar:</span>
+                <span id="confirm-order-total">$0.00</span>
+              </div>
+            </div>
+
+            <div class="confirm-section">
+              <h3 data-store-i18n="paymentMethod"><i class="fas fa-credit-card"></i> Método de Pago</h3>
+              <p id="confirm-payment-method"></p>
+            </div>
+
+            <div id="whatsapp-confirm-section" class="whatsapp-confirm hidden">
+              <div class="whatsapp-confirm-icon">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <div class="whatsapp-confirm-info">
+                <h4 data-store-i18n="confirmWhatsappTitle">¿Confirmar por WhatsApp?</h4>
+                <p data-store-i18n="confirmWhatsappCopy">Te enviaremos a WhatsApp para confirmar tu pedido con el negocio</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="checkout-action-status" class="confirm-section checkout-action-status" role="status" aria-live="polite" tabindex="-1" hidden>
+            <h3 id="checkout-action-title"></h3>
+            <p id="checkout-action-message"></p>
+            <button type="button" class="btn btn-outline" id="checkout-new-order" hidden data-action="startNewOrderAfterVerification"></button>
+          </div>
+
+          </div>
+          <div class="form-actions checkout-footer">
+            <button type="button" class="btn btn-outline" id="back-to-payment" data-store-i18n="changePayment">
+              <i class="fas fa-arrow-left"></i>
+              Cambiar Método
+            </button>
+            <button type="button" class="btn btn-primary btn-confirm" id="confirm-order-btn" data-store-i18n="confirmOrder">
+              <i class="fas fa-check"></i>
+              Confirmar Pedido
+            </button>
+            <button type="button" class="btn btn-outline" id="continue-whatsapp-unregistered" data-store-i18n="continueUnregistered" hidden>
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              Continuar sin registro
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Store QR Modal -->
+    <div id="store-qr-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="store-qr-title" inert>
+      <div class="modal-content store-qr-modal-content">
+        <div class="modal-header">
+          <h2 id="store-qr-title" data-store-i18n="shareStore"><i class="fas fa-qrcode"></i> Compartir Tienda</h2>
+          <button class="close-modal" data-action="closeStoreQRModal" aria-label="Cerrar código QR" data-store-i18n-aria-label="closeQr">&times;</button>
+        </div>
+        <div class="modal-body store-qr-body">
+          <div id="store-qr-display" class="store-qr-display"></div>
+          <div class="store-qr-info">
+            <h3 id="store-qr-name">Tienda</h3>
+            <p class="store-qr-hint" data-store-i18n="scanToVisit"><i class="fas fa-mobile-alt"></i> Escanea para visitar</p>
+          </div>
+        </div>
+        <div class="modal-footer store-qr-footer">
+          <button class="btn btn-accent" data-action="downloadStoreQR" data-store-i18n="download">
+            <i class="fas fa-download"></i>
+            Descargar
+          </button>
+          <button class="btn btn-primary" data-action="shareStoreLink" data-store-i18n="share">
+            <i class="fas fa-share-alt"></i>
+            Compartir
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Product Detail Bottom Sheet -->
+    <div class="product-detail-sheet" id="product-detail-sheet" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="sheet-name" inert data-action="closeProductSheet">
+      <div class="sheet-content" data-action="__stopPropagation">
+        <div class="sheet-drag-handle" aria-hidden="true"><span></span></div>
+        <button class="sheet-close-btn" data-action="closeProductSheet" aria-label="Cerrar producto" data-store-i18n-aria-label="closeProduct">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="sheet-scroll-body" tabindex="0" role="region" aria-labelledby="sheet-name">
+        <div id="sheet-image-container">
+          <!-- Image or placeholder injected by JS -->
+        </div>
+        <div class="sheet-body">
+          <div class="sheet-category" id="sheet-category"></div>
+          <h2 class="sheet-name" id="sheet-name"></h2>
+          <p class="sheet-description" id="sheet-description"></p>
+          <div class="sheet-price" id="sheet-price"></div>
+          <div class="sheet-stock" id="sheet-stock" hidden></div>
+        </div>
+        </div>
+        <div class="sheet-purchase-actions">
+          <div class="sheet-quantity">
+            <button type="button" data-quantity-change="decrease" data-action="updateSheetQty" data-arg1="-1" aria-label="Disminuir cantidad" data-store-i18n-aria-label="decreaseQuantity"><i class="fas fa-minus" aria-hidden="true"></i></button>
+            <span class="qty-value" id="sheet-qty" role="status" aria-live="polite" aria-atomic="true">1</span>
+            <button type="button" data-quantity-change="increase" data-action="updateSheetQty" data-arg1="1" aria-label="Aumentar cantidad" data-store-i18n-aria-label="increaseQuantity"><i class="fas fa-plus" aria-hidden="true"></i></button>
+          </div>
+          <button type="button" class="sheet-add-btn" id="sheet-add-btn" data-action="addFromSheet">
+            <i class="fas fa-shopping-cart"></i>
+            <span data-store-i18n="addToCart">Agregar al carrito</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky Bottom Cart Bar -->
+    <button type="button" class="sticky-cart-bar" id="sticky-cart-bar" data-action="openCartFromBar">
+      <span class="cart-bar-info">
+        <i class="fas fa-shopping-cart"></i>
+        <span data-store-i18n="viewCart">Ver carrito</span>
+        <span class="cart-bar-count" id="cart-bar-count">0</span>
+      </span>
+      <span class="cart-bar-total">
+        <span id="cart-bar-total">$0.00</span>
+        <i class="fas fa-chevron-right"></i>
+      </span>
+    </button>
+
+    <!-- Mobile Bottom Navigation - App Style -->
+    <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Navegación móvil" data-store-i18n-aria-label="mobileNavigation">
+      <a href="#" class="mobile-nav-item active" data-nav="home" aria-label="Inicio" data-store-i18n-aria-label="home">
+        <i class="fas fa-home"></i>
+        <span data-store-i18n="home">Inicio</span>
+      </a>
+      <a href="#categories-nav" class="mobile-nav-item" data-nav="categories" aria-label="Categorías" data-store-i18n-aria-label="categories">
+        <i class="fas fa-tags"></i>
+        <span data-store-i18n="categoriesNav">Explorar</span>
+      </a>
+      <a href="#" class="mobile-nav-item" data-nav="search" aria-label="Buscar" data-store-i18n-aria-label="searchNav">
+        <i class="fas fa-search"></i>
+        <span data-store-i18n="searchNav">Buscar</span>
+      </a>
+      <a href="#" class="mobile-nav-item" data-nav="cart" id="mobile-cart-nav" aria-label="Carrito" data-store-i18n-aria-label="cart">
+        <i class="fas fa-shopping-bag"></i>
+        <span data-store-i18n="cart">Carrito</span>
+        <span class="nav-cart-badge hidden" id="mobile-cart-badge">0</span>
+      </a>
+      <button type="button" class="mobile-nav-item" data-nav="chat" id="mobile-chat-nav" aria-label="Ayuda" data-store-i18n-aria-label="chatNav">
+        <i class="fas fa-comment-dots"></i>
+        <span data-store-i18n="chatNav">Ayuda</span>
+      </button>
+      <a href="#" class="mobile-nav-item" data-nav="contact" id="mobile-whatsapp-nav" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span data-store-i18n="contact">Contacto</span>
+      </a>
+    </nav>
+
+    <section class="store-testimonials-section hidden" id="testimonials-section" data-store-section="testimonials" aria-labelledby="testimonials-title">
+      <div class="section-header">
+        <h2 class="section-title" id="testimonials-title" data-store-i18n="testimonials">Opiniones de clientes</h2>
+      </div>
+      <div class="store-testimonials-grid" id="store-testimonials-grid"></div>
+    </section>
+
+    <section id="saved-payment-attempt" class="payment-return-notice" hidden aria-labelledby="saved-payment-title">
+      <h3 id="saved-payment-title"></h3>
+      <p id="saved-payment-description"></p>
+      <p id="saved-payment-result" role="status" aria-live="polite"></p>
+      <button type="button" class="btn btn-primary" id="resume-payment-attempt" data-action="resumePaymentAttempt"></button>
+      <button type="button" class="btn btn-outline" id="saved-payment-track" hidden></button>
+      <button type="button" class="btn btn-outline" id="saved-payment-new-order" hidden></button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="store-footer" data-store-section="footer">
+      <p data-store-i18n="poweredBy" id="store-footer-branding">Creado con <a href="https://minitiendai.com/?utm_source=store_footer&utm_medium=customer_store&utm_campaign=creator" target="_blank"
+          rel="noopener noreferrer"><strong>MiniTiendAI™</strong></a></p>
+      <a href="#" class="track-order-footer-link" id="track-order-footer-link"
+        data-action="toggleOrderTracking" data-prevent="1"
+        style="display:inline-flex; align-items:center; justify-content:center; min-height:var(--control-min-size); padding:0 var(--space-2); margin-top:8px; font-size:0.85rem; color:var(--text-secondary, #888); text-decoration:underline; cursor:pointer;">
+        <i class="fas fa-truck"></i> <span data-store-i18n="trackMyOrder">Rastrear mi pedido</span>
+      </a>
+    </footer>
+
+    <!-- Order Tracking Section (hidden by default) -->
+    <section id="order-tracking-section" class="hidden">
+      <h3 class="tracking-title">
+        <i class="fas fa-search"></i> <span data-store-i18n="trackOrder">Rastrear Pedido</span>
+      </h3>
+      <button type="button" class="btn btn-outline hidden" id="track-last-order-btn"
+        data-action="fillLastOrderTracking">
+        <i class="fas fa-history"></i> <span data-store-i18n="trackLastOrder">Rastrear mi ultimo pedido</span>
+      </button>
+      <form id="order-tracking-form" data-action="trackOrder" data-prevent="1" autocomplete="off">
+        <div class="tracking-field">
+          <label for="track-order-number" data-store-i18n="orderNumber">
+            Número de Pedido
+          </label>
+          <input type="text" id="track-order-number" placeholder="Ej: PED-20260509-143022-a1b2c3" data-store-i18n-placeholder="orderNumberPlaceholder" required>
+        </div>
+        <div class="tracking-field">
+          <label for="track-order-email" id="track-order-email-label">
+            Correo del Pedido
+          </label>
+          <input type="email" id="track-order-email" placeholder="Ej: tu@email.com" autocapitalize="none" spellcheck="false">
+        </div>
+        <div class="tracking-field tracking-field--last">
+          <label for="track-order-phone" id="track-order-phone-label">
+            Teléfono del Pedido
+          </label>
+          <input type="tel" id="track-order-phone" placeholder="Ej: 55 1234 5678" required autocapitalize="none" spellcheck="false">
+          <p id="track-order-contact-hint">
+            Usa el mismo teléfono que registraste al comprar; si diste correo, también debe coincidir.
+          </p>
+        </div>
+        <button type="submit" class="btn btn-primary" id="track-order-btn">
+          <i class="fas fa-search"></i> <span data-store-i18n="trackOrder">Rastrear Pedido</span>
+        </button>
+      </form>
+
+      <!-- Tracking Results -->
+      <div id="order-tracking-results" class="hidden" role="region" aria-live="polite"></div>
+    </section>
+
+  </div>
+
+  <!-- PayPal SDK removed — platform is 100% free -->
+
+  <!-- Custom Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js" crossorigin="anonymous"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/data-actions.js"></script>
+  <script src="js/store-media.js"></script>
+  <script src="js/social-links.js"></script>
+  <script src="js/store-i18n.js"></script>
+  <script src="js/store-capabilities.js"></script>
+  <script src="js/state-machines.js"></script>
+  <script src="js/merchant-schema.js"></script>
+<script src="js/store-format.js"></script>
+  <script src="js/store.js?v=5"></script>
+  <script src="js/store-design-registry.js"></script>
+  <script src="js/store-theme.js"></script>
+  <script src="js/store-render.js"></script>
+  <script src="js/store-design-preview.js"></script>
+  <script src="js/store-enhancements.js"></script>
+  <script src="js/toast.js" defer></script>
+  <script src="js/store-lazy-features.js" defer></script>
+  <script src="js/store-payment-resume.js" defer></script>
+  <script src="/js/store-init.js"></script>
+
+  <!-- Order Tracking (externalized for the strict CSP — audit B5) -->
+  <script src="/js/store-tracking.js"></script>
+</body>
+
+</html>

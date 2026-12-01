@@ -1,0 +1,335 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "crons": [
+    {
+      "path": "/api/payments/reconcile",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/crons/engagement",
+      "schedule": "0 14 * * *"
+    }
+  ],
+  "functions": {
+    "api/payments/*.js": {
+      "maxDuration": 60
+    },
+    "api/crons/*.js": {
+      "maxDuration": 60
+    },
+    "api/ai-wizard.js": {
+      "maxDuration": 60
+    },
+    "api/generate-store.js": {
+      "maxDuration": 60
+    },
+    "api/stores/create.js": {
+      "maxDuration": 30
+    },
+    "api/stores/publish.js": {
+      "maxDuration": 30
+    },
+    "api/stores/report.js": {
+      "maxDuration": 30
+    },
+    "api/orders/mutate.js": {
+      "maxDuration": 30
+    },
+    "api/domains/connect.js": {
+      "maxDuration": 60
+    },
+    "api/domains/status.js": {
+      "maxDuration": 60
+    },
+    "api/create-order.js": {
+      "maxDuration": 60
+    },
+    "api/stores/lifecycle.js": {
+      "maxDuration": 60
+    },
+    "api/account/export.js": {
+      "maxDuration": 30
+    },
+    "api/admin/stats.js": {
+      "maxDuration": 15
+    },
+    "api/stores/translate.js": {
+      "maxDuration": 60
+    },
+    "api/ai-products.js": {
+      "maxDuration": 30
+    },
+    "api/ai-seo.js": {
+      "maxDuration": 30
+    },
+    "api/chatbot.js": {
+      "maxDuration": 15
+    },
+    "api/assistant-draft.js": {
+      "maxDuration": 30
+    },
+    "api/notify.js": {
+      "maxDuration": 30
+    },
+    "api/push/subscribe.js": {
+      "maxDuration": 10
+    },
+    "api/push/unsubscribe.js": {
+      "maxDuration": 10
+    },
+    "api/telegram-notify.js": {
+      "maxDuration": 10
+    },
+    "api/ai-marketing.js": {
+      "maxDuration": 30
+    },
+    "api/dashboard-assistant.js": {
+      "maxDuration": 30,
+      "includeFiles": "content/help/**"
+    },
+    "api/sitemap.js": {
+      "maxDuration": 10
+    },
+    "api/sitemap-stores.js": {
+      "maxDuration": 10
+    },
+    "api/store-directory.js": {
+      "maxDuration": 10
+    },
+    "api/robots.js": {
+      "maxDuration": 5
+    },
+    "api/track-order.js": {
+      "maxDuration": 10
+    },
+    "api/agent-link.js": {
+      "maxDuration": 10
+    },
+    "api/premium/checkout.js": {
+      "maxDuration": 15
+    },
+    "api/premium/webhook.js": {
+      "maxDuration": 15
+    },
+    "api/twilio-verify.js": {
+      "maxDuration": 30
+    },
+    "api/marketing/unsubscribe.js": {
+      "maxDuration": 10
+    },
+    "api/stores/insights.js": {
+      "maxDuration": 15
+    },
+    "api/stores/seo-post.js": {
+      "maxDuration": 30
+    },
+    "api/ai-coupon.js": {
+      "maxDuration": 30
+    },
+    "api/ai-review-reply.js": {
+      "maxDuration": 30
+    },
+    "api/marketing-campaign.js": {
+      "maxDuration": 60
+    },
+    "api/telegram-webhook.js": {
+      "maxDuration": 45
+    },
+    "api/twilio-webhook.js": {
+      "maxDuration": 45
+    }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.minitiendai.com"
+        }
+      ],
+      "destination": "https://minitiendai.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "app.minitiendai.com"
+        }
+      ],
+      "destination": "https://minitiendai.com/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/pt",
+      "destination": "/pt/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/robots.txt",
+      "destination": "/api/robots"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    },
+    {
+      "source": "/sitemap-stores.xml",
+      "destination": "/api/sitemap-stores"
+    },
+    {
+      "source": "/tiendas",
+      "destination": "/api/store-directory"
+    },
+    {
+      "source": "/__/auth/:path*",
+      "destination": "https://minitiendai.firebaseapp.com/__/auth/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        }
+      ]
+    },
+    {
+      "source": "/assets/build/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/assets/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(self), payment=(self)"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "0"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://*.firebaseio.com https://*.googleapis.com https://www.gstatic.com https://www.googletagmanager.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.googleapis.com https://*.firebasestorage.app https://www.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://*.firebaseapp.com https://apis.google.com https://accounts.google.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'; report-uri /api/csp-report"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        }
+      ]
+    },
+    {
+      "source": "/dashboard.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://*.firebaseio.com https://*.googleapis.com https://www.gstatic.com https://www.googletagmanager.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.googleapis.com https://*.firebasestorage.app https://www.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://*.firebaseapp.com https://apis.google.com https://accounts.google.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'; report-uri /api/csp-report"
+        }
+      ]
+    },
+    {
+      "source": "/admin-dashboard.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://*.firebaseio.com https://*.googleapis.com https://www.gstatic.com https://www.googletagmanager.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.firebaseio.com wss://*.firebaseio.com https://*.googleapis.com https://*.firebasestorage.app https://www.google-analytics.com https://www.googletagmanager.com; frame-src 'self' https://*.firebaseapp.com https://apis.google.com https://accounts.google.com; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'; report-uri /api/csp-report"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "minitiendai.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
+      ]
+    }
+  ]
+}

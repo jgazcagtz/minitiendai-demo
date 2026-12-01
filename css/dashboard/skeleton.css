@@ -1,0 +1,175 @@
+/* Dashboard — Skeleton Loading States */
+
+/* =========================================
+   Skeleton Cards
+   Placeholder cards shown while Firestore
+   data loads. Uses skeletonShimmer keyframe
+   from animations.css.
+   ========================================= */
+
+.skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-6);
+}
+
+.skeleton-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Shimmer overlay applied to child elements */
+.skeleton-shimmer {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-muted);
+}
+
+.skeleton-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.5s ease-in-out infinite;
+}
+
+/* Image placeholder (matches .product-image height) */
+.skeleton-image {
+  height: 200px;
+  background: var(--bg-muted);
+}
+
+/* Text line placeholder */
+.skeleton-line {
+  height: 12px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-muted);
+}
+
+.skeleton-line--tag {
+  width: 30%;
+  height: 10px;
+  margin-bottom: var(--space-2);
+}
+
+.skeleton-line--title {
+  width: 75%;
+  height: 16px;
+  margin-bottom: var(--space-2);
+}
+
+.skeleton-line--desc {
+  width: 90%;
+  margin-bottom: var(--space-2);
+}
+
+.skeleton-line--desc-short {
+  width: 60%;
+  margin-bottom: var(--space-4);
+}
+
+.skeleton-line--price {
+  width: 35%;
+  height: 18px;
+}
+
+/* Body area inside a skeleton card */
+.skeleton-body {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  flex: 1;
+}
+
+/* Footer area (matches .product-actions) */
+.skeleton-footer {
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.skeleton-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-muted);
+}
+
+/* =========================================
+   Category skeleton variant (no image)
+   ========================================= */
+.skeleton-card--category {
+  padding: var(--space-6);
+}
+
+.skeleton-card--category .skeleton-line--title {
+  height: 18px;
+  width: 55%;
+  margin-bottom: var(--space-3);
+}
+
+.skeleton-card--category .skeleton-line--desc {
+  margin-bottom: var(--space-3);
+}
+
+.skeleton-card--category .skeleton-footer {
+  padding: 0;
+  border-top: none;
+  margin-top: var(--space-4);
+}
+
+/* =========================================
+   Order skeleton variant (row-like)
+   ========================================= */
+.skeleton-card--order {
+  flex-direction: row;
+  align-items: center;
+  padding: var(--space-5) var(--space-6);
+  gap: var(--space-4);
+}
+
+.skeleton-card--order .skeleton-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-full);
+  background: var(--bg-muted);
+  flex-shrink: 0;
+}
+
+.skeleton-card--order .skeleton-body {
+  padding: 0;
+  gap: var(--space-2);
+}
+
+.skeleton-card--order .skeleton-line--title {
+  width: 45%;
+  height: 14px;
+}
+
+.skeleton-card--order .skeleton-line--desc {
+  width: 70%;
+  height: 12px;
+}
+
+/* =========================================
+   Reduced motion
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer::after {
+    animation: none;
+  }
+}

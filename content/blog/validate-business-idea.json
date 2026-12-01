@@ -1,0 +1,449 @@
+{
+  "id": "validate-business-idea",
+  "publishedAt": "2026-08-26",
+  "updatedAt": "2026-09-05",
+  "category": "entrepreneurship",
+  "translations": {
+    "es": {
+      "slug": "validar-idea-negocio-antes-de-abrir-tienda",
+      "title": "Cómo validar una idea de negocio antes de abrir tu tienda",
+      "description": "Guía práctica para comprobar si una idea resuelve un problema real, definir una oferta pequeña y aprender antes de invertir de más.",
+      "summary": "Validar no significa adivinar si tu negocio será un éxito. Significa reunir evidencia suficiente para decidir qué vender, a quién y con qué propuesta.",
+      "cta": "Crear mi primera tienda",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-es.png",
+            "alt": "Catálogo de la demostración de abarrotes de MiniTiendAI con productos, precios y existencias de ejemplo.",
+            "caption": "Captura real de la interfaz de demostración de abarrotes de MiniTiendAI, utilizada como ilustración. Los precios y las existencias son datos de ejemplo; no representan resultados de un comercio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Prueba tu propuesta con una base editable",
+          "paragraphs": [
+            "Usa StoreCraft AI para convertir una idea concreta en una base de catálogo. Por ejemplo, describe un negocio de regalos preparados por encargo y especifica qué artículos puedes producir de verdad. Revisa el contenido y elimina cualquier producto, testimonio o promesa que no puedas respaldar. Mientras investigas, conserva la tienda como borrador; publícala solo cuando precios, plazos y condiciones estén listos. Una base generada no valida la demanda. La evidencia viene de conversaciones, solicitudes reales y pedidos que puedas cumplir con los costos calculados."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-storecraft-ai",
+              "label": "Ver los pasos en el centro de ayuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=es",
+              "label": "Probar la demostración"
+            }
+          ]
+        },
+        {
+          "heading": "Empieza por el problema, no por el logotipo",
+          "paragraphs": [
+            "Una idea se vuelve más fácil de evaluar cuando puedes explicar qué situación mejora y para quién. “Quiero vender postres” describe una actividad; “quiero ayudar a oficinas pequeñas a resolver el pastel de cumpleaños con entrega puntual y porciones individuales” describe un problema, un cliente y un contexto. Esa precisión te permite buscar personas reales, hacer preguntas útiles y diseñar una oferta que no dependa solo de tus gustos.",
+            "Escribe una frase sencilla: “Ayudo a [tipo de cliente] a [resultado] cuando [situación] mediante [oferta]”. No tiene que ser definitiva. Su función es darte un punto de partida que puedas corregir. Si la frase incluye “todo el mundo”, reduce el grupo. Al inicio conviene entender muy bien a un segmento pequeño antes de intentar comunicarte con públicos que compran por razones distintas."
+          ],
+          "bullets": [
+            "Cliente específico y fácil de encontrar",
+            "Situación concreta que activa la compra",
+            "Resultado que la persona puede reconocer",
+            "Oferta inicial que puedes entregar bien"
+          ]
+        },
+        {
+          "heading": "Separa hechos, suposiciones y decisiones",
+          "paragraphs": [
+            "Toda idea comienza con suposiciones: que el cliente tiene el problema, que busca una solución, que pagará cierto precio y que podrás entregar con margen. El riesgo no está en tenerlas, sino en tratarlas como hechos. Haz una lista y marca qué sabes por experiencia directa, qué escuchaste de otras personas y qué todavía necesitas comprobar."
+          ],
+          "bullets": [
+            "Problema: ¿ocurre con suficiente frecuencia?",
+            "Cliente: ¿puedes llegar a esa persona?",
+            "Oferta: ¿entiende el beneficio rápidamente?",
+            "Precio: ¿paga sin eliminar tu margen?",
+            "Operación: ¿puedes cumplir lo prometido?"
+          ]
+        },
+        {
+          "heading": "Habla con posibles clientes sin intentar convencerlos",
+          "paragraphs": [
+            "Busca entre ocho y quince personas que encajen con el perfil inicial. Pueden venir de grupos locales, contactos de segundo grado, comunidades profesionales o clientes de negocios complementarios. Aclara que estás investigando y pide entre quince y veinte minutos. No presentes un discurso de venta al principio: si explicas demasiado pronto tu solución, la conversación tenderá a confirmar tus palabras en vez de mostrar el comportamiento real.",
+            "Pregunta por la última vez que enfrentaron el problema, qué hicieron, cuánto les costó en dinero o tiempo y qué les frustró. Las historias concretas valen más que respuestas hipotéticas como “sí lo compraría”. Anota las expresiones que repiten, las alternativas que ya usan y las razones por las que no resolvieron el tema. No necesitas que todas las personas estén de acuerdo; necesitas identificar patrones y diferencias importantes."
+          ],
+          "bullets": [
+            "¿Cuándo te pasó por última vez?",
+            "¿Cómo lo resolviste y qué fue difícil?",
+            "¿Qué alternativa usas hoy?",
+            "¿Quién participa en la decisión de compra?"
+          ]
+        },
+        {
+          "heading": "Diseña la versión más pequeña de tu oferta",
+          "paragraphs": [
+            "Con lo aprendido, crea una oferta limitada que puedas producir y entregar sin construir toda la empresa. Una repostera puede ofrecer dos tamaños y tres sabores durante un fin de semana; una consultora puede vender una sesión diagnóstica con un entregable definido; una tienda de accesorios puede lanzar una colección corta. Limitar opciones reduce costos, simplifica el mensaje y hace más fácil descubrir qué influye en la decisión."
+          ],
+          "bullets": [
+            "Pocas variantes y disponibilidad definida",
+            "Precio visible y condiciones completas",
+            "Canal de pedido sencillo",
+            "Entrega manual pero repetible"
+          ]
+        },
+        {
+          "heading": "Comprueba el precio con números básicos",
+          "paragraphs": [
+            "Que alguien diga “me gusta” no confirma que exista un negocio. El precio debe cubrir el producto, empaque, comisiones, traslados, mermas, atención y una parte razonable de tu tiempo. Calcula el costo variable por pedido y los gastos mensuales que existirán aunque vendas poco. Después estima cuántas unidades tendrías que vender para cubrirlos. No busques una proyección perfecta; busca detectar si la operación depende de un volumen poco realista.",
+            "Prueba una propuesta de precio completa, no un número aislado. El tamaño, la entrega, la garantía, la personalización y el tiempo de respuesta cambian el valor percibido. Si varias personas interesadas rechazan el precio, investiga por qué antes de ofrecer descuentos. Tal vez el segmento no es adecuado, la explicación no muestra el beneficio o la solución incluye elementos que no valoran. Bajar el precio sin entender la causa puede aumentar trabajo y reducir margen al mismo tiempo."
+          ],
+          "bullets": [
+            "Costo variable de cada venta",
+            "Gastos fijos del periodo",
+            "Tiempo necesario para producir y atender",
+            "Margen disponible para errores y crecimiento"
+          ]
+        },
+        {
+          "heading": "Ejecuta un experimento pequeño con una meta clara",
+          "paragraphs": [
+            "Elige un canal donde ya esté tu público y define un periodo corto, por ejemplo dos semanas. Puedes compartir el catálogo con una comunidad relevante, participar en un bazar, pedir recomendaciones a clientes potenciales o publicar contenido que responda la duda principal. Usa un solo llamado a la acción para que el resultado sea legible: solicitar cotización, reservar, pedir una muestra o completar una compra."
+          ],
+          "bullets": [
+            "Un segmento y un canal principal",
+            "Una oferta y un llamado a la acción",
+            "Fecha de inicio y de cierre",
+            "Registro de conversaciones, ventas y operación"
+          ]
+        },
+        {
+          "heading": "Decide con evidencia: continuar, ajustar o detener",
+          "paragraphs": [
+            "Al terminar, compara los resultados con tus suposiciones. Continúa si aparece una necesidad repetida, algunas personas pagan el precio y puedes cumplir sin perder dinero de manera estructural. Ajusta si existe interés, pero el segmento, el mensaje, el formato o el canal crean fricción. Detén la idea si el problema casi no ocurre, nadie prioriza resolverlo o la economía solo funciona ignorando costos importantes.",
+            "Ninguna de esas decisiones es un fracaso. El propósito de validar es comprar aprendizaje con una inversión controlada. Documenta qué observaste, qué cambió en tu comprensión y cuál será el siguiente experimento. No modifiques cinco variables a la vez: si cambias cliente, producto, precio y canal, no sabrás qué produjo el resultado. Haz ciclos cortos hasta que puedas describir con claridad quién compra, por qué, a qué precio y cómo entregas de forma confiable."
+          ],
+          "bullets": [
+            "Evidencia que apoya la idea",
+            "Señales que contradicen la idea",
+            "Cambio único para la siguiente prueba",
+            "Límite de tiempo o dinero para decidir"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Necesito tener el producto terminado para validar?",
+          "answer": "No siempre. Puedes usar muestras, un prototipo, fotos representativas o una descripción detallada, siempre que seas transparente sobre lo que existe y cuándo podrás entregar. Para alimentos, cosméticos u otros productos regulados, cumple primero los requisitos aplicables y no sustituyas una prueba segura por una promesa."
+        },
+        {
+          "question": "¿Cuántas ventas confirman que una idea funciona?",
+          "answer": "No hay una cifra universal. Depende del precio, la frecuencia de compra, el margen y el tamaño del segmento. Busca una combinación de pagos reales, necesidad repetida y operación sostenible. Diez ventas bien documentadas pueden enseñar más que cien reacciones sin intención de compra."
+        },
+        {
+          "question": "¿Qué hago si mis conocidos dicen que comprarían, pero nadie compra?",
+          "answer": "Trata los comentarios amables como una señal débil y vuelve al comportamiento. Presenta precio, condiciones y fecha concreta a personas del segmento, preferentemente fuera de tu círculo cercano. Pregunta qué les impide avanzar y usa esas respuestas para ajustar o descartar la propuesta."
+        }
+      ],
+      "answer": "Validar no significa adivinar si tu negocio será un éxito. Significa reunir evidencia suficiente para decidir qué vender, a quién y con qué propuesta.",
+      "sources": [
+        {
+          "href": "/kb.html#help-storecraft-ai",
+          "label": "Guía de MiniTiendAI revisada con el flujo del producto"
+        }
+      ]
+    },
+    "en": {
+      "slug": "validate-business-idea-before-opening-store",
+      "title": "How to validate a business idea before opening your store",
+      "description": "A practical guide to testing whether an idea solves a real problem, shaping a small offer, and learning before you overinvest.",
+      "summary": "Validation cannot predict guaranteed success. It can give you enough evidence to decide what to sell, who it is for, and why they would choose it.",
+      "cta": "Create my first store",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-en.png",
+            "alt": "MiniTiendAI grocery demo catalog with sample products, prices and stock.",
+            "caption": "Actual screenshot of the MiniTiendAI grocery demo interface, used as an illustration. Prices and stock are sample data and do not represent merchant results.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Test your offer with an editable draft",
+          "paragraphs": [
+            "Use StoreCraft AI to turn a specific idea into a catalog draft. For example, describe a made-to-order gift business and identify the items you can actually produce. Review the output and remove any product, testimonial or promise you cannot support. Keep the store as a draft while researching; publish only when prices, lead times and terms are ready. A generated storefront does not validate demand. Evidence comes from conversations, real requests and orders you can fulfil at the costs you calculated."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-storecraft-ai",
+              "label": "See the steps in the help center"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=en",
+              "label": "Try the demonstration"
+            }
+          ]
+        },
+        {
+          "heading": "Start with the problem, not the branding",
+          "paragraphs": [
+            "An idea becomes easier to test when you can explain whose situation it improves. “I want to sell baked goods” names an activity. “I help small offices handle team birthdays with on-time delivery and individually packed portions” identifies a customer, a moment, and a useful outcome. That level of detail gives you real people to interview and a reason for them to care beyond your personal enthusiasm.",
+            "Draft one sentence: “I help [specific customer] achieve [result] when [situation] through [offer].” It is a working hypothesis, not a lifelong commitment. If the customer is “everyone,” narrow it. Early on, understanding one small group deeply is more useful than using broad language for several groups that buy for different reasons."
+          ],
+          "bullets": [
+            "A customer group you can actually reach",
+            "A recognizable moment that triggers demand",
+            "An outcome the customer already values",
+            "An initial offer you can deliver well"
+          ]
+        },
+        {
+          "heading": "Separate facts from assumptions",
+          "paragraphs": [
+            "Every new venture rests on assumptions: the problem happens often enough, people want a different solution, they will accept your price, and you can fulfill the promise profitably. Assumptions are normal. Trouble begins when they quietly become “facts.” Write them down and label what you know from direct experience, what someone has told you, and what still needs evidence."
+          ],
+          "bullets": [
+            "Problem: does it occur frequently enough?",
+            "Customer: can you reach the buyer?",
+            "Offer: is the benefit immediately clear?",
+            "Price: can they pay while you keep a margin?",
+            "Operations: can you fulfill the promise?"
+          ]
+        },
+        {
+          "heading": "Interview potential customers without pitching",
+          "paragraphs": [
+            "Find eight to fifteen people who fit your first customer profile. Look in local communities, professional groups, second-degree contacts, or the audiences of complementary businesses. Say that you are researching the problem and ask for fifteen or twenty minutes. Do not begin with a polished sales presentation. Once people hear your preferred answer, they often become helpful instead of describing what they really do.",
+            "Ask about the last time the problem occurred, how they handled it, what it cost in time or money, and what was frustrating. Specific past behavior is stronger evidence than “I would probably buy that.” Capture the phrases they use, the alternatives they already pay for, and the reason the issue remains unresolved. You are looking for patterns, but disagreement is useful too: it may reveal separate segments with different priorities."
+          ],
+          "bullets": [
+            "When did this last happen?",
+            "What did you do, and what was difficult?",
+            "What alternative do you use today?",
+            "Who else influences the purchase?"
+          ]
+        },
+        {
+          "heading": "Build the smallest honest version of the offer",
+          "paragraphs": [
+            "Turn what you learned into a limited offer that you can produce and fulfill before building the entire company. A baker might offer two sizes and three flavors for one weekend. A consultant could sell a diagnostic session with a defined deliverable. An accessories shop could launch a focused collection. Fewer options reduce cost, make the message easier to understand, and help you see what actually affects the decision."
+          ],
+          "bullets": [
+            "Limited options and defined availability",
+            "Visible price and complete conditions",
+            "One straightforward order path",
+            "Manual but repeatable fulfillment"
+          ]
+        },
+        {
+          "heading": "Test whether the price works on both sides",
+          "paragraphs": [
+            "Positive feedback does not prove that the numbers work. Your price needs to cover the product, packaging, payment costs, transport, waste, customer support, and a reasonable share of your labor. Estimate the variable cost of one order and the monthly costs you will carry even during a slow period. Then calculate roughly how many orders would cover them. You do not need a perfect forecast; you need to expose a model that requires unrealistic volume.",
+            "Test a complete value proposition rather than an isolated number. Size, delivery, guarantees, customization, and response time all shape perceived value. If several qualified prospects reject the price, investigate before reaching for a discount. The segment may be wrong, the explanation may hide the strongest benefit, or the offer may include expensive features customers do not value. Cutting price without understanding the cause can increase workload while weakening the business."
+          ],
+          "bullets": [
+            "Variable cost for each completed sale",
+            "Fixed expenses for the period",
+            "Production and service time",
+            "Margin for mistakes and reinvestment"
+          ]
+        },
+        {
+          "heading": "Run one small experiment with a clear goal",
+          "paragraphs": [
+            "Choose a channel where your target customers already spend attention and set a short test window, such as two weeks. You might share the catalog with a relevant community, attend a local market, request referrals, or publish a useful answer to the audience’s main question. Use one call to action so the result remains readable: request a quote, book a slot, ask for a sample, or place an order."
+          ],
+          "bullets": [
+            "One audience and one primary channel",
+            "One offer and one call to action",
+            "A start date and an end date",
+            "A simple log of conversations and orders"
+          ]
+        },
+        {
+          "heading": "Use the evidence to continue, adjust, or stop",
+          "paragraphs": [
+            "At the end, compare actual behavior with your assumptions. Continue when the need appears repeatedly, some customers pay the proposed price, and you can fulfill without structurally losing money. Adjust when genuine interest exists but the segment, message, format, or channel creates friction. Stop when the problem is rare, buyers do not prioritize it, or the economics work only after leaving out meaningful costs.",
+            "None of those decisions is failure. Validation is a way to buy learning with controlled time and money. Document what happened, how your understanding changed, and the next question you will test. Avoid changing the customer, product, price, and channel at the same time; you will not know what caused the result. Run short cycles until you can clearly describe who buys, why, at what price, and how you deliver reliably."
+          ],
+          "bullets": [
+            "Evidence supporting the idea",
+            "Signals contradicting the idea",
+            "One change for the next test",
+            "A time or spending limit for the decision"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do I need a finished product before I validate?",
+          "answer": "Not always. Samples, a prototype, representative images, or a detailed proposal can be enough if you are transparent about what exists and when it can be delivered. For food, cosmetics, or other regulated products, meet the applicable requirements before selling and never replace a safe test with a promise."
+        },
+        {
+          "question": "How many sales prove that an idea works?",
+          "answer": "There is no universal number. It depends on price, purchase frequency, margin, and market size. Look for a combination of real payments, a recurring need, and sustainable fulfillment. Ten well-documented sales may teach you more than one hundred likes with no purchase intent."
+        },
+        {
+          "question": "What if friends say they would buy, but nobody does?",
+          "answer": "Treat encouraging comments as weak evidence and return to behavior. Present a concrete price, terms, and date to people in the target segment, preferably outside your close circle. Ask what prevents them from moving forward, then use the answers to adjust or discard the proposal."
+        }
+      ],
+      "answer": "Validation cannot predict guaranteed success. It can give you enough evidence to decide what to sell, who it is for, and why they would choose it.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-storecraft-ai",
+          "label": "MiniTiendAI guide reviewed against the product workflow"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "validar-ideia-negocio-antes-de-abrir-loja",
+      "title": "Como validar uma ideia de negócio antes de abrir sua loja",
+      "description": "Guia prático para descobrir se uma ideia resolve um problema real, montar uma oferta enxuta e aprender antes de investir demais.",
+      "summary": "Validar não é prever sucesso garantido. É reunir evidências para decidir o que vender, para quem e por que essa pessoa escolheria sua oferta.",
+      "cta": "Criar minha primeira loja",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-pt.png",
+            "alt": "Catálogo da demonstração de mercadinho do MiniTiendAI com produtos, preços e estoque de exemplo.",
+            "caption": "Captura real da interface de demonstração de mercadinho do MiniTiendAI, usada como ilustração. Preços e estoque são dados de exemplo e não representam resultados de um negócio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Teste sua proposta com uma base editável",
+          "paragraphs": [
+            "Use o StoreCraft AI para transformar uma ideia concreta em uma base de catálogo. Por exemplo, descreva um negócio de presentes sob encomenda e identifique os itens que consegue produzir de verdade. Revise o conteúdo e remova produtos, depoimentos ou promessas sem comprovação. Mantenha a loja como rascunho durante a pesquisa; publique quando preços, prazos e condições estiverem definidos. Uma loja gerada não valida a demanda. A evidência vem de conversas, solicitações reais e pedidos que você consegue atender com os custos calculados."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-storecraft-ai",
+              "label": "Veja os passos na central de ajuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=pt",
+              "label": "Testar a demonstração"
+            }
+          ]
+        },
+        {
+          "heading": "Comece pelo problema, não pela identidade visual",
+          "paragraphs": [
+            "Uma ideia fica mais fácil de testar quando você explica qual situação melhora e para quem. “Quero vender doces” descreve uma atividade. “Quero ajudar escritórios pequenos a organizar aniversários da equipe com entrega pontual e porções individuais” apresenta cliente, momento e resultado. Essa precisão permite encontrar pessoas reais para conversar e construir uma proposta que não dependa apenas do seu entusiasmo.",
+            "Escreva uma frase simples: “Ajudo [tipo de cliente] a [resultado] quando [situação] por meio de [oferta]”. Ela é uma hipótese de trabalho, não uma definição permanente. Se o cliente for “todo mundo”, reduza o grupo. No início, compreender profundamente um segmento pequeno costuma ser mais útil do que falar de forma genérica com públicos que compram por motivos diferentes."
+          ],
+          "bullets": [
+            "Cliente específico que você consegue encontrar",
+            "Situação reconhecível que desperta a demanda",
+            "Resultado que a pessoa já valoriza",
+            "Oferta inicial que você consegue entregar bem"
+          ]
+        },
+        {
+          "heading": "Separe fatos, suposições e decisões",
+          "paragraphs": [
+            "Todo novo negócio começa com suposições: o problema acontece com frequência, o cliente procura outra solução, aceita determinado preço e pode ser atendido com margem. Ter hipóteses é normal. O risco surge quando elas passam a ser tratadas como fatos. Faça uma lista e marque o que você sabe por experiência direta, o que ouviu de terceiros e o que ainda precisa comprovar."
+          ],
+          "bullets": [
+            "Problema: acontece com frequência suficiente?",
+            "Cliente: você consegue chegar ao comprador?",
+            "Oferta: o benefício fica claro rapidamente?",
+            "Preço: ele paga sem eliminar sua margem?",
+            "Operação: você consegue cumprir a promessa?"
+          ]
+        },
+        {
+          "heading": "Converse com clientes potenciais sem tentar convencê-los",
+          "paragraphs": [
+            "Encontre entre oito e quinze pessoas que correspondam ao primeiro perfil de cliente. Procure em comunidades locais, grupos profissionais, contatos indiretos ou públicos de negócios complementares. Explique que está pesquisando o problema e peça quinze ou vinte minutos. Não abra a conversa com uma apresentação de vendas: depois de ouvir sua solução preferida, muita gente tenta ajudar confirmando a ideia em vez de relatar o que realmente faz.",
+            "Pergunte quando o problema aconteceu pela última vez, como foi resolvido, quanto custou em tempo ou dinheiro e o que causou frustração. Um relato sobre comportamento passado vale mais do que “eu provavelmente compraria”. Anote as expressões repetidas, as alternativas já utilizadas e as razões pelas quais a questão continua aberta. Você busca padrões, mas as divergências também ajudam a identificar segmentos com prioridades diferentes."
+          ],
+          "bullets": [
+            "Quando isso aconteceu pela última vez?",
+            "Como você resolveu e o que foi difícil?",
+            "Qual alternativa usa hoje?",
+            "Quem mais participa da decisão?"
+          ]
+        },
+        {
+          "heading": "Monte a menor versão honesta da oferta",
+          "paragraphs": [
+            "Transforme o aprendizado em uma oferta limitada que possa produzir e entregar antes de construir a empresa inteira. Uma confeiteira pode oferecer dois tamanhos e três sabores durante um fim de semana. Uma consultora pode vender uma sessão de diagnóstico com entrega definida. Uma loja de acessórios pode lançar uma coleção curta. Menos opções reduzem custos, simplificam a mensagem e mostram com mais clareza o que influencia a decisão."
+          ],
+          "bullets": [
+            "Poucas variações e disponibilidade definida",
+            "Preço visível e condições completas",
+            "Caminho de pedido simples",
+            "Entrega manual, porém repetível"
+          ]
+        },
+        {
+          "heading": "Verifique se o preço funciona para os dois lados",
+          "paragraphs": [
+            "Elogios não confirmam que existe um negócio sustentável. O preço precisa cobrir produto, embalagem, taxas, deslocamento, perdas, atendimento e uma parcela razoável do seu trabalho. Estime o custo variável de cada pedido e as despesas mensais que continuarão existindo em períodos fracos. Depois calcule aproximadamente quantas vendas seriam necessárias para cobrir tudo. Você não precisa de uma previsão perfeita, mas deve identificar um modelo dependente de volume irreal.",
+            "Teste uma proposta completa, não apenas um número. Tamanho, entrega, garantia, personalização e tempo de resposta alteram o valor percebido. Se várias pessoas do segmento rejeitarem o preço, investigue antes de dar desconto. Talvez o público esteja errado, a explicação esconda o principal benefício ou a oferta contenha itens caros que ninguém valoriza. Reduzir o preço sem compreender a causa pode aumentar o trabalho e enfraquecer a margem ao mesmo tempo."
+          ],
+          "bullets": [
+            "Custo variável de cada venda concluída",
+            "Despesas fixas do período",
+            "Tempo de produção e atendimento",
+            "Margem para erros e reinvestimento"
+          ]
+        },
+        {
+          "heading": "Faça um experimento pequeno com meta clara",
+          "paragraphs": [
+            "Escolha um canal no qual o público já esteja presente e defina um período curto, como duas semanas. Você pode divulgar o catálogo em uma comunidade relevante, participar de uma feira local, pedir indicações ou publicar conteúdo que responda à principal dúvida do cliente. Use apenas uma chamada para ação, facilitando a leitura do resultado: pedir orçamento, reservar um horário, solicitar amostra ou concluir a compra."
+          ],
+          "bullets": [
+            "Um público e um canal principal",
+            "Uma oferta e uma chamada para ação",
+            "Data de início e encerramento",
+            "Registro simples de conversas e pedidos"
+          ]
+        },
+        {
+          "heading": "Use as evidências para continuar, ajustar ou parar",
+          "paragraphs": [
+            "No fim do teste, compare o comportamento real com suas suposições. Continue se a necessidade aparecer repetidamente, algumas pessoas pagarem o preço e você conseguir entregar sem prejuízo estrutural. Ajuste quando houver interesse verdadeiro, mas o segmento, a mensagem, o formato ou o canal criarem atrito. Pare se o problema for raro, ninguém priorizar a solução ou as contas só fecharem quando custos importantes são ignorados.",
+            "Nenhuma dessas decisões representa fracasso. Validar é comprar aprendizado com investimento controlado de tempo e dinheiro. Registre o que aconteceu, como sua compreensão mudou e qual será a próxima pergunta. Evite trocar cliente, produto, preço e canal de uma vez, pois você não saberá o que causou o resultado. Faça ciclos curtos até explicar claramente quem compra, por quê, por qual preço e como você entrega com confiança."
+          ],
+          "bullets": [
+            "Evidências que apoiam a ideia",
+            "Sinais que contradizem a ideia",
+            "Uma mudança para o próximo teste",
+            "Limite de tempo ou dinheiro para decidir"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Preciso ter o produto pronto para validar?",
+          "answer": "Nem sempre. Amostras, protótipo, imagens representativas ou uma proposta detalhada podem bastar, desde que você explique com transparência o que já existe e quando poderá entregar. Para alimentos, cosméticos ou outros produtos regulados, cumpra os requisitos aplicáveis antes de vender e nunca substitua um teste seguro por uma promessa."
+        },
+        {
+          "question": "Quantas vendas comprovam que a ideia funciona?",
+          "answer": "Não existe número universal. Ele depende de preço, frequência de compra, margem e tamanho do mercado. Procure uma combinação de pagamentos reais, necessidade recorrente e entrega sustentável. Dez vendas bem documentadas podem ensinar mais do que cem curtidas sem intenção de compra."
+        },
+        {
+          "question": "O que fazer quando amigos dizem que comprariam, mas ninguém compra?",
+          "answer": "Trate comentários gentis como evidência fraca e volte ao comportamento. Apresente preço, condições e data concreta a pessoas do segmento, de preferência fora do círculo próximo. Pergunte o que impede o avanço e use as respostas para ajustar ou descartar a proposta."
+        }
+      ],
+      "answer": "Validar não é prever sucesso garantido. É reunir evidências para decidir o que vender, para quem e por que essa pessoa escolheria sua oferta.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-storecraft-ai",
+          "label": "Guia do MiniTiendAI revisado com o fluxo do produto"
+        }
+      ]
+    }
+  },
+  "reviewedAt": "2026-09-05",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "product-selection",
+    "padel-store"
+  ],
+  "starter": {
+    "topic": "business-validation",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  }
+}

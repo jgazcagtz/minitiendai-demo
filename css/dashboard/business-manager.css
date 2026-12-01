@@ -1,0 +1,149 @@
+/* Dashboard — Business management section */
+
+/* =========================================
+   Business Manager Section
+   ========================================= */
+.business-manager-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-10);
+  background: var(--bg-surface);
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.business-manager-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 100%;
+  background: var(--primary-gradient);
+}
+
+.business-manager-title h2 {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.business-manager-title h2 i {
+  color: var(--primary-color);
+}
+
+.business-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+}
+
+/* Business card base styles — restored after the CSS split dropped them
+   (only the dark-mode overrides survived, leaving cards unstyled in light
+   mode). Token-based so both themes work. ui-audit 2026-10-17 P4. */
+.business-card {
+  background: var(--bg-surface, #fff);
+  border: 2px solid var(--border-color, #e2e8f0);
+  border-radius: 16px;
+  padding: 24px;
+  transition: var(--transition);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.business-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.business-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.business-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.business-card-icon.menu {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.business-card-info {
+  min-width: 0;
+}
+
+.business-card-info h3 {
+  margin: 0 0 4px 0;
+  font-size: 1.3rem;
+  color: var(--text-color);
+  overflow-wrap: anywhere;
+}
+
+.business-card-type {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.business-card-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 16px 0;
+  padding: 16px;
+  background: var(--bg-body, #f7fafc);
+  border-radius: 12px;
+}
+
+.business-card-stat {
+  text-align: center;
+}
+
+.business-card-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 4px;
+}
+
+.business-card-stat-label {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.business-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.business-card-actions button {
+  flex: 1;
+  min-width: 0;
+}

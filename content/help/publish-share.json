@@ -1,0 +1,29 @@
+{
+  "id": "publish-share",
+  "category": "publishing",
+  "updatedAt": "2026-08-31",
+  "destination": "deploy",
+  "translations": {
+    "es": {
+      "title": "Publicar, previsualizar y compartir tu tienda",
+      "summary": "Revisa el borrador, publica de forma explícita y comparte la URL pública que muestra MiniTiendAI.",
+      "body": ["Guardar un borrador no equivale a publicarlo. Antes de compartir, comprueba el catálogo, datos de contacto, métodos, entrega y experiencia móvil."],
+      "steps": ["Selecciona la tienda y abre Publicar.", "Revisa la vista previa y corrige datos pendientes.", "Usa el control de publicación y espera la confirmación.", "Abre la URL pública en una ventana nueva y después compártela o genera su QR."],
+      "keywords": ["publicar", "compartir", "URL pública", "vista previa", "código QR"]
+    },
+    "en": {
+      "title": "Publish, preview, and share your store",
+      "summary": "Review the draft, publish explicitly, and share the public URL shown by MiniTiendAI.",
+      "body": ["Saving a draft is not the same as publishing it. Before sharing, check the catalog, contact details, methods, delivery, and mobile experience."],
+      "steps": ["Select the store and open Publish.", "Review the preview and correct pending details.", "Use the publication control and wait for confirmation.", "Open the public URL in a new window, then share it or generate its QR code."],
+      "keywords": ["publish", "share", "public URL", "preview", "QR code"]
+    },
+    "pt": {
+      "title": "Publique, visualize e compartilhe sua loja",
+      "summary": "Revise o rascunho, publique explicitamente e compartilhe a URL pública mostrada pelo MiniTiendAI.",
+      "body": ["Salvar um rascunho não é o mesmo que publicá-lo. Antes de compartilhar, confira catálogo, contato, métodos, entrega e experiência móvel."],
+      "steps": ["Selecione a loja e abra Publicar.", "Revise a prévia e corrija dados pendentes.", "Use o controle de publicação e aguarde a confirmação.", "Abra a URL pública em uma nova janela e depois compartilhe ou gere o QR code."],
+      "keywords": ["publicar", "compartilhar", "URL pública", "prévia", "QR code"]
+    }
+  }
+}

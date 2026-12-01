@@ -1,0 +1,29 @@
+{
+  "id": "import-products",
+  "category": "catalog",
+  "updatedAt": "2026-08-31",
+  "destination": "import",
+  "translations": {
+    "es": {
+      "title": "Importar productos con un archivo",
+      "summary": "Usa la plantilla de importación, valida los datos y revisa el resultado antes de publicarlo.",
+      "body": ["La importación reduce trabajo repetitivo, pero los datos siguen siendo tu responsabilidad. Conserva una copia del archivo original y corrige filas que el validador rechace."],
+      "steps": ["Abre Importar productos y descarga la plantilla disponible.", "Completa las columnas sin cambiar sus encabezados.", "Carga el archivo y revisa los avisos de validación.", "Confirma la tienda destino y revisa productos y categorías importados."],
+      "keywords": ["importar", "CSV", "Excel", "plantilla", "carga masiva"]
+    },
+    "en": {
+      "title": "Import products from a file",
+      "summary": "Use the import template, validate the data, and review the result before publishing.",
+      "body": ["Importing reduces repetitive work, but the data remains your responsibility. Keep a copy of the original file and correct rows rejected by validation."],
+      "steps": ["Open Import products and download the available template.", "Complete the columns without changing their headers.", "Upload the file and review validation notices.", "Confirm the destination store and review imported products and categories."],
+      "keywords": ["import", "CSV", "Excel", "template", "bulk upload"]
+    },
+    "pt": {
+      "title": "Importe produtos de um arquivo",
+      "summary": "Use o modelo de importação, valide os dados e revise o resultado antes de publicar.",
+      "body": ["A importação reduz trabalho repetitivo, mas os dados continuam sob sua responsabilidade. Guarde uma cópia do arquivo original e corrija linhas recusadas pela validação."],
+      "steps": ["Abra Importar produtos e baixe o modelo disponível.", "Complete as colunas sem alterar os cabeçalhos.", "Envie o arquivo e revise os avisos de validação.", "Confirme a loja de destino e revise produtos e categorias importados."],
+      "keywords": ["importar", "CSV", "Excel", "modelo", "carga em massa"]
+    }
+  }
+}

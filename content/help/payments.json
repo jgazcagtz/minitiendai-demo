@@ -1,0 +1,83 @@
+{
+  "id": "payments",
+  "category": "commerce",
+  "updatedAt": "2026-09-12",
+  "destination": "store",
+  "translations": {
+    "es": {
+      "title": "Configurar y comprobar métodos de pago",
+      "summary": "Conecta una cuenta habilitada para pagos integrados o conserva tus enlaces manuales.",
+      "body": [
+        "Los pagos integrados opcionales cobran una comisión de MiniTiendAI del 1% sobre el total cobrado después de descuentos, incluidos envío e impuestos incluidos en el cobro. Las tarifas del proveedor son adicionales. Los reembolsos solicitan una devolución proporcional de la comisión; comprueba el resultado y cualquier aviso de conciliación.",
+        "WhatsApp y los enlaces manuales no generan comisión de MiniTiendAI: debes verificar el abono directamente con el proveedor. Abrir un enlace o volver del checkout nunca confirma el pago.",
+        "El piloto de pagos integrados está limitado a cuentas verificadas de México, MXN y cobros inmediatos de MX$10 a MX$1,000,000. Los proveedores aparecen únicamente en el checkout cuando su integración está habilitada y la cuenta está lista.",
+        "Stripe, Mercado Pago y PayPal requieren habilitación independiente para tu tienda. “Modo de prueba” no acepta dinero real ni confirma la activación para ventas. Si un proveedor está pendiente de aprobación o fuera del piloto, conserva tus métodos manuales."
+      ],
+      "steps": [
+        "Selecciona la tienda, abre Configuración y pulsa Administrar pagos.",
+        "Revisa y acepta la comisión antes de conectar tu cuenta mediante el proveedor. No pegues contraseñas ni claves secretas.",
+        "Conecta únicamente un proveedor habilitado. Completa sus requisitos y actualiza el estado; si indica Modo de prueba, usa solo datos de prueba. Una cuenta pendiente o restringida no aparece en el checkout.",
+        "Prueba el pedido desde la tienda pública. Consulta Pagos y comisiones para revisar importes, comisión, reembolsos y liquidación; un dato no informado no equivale a cero.",
+        "Para un reembolso, indica el importe del pedido que quieres devolver y pulsa Reembolsar. Actualiza hasta comprobar el resultado del proveedor."
+      ],
+      "keywords": [
+        "pagos",
+        "método de pago",
+        "PayPal",
+        "Mercado Pago",
+        "confirmar pago",
+        "Stripe"
+      ]
+    },
+    "en": {
+      "title": "Configure and verify payment methods",
+      "summary": "Connect an eligible account for integrated payments or keep your manual payment links.",
+      "body": [
+        "Optional integrated payments carry a 1% MiniTiendAI fee on the captured order total after discounts, including shipping and taxes included in the charge. Provider fees are additional. Refunds request a proportional commission reversal; verify the result and any reconciliation notice.",
+        "WhatsApp and manual links have no MiniTiendAI commission: verify the funds directly with the provider. Opening a link or returning from checkout never confirms payment.",
+        "The integrated-payment pilot is limited to verified Mexico accounts, MXN and immediate payments from MX$10 to MX$1,000,000. Providers appear at checkout only when the integration is enabled and the account is ready.",
+        "Stripe, Mercado Pago and PayPal each need to be enabled for your store. “Test mode” does not accept real money or confirm activation for sales. If a provider awaits approval or your store is outside the pilot, keep your manual methods."
+      ],
+      "steps": [
+        "Select the store, open Settings and choose Manage payments.",
+        "Review and accept the fee before connecting through the provider. Never paste passwords or secret keys.",
+        "Connect only an enabled provider. Complete its requirements and refresh the status; if it says Test mode, use test data only. Pending or restricted accounts do not appear at checkout.",
+        "Test an order from the public store. Use Payments and commissions to review amounts, fees, refunds and settlement; not reported does not mean zero.",
+        "To refund, enter the order amount you intend to return and choose Refund. Refresh to verify the provider result."
+      ],
+      "keywords": [
+        "payments",
+        "payment method",
+        "PayPal",
+        "Mercado Pago",
+        "verify payment",
+        "Stripe"
+      ]
+    },
+    "pt": {
+      "title": "Configure e confirme métodos de pagamento",
+      "summary": "Conecte uma conta habilitada para pagamentos integrados ou mantenha seus links manuais.",
+      "body": [
+        "Pagamentos integrados opcionais têm comissão de 1% da MiniTiendAI sobre o total cobrado após descontos, incluindo frete e impostos incluídos na cobrança. As tarifas do provedor são adicionais. Os reembolsos solicitam a devolução proporcional da comissão; confira o resultado e qualquer aviso de conciliação.",
+        "WhatsApp e links manuais não têm comissão da MiniTiendAI: confirme o recebimento diretamente com o provedor. Abrir um link ou voltar do checkout nunca confirma o pagamento.",
+        "O piloto de pagamentos integrados é limitado a contas verificadas do México, MXN e cobranças imediatas de MX$10 a MX$1,000,000. Os provedores aparecem no checkout somente quando a integração está habilitada e a conta está pronta.",
+        "Stripe, Mercado Pago e PayPal precisam ser habilitados individualmente para sua loja. “Modo de teste” não aceita dinheiro real nem confirma ativação para vendas. Se um provedor aguarda aprovação ou sua loja está fora do piloto, mantenha seus métodos manuais."
+      ],
+      "steps": [
+        "Selecione a loja, abra Configurações e escolha Gerenciar pagamentos.",
+        "Revise e aceite a comissão antes de conectar pelo provedor. Não cole senhas ou chaves secretas.",
+        "Conecte apenas um provedor habilitado. Conclua os requisitos e atualize o status; se indicar Modo de teste, use somente dados de teste. Contas pendentes ou restritas não aparecem no checkout.",
+        "Teste um pedido na loja pública. Consulte Pagamentos e comissões para verificar valores, tarifas, reembolsos e liquidação; não informado não significa zero.",
+        "Para reembolsar, informe o valor do pedido que deseja devolver e escolha Reembolsar. Atualize para verificar o resultado do provedor."
+      ],
+      "keywords": [
+        "pagamentos",
+        "método de pagamento",
+        "PayPal",
+        "Mercado Pago",
+        "confirmar pagamento",
+        "Stripe"
+      ]
+    }
+  }
+}

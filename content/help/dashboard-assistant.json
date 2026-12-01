@@ -1,0 +1,29 @@
+{
+  "id": "dashboard-assistant",
+  "category": "support",
+  "updatedAt": "2026-08-31",
+  "destination": "support",
+  "translations": {
+    "es": {
+      "title": "Qué puede hacer el Asistente de MiniTiendAI",
+      "summary": "El Asistente explica guías, cita artículos y te lleva a secciones permitidas, pero no cambia datos.",
+      "body": ["El Asistente es de solo lectura: no crea, edita, elimina, publica, cobra ni modifica dominios. Su historial vive solo en la sesión y se limpia al recargar o cerrar sesión. No incluyas datos personales, pagos ni credenciales en tus preguntas."],
+      "steps": ["Abre Asistente desde el botón del dashboard o desde Más y Ayuda en móvil.", "Haz una pregunta concreta sin datos sensibles.", "Abre las fuentes citadas para confirmar los pasos.", "Usa una acción de navegación confiable o pide preparar un borrador para Soporte; tú decides si lo envías."],
+      "keywords": ["Asistente MiniTiendAI", "ayuda con IA", "solo lectura", "fuentes", "navegación", "privacidad"]
+    },
+    "en": {
+      "title": "What the MiniTiendAI Assistant can do",
+      "summary": "The Assistant explains guides, cites articles, and takes you to allowed sections, but it does not change data.",
+      "body": ["The Assistant is read-only: it does not create, edit, delete, publish, charge, or modify domains. Its history exists only for the session and clears on reload or sign-out. Do not include personal data, payment details, or credentials in questions."],
+      "steps": ["Open Assistant from the dashboard button or from More and Help on mobile.", "Ask a specific question without sensitive data.", "Open cited sources to confirm the steps.", "Use a trusted navigation action or request a Support draft; you decide whether to submit it."],
+      "keywords": ["MiniTiendAI Assistant", "AI help", "read only", "sources", "navigation", "privacy"]
+    },
+    "pt": {
+      "title": "O que o Assistente MiniTiendAI pode fazer",
+      "summary": "O Assistente explica guias, cita artigos e leva você a seções permitidas, mas não altera dados.",
+      "body": ["O Assistente é somente leitura: não cria, edita, exclui, publica, cobra ou modifica domínios. O histórico existe apenas na sessão e é apagado ao recarregar ou sair. Não inclua dados pessoais, pagamentos ou credenciais nas perguntas."],
+      "steps": ["Abra o Assistente pelo botão do painel ou em Mais e Ajuda no celular.", "Faça uma pergunta específica sem dados sensíveis.", "Abra as fontes citadas para confirmar os passos.", "Use uma ação de navegação confiável ou peça um rascunho para Suporte; você decide se envia."],
+      "keywords": ["Assistente MiniTiendAI", "ajuda com IA", "somente leitura", "fontes", "navegação", "privacidade"]
+    }
+  }
+}

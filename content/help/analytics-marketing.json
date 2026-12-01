@@ -1,0 +1,29 @@
+{
+  "id": "analytics-marketing",
+  "category": "growth",
+  "updatedAt": "2026-08-31",
+  "destination": "analytics",
+  "translations": {
+    "es": {
+      "title": "Usar analítica y marketing con contexto",
+      "summary": "Interpreta visitas y eventos como señales, y valida tus campañas con resultados reales.",
+      "body": ["Las métricas pueden verse afectadas por consentimiento, bloqueadores y dispositivos. Una visita, clic o evento no prueba por sí solo una venta. No envíes promociones sin una base y consentimiento adecuados."],
+      "steps": ["Selecciona la tienda y abre Analítica.", "Compara periodos y evita conclusiones con pocas observaciones.", "Abre Marketing para preparar acciones basadas en objetivos concretos.", "Mide resultados con datos de pedidos y del canal correspondiente."],
+      "keywords": ["analítica", "marketing", "visitas", "eventos", "campañas", "conversiones"]
+    },
+    "en": {
+      "title": "Use analytics and marketing with context",
+      "summary": "Treat visits and events as signals, and validate campaigns against real outcomes.",
+      "body": ["Metrics can be affected by consent, blockers, and devices. A visit, click, or event does not prove a sale by itself. Do not send promotions without an appropriate basis and consent."],
+      "steps": ["Select the store and open Analytics.", "Compare periods and avoid conclusions from very few observations.", "Open Marketing to prepare actions tied to concrete goals.", "Measure outcomes with order data and the relevant channel."],
+      "keywords": ["analytics", "marketing", "visits", "events", "campaigns", "conversions"]
+    },
+    "pt": {
+      "title": "Use análises e marketing com contexto",
+      "summary": "Trate visitas e eventos como sinais e valide campanhas com resultados reais.",
+      "body": ["Métricas podem ser afetadas por consentimento, bloqueadores e dispositivos. Uma visita, clique ou evento não comprova uma venda por si só. Não envie promoções sem base e consentimento adequados."],
+      "steps": ["Selecione a loja e abra Análises.", "Compare períodos e evite conclusões com poucas observações.", "Abra Marketing para preparar ações ligadas a objetivos concretos.", "Meça resultados com dados de pedidos e do canal correspondente."],
+      "keywords": ["análises", "marketing", "visitas", "eventos", "campanhas", "conversões"]
+    }
+  }
+}

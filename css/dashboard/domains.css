@@ -1,0 +1,250 @@
+.domain-center-launch-card {
+  align-items: center;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+}
+
+.domain-center-launch-card[hidden],
+.domain-affiliate-card[hidden] {
+  display: none !important;
+}
+
+.domain-center-launch-icon {
+  align-items: center;
+  background: color-mix(in srgb, var(--primary-color, #5b21b6) 12%, transparent);
+  border-radius: 1rem;
+  color: var(--primary-color, #5b21b6);
+  display: flex;
+  font-size: 1.35rem;
+  height: 3.25rem;
+  justify-content: center;
+  width: 3.25rem;
+}
+
+.domain-center-launch-copy h3,
+.domain-center-launch-copy p {
+  margin: 0;
+}
+
+.domain-center-launch-copy p {
+  color: var(--text-secondary);
+  margin-top: 0.35rem;
+}
+
+.domain-center-modal-content {
+  max-height: min(90vh, 56rem);
+  max-width: 68rem;
+  overflow: auto;
+  width: min(94vw, 68rem);
+}
+
+.domain-center-intro {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.domain-center-intro p,
+.domain-affiliate-disclosure,
+.domain-gate-note,
+.domain-records-empty {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.domain-center-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+}
+
+.domain-center-card {
+  background: var(--surface-color, #fff);
+  border: 1px solid var(--border-color, #dce1ea);
+  border-radius: 1rem;
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.domain-center-card h3,
+.domain-center-card p {
+  margin: 0;
+}
+
+.domain-connect-form {
+  display: grid;
+  gap: 0.875rem;
+}
+
+.domain-form-row {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.42fr);
+}
+
+.domain-form-field {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.domain-form-field input,
+.domain-form-field select {
+  min-height: 44px;
+  width: 100%;
+}
+
+.domain-www-option {
+  align-items: center;
+  display: flex;
+  gap: 0.625rem;
+}
+
+.domain-www-option input {
+  height: 1.125rem;
+  width: 1.125rem;
+}
+
+.domain-status-panel {
+  border-left: 4px solid var(--warning-color, #d97706);
+  display: grid;
+  gap: 0.4rem;
+  padding-left: 0.875rem;
+}
+
+.domain-status-panel[data-status='active'] {
+  border-left-color: var(--success-color, #15803d);
+}
+
+.domain-status-panel[data-status='conflict'],
+.domain-status-panel[data-status='error'] {
+  border-left-color: var(--error-color, #b91c1c);
+}
+
+.domain-status-hostname {
+  color: var(--primary-color, #5b21b6);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.domain-records {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.domain-registrar-guide {
+  background: color-mix(in srgb, var(--primary-color, #5b21b6) 7%, var(--surface-color, #fff));
+  border: 1px solid color-mix(in srgb, var(--primary-color, #5b21b6) 24%, var(--border-color, #dce1ea));
+  border-radius: 0.75rem;
+  display: grid;
+  gap: 0.625rem;
+  padding: 0.875rem;
+}
+
+.domain-registrar-guide h4,
+.domain-registrar-guide ol,
+.domain-registrar-guide p {
+  margin: 0;
+}
+
+.domain-registrar-guide ol {
+  display: grid;
+  gap: 0.35rem;
+  padding-left: 1.25rem;
+}
+
+.domain-registrar-guide p {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.domain-record {
+  background: var(--background-color, #f7f8fb);
+  border: 1px solid var(--border-color, #dce1ea);
+  border-radius: 0.75rem;
+  display: grid;
+  gap: 0.625rem;
+  padding: 0.75rem;
+}
+
+.domain-record-summary,
+.domain-record-fields dd,
+.domain-center-actions {
+  align-items: center;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.domain-record-summary span {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.domain-record-fields {
+  display: grid;
+  gap: 0.45rem;
+  grid-template-columns: auto minmax(0, 1fr);
+  margin: 0;
+}
+
+.domain-record-fields dt {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.domain-record-fields dd {
+  margin: 0;
+  min-width: 0;
+}
+
+.domain-record-fields code {
+  overflow-wrap: anywhere;
+}
+
+.domain-center-actions {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.domain-affiliate-card {
+  align-self: start;
+  align-content: start;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--primary-color, #5b21b6) 10%, transparent), transparent);
+}
+
+#hostinger-affiliate-link[aria-disabled='true'] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+@media (max-width: 780px) {
+  .domain-center-launch-card {
+    align-items: start;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .domain-center-launch-card > .btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .domain-center-grid,
+  .domain-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .domain-center-card {
+    padding: 0.875rem;
+  }
+
+  .domain-record-fields dd {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

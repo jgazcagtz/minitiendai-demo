@@ -1,0 +1,85 @@
+# MiniTiendAI
+
+> MiniTiendAI es una plataforma web donde un negocio pequeño crea con IA una tienda online o un menú digital editable, con catálogo, carrito y pedidos por WhatsApp. No cobra mensualidad de plataforma. Disponible en español, inglés y portugués, con pagos integrados opcionales en piloto en México.
+
+MiniTiendAI is a web platform where a small business creates an editable online store or digital menu with AI, including catalog, cart, and WhatsApp orders. There is no platform subscription. Available in Spanish, English, and Portuguese, with optional integrated payments piloted in Mexico.
+
+MiniTiendAI é uma plataforma web onde um pequeno negócio cria com IA uma loja online ou um cardápio digital editável, com catálogo, carrinho e pedidos pelo WhatsApp. Não cobra mensalidade de plataforma. Disponível em espanhol, inglês e português, com pagamentos integrados opcionais em piloto no México.
+
+## Qué es / What it is
+
+- Plataforma para crear tiendas online y menús digitales con ayuda de IA (StoreCraft AI).
+- El negocio describe sus productos y recibe una base editable: productos, categorías y contenido inicial.
+- Catálogo, carrito y resumen de pedido por WhatsApp sin comisión de MiniTiendAI.
+- Cada cuenta gratuita admite hasta dos negocios (tiendas o menús).
+- La IA tiene límites de uso; la edición del catálogo y del diseño es ilimitada.
+
+## Para quién es / Who it is for
+
+- Negocios pequeños y personas emprendedoras que venden por WhatsApp o redes sociales.
+- Casos típicos: boutiques, restaurantes, tiendas de abarrotes, ferreterías y catálogos de productos.
+
+## Precios / Pricing
+
+- Sin mensualidad de plataforma. Publicar es gratis.
+- Pedidos por WhatsApp y enlaces de pago manuales: 0% de comisión de MiniTiendAI.
+- Pagos integrados opcionales (Stripe, Mercado Pago, PayPal): 1% por pago confirmado más las tarifas del proveedor. Piloto: México, MXN y cuentas verificadas.
+- Servicios opcionales: dominio propio y configuración por especialistas.
+
+## Cobertura / Availability
+
+- Sitio y panel disponibles en español (/), inglés (/en/) y portugués (/pt/).
+- Las tiendas funcionan en cualquier país desde el navegador; el piloto de pagos integrados está limitado a México (MXN).
+
+## Enlaces / Links
+
+- Inicio (español): https://minitiendai.com/
+- English: https://minitiendai.com/en/
+- Português: https://minitiendai.com/pt/
+- Directorio público de tiendas publicadas: https://minitiendai.com/tiendas
+- Guías del producto (ayuda): https://minitiendai.com/kb.html
+- Blog: https://minitiendai.com/blog/
+- Términos y condiciones: https://minitiendai.com/terms.html
+- Política de privacidad: https://minitiendai.com/privacy.html
+
+## Guías del blog / Blog guides
+
+Creación de tienda / Store creation:
+- Cómo crear una tienda online con IA: https://minitiendai.com/blog/crear-tienda-online-con-ia/ (en: https://minitiendai.com/en/blog/create-online-store-with-ai/ | pt: https://minitiendai.com/pt/blog/criar-loja-online-com-ia/)
+- Cuánto cuesta crear una tienda online en México: https://minitiendai.com/blog/cuanto-cuesta-tienda-online-mexico/ (en: https://minitiendai.com/en/blog/how-much-does-an-online-store-cost/ | pt: https://minitiendai.com/pt/blog/quanto-custa-loja-virtual/)
+- Mejores plataformas para crear una tienda online en México: https://minitiendai.com/blog/mejores-plataformas-tienda-online-mexico/ (en: https://minitiendai.com/en/blog/best-online-store-platforms-mexico/ | pt: https://minitiendai.com/pt/blog/melhores-plataformas-loja-online/)
+- Cómo crear una tienda online y recibir pedidos por WhatsApp: https://minitiendai.com/blog/crear-tienda-online-pedidos-whatsapp/ (en: https://minitiendai.com/en/blog/create-online-store-whatsapp-orders/ | pt: https://minitiendai.com/pt/blog/criar-loja-online-pedidos-whatsapp/)
+- Cómo validar tu idea de negocio antes de abrir tienda: https://minitiendai.com/blog/validar-idea-negocio-antes-de-abrir-tienda/ (en: https://minitiendai.com/en/blog/validate-business-idea-before-opening-store/ | pt: https://minitiendai.com/pt/blog/validar-ideia-negocio-antes-de-abrir-loja/)
+- Vender ropa por WhatsApp: tallas, fotos y pedidos: https://minitiendai.com/blog/vender-ropa-por-whatsapp/ (en: https://minitiendai.com/en/blog/sell-clothes-online-whatsapp/ | pt: https://minitiendai.com/pt/blog/vender-roupas-pelo-whatsapp/)
+- Tienda de mascotas online: perros y gatos: https://minitiendai.com/blog/tienda-de-mascotas-online/ (en: https://minitiendai.com/en/blog/online-pet-store/ | pt: https://minitiendai.com/pt/blog/loja-de-produtos-pet-online/)
+- Vender maquillaje y cosméticos por WhatsApp: https://minitiendai.com/blog/vender-maquillaje-por-whatsapp/ (en: https://minitiendai.com/en/blog/sell-makeup-online-whatsapp/ | pt: https://minitiendai.com/pt/blog/vender-cosmeticos-pelo-whatsapp/)
+- Vender laptops y tecnología online: https://minitiendai.com/blog/vender-laptops-tecnologia-online/ (en: https://minitiendai.com/en/blog/sell-laptops-electronics-online/ | pt: https://minitiendai.com/pt/blog/vender-notebooks-e-eletronicos-online/)
+- Tienda de pádel online: palas, grips y accesorios: https://minitiendai.com/blog/tienda-de-padel-online/ (en: https://minitiendai.com/en/blog/padel-store-online/ | pt: https://minitiendai.com/pt/blog/loja-de-padel-online/)
+
+Catálogos y ventas por WhatsApp / Catalogs and WhatsApp sales:
+- De catálogo de WhatsApp a tienda online con carrito: https://minitiendai.com/blog/de-catalogo-whatsapp-a-tienda-online/ (en: https://minitiendai.com/en/blog/whatsapp-catalog-to-online-store/ | pt: https://minitiendai.com/pt/blog/do-catalogo-whatsapp-para-loja-online/)
+- Qué vender por WhatsApp: 25 ideas de negocio: https://minitiendai.com/blog/que-vender-por-whatsapp/ (en: https://minitiendai.com/en/blog/what-to-sell-on-whatsapp/ | pt: https://minitiendai.com/pt/blog/o-que-vender-pelo-whatsapp/)
+- Cómo armar un catálogo de productos que convierte: https://minitiendai.com/blog/crear-catalogo-productos-que-convierte/ (en: https://minitiendai.com/en/blog/build-product-catalog-that-converts/ | pt: https://minitiendai.com/pt/blog/criar-catalogo-produtos-que-converte/)
+- Cómo elegir productos para vender en internet: https://minitiendai.com/blog/productos-para-vender-por-internet/ (en: https://minitiendai.com/en/blog/choose-products-to-sell-online/ | pt: https://minitiendai.com/pt/blog/produtos-para-vender-pela-internet/)
+- Cómo conseguir tus primeras ventas online: https://minitiendai.com/blog/conseguir-primeras-ventas-online/ (en: https://minitiendai.com/en/blog/get-first-online-sales/ | pt: https://minitiendai.com/pt/blog/conseguir-primeiras-vendas-online/)
+- Abarrotes: catálogo y pedidos por WhatsApp: https://minitiendai.com/blog/crear-catalogo-abarrotes-pedidos-whatsapp/ (en: https://minitiendai.com/en/blog/grocery-catalog-whatsapp-orders/ | pt: https://minitiendai.com/pt/blog/catalogo-mercadinho-pedidos-whatsapp/)
+- Ferretería: catálogo para vender por WhatsApp: https://minitiendai.com/blog/catalogo-ferreteria-vender-whatsapp/ (en: https://minitiendai.com/en/blog/hardware-store-catalog-whatsapp-orders/ | pt: https://minitiendai.com/pt/blog/catalogo-loja-ferragens-pedidos-whatsapp/)
+- Controlar stock al confirmar pedidos de WhatsApp: https://minitiendai.com/blog/controlar-stock-confirmar-pedidos-whatsapp/ (en: https://minitiendai.com/en/blog/stock-control-confirm-whatsapp-orders/ | pt: https://minitiendai.com/pt/blog/controlar-estoque-confirmar-pedidos-whatsapp/)
+- Entrega local y retiro en el barrio: https://minitiendai.com/blog/organizar-entrega-local-recoleccion-negocio/ (en: https://minitiendai.com/en/blog/local-delivery-pickup-neighborhood-business/ | pt: https://minitiendai.com/pt/blog/organizar-entrega-local-retirada-comercio-bairro/)
+- Cómo cobrar por WhatsApp: transferencia, link y efectivo: https://minitiendai.com/blog/como-cobrar-por-whatsapp/ (en: https://minitiendai.com/en/blog/how-to-collect-payments-whatsapp/ | pt: https://minitiendai.com/pt/blog/como-receber-pagamentos-pelo-whatsapp/)
+
+Temporada de ventas / Seasonal selling:
+- Buen Fin 2026: guía para pequeñas empresas: https://minitiendai.com/blog/buen-fin-2026-guia-pequenas-empresas/ (en: https://minitiendai.com/en/blog/buen-fin-2026-guide-small-business/ | pt: https://minitiendai.com/pt/blog/buen-fin-2026-guia-pequenos-negocios/)
+- Buen Fin 2026: guía para preparar tu tienda online: https://minitiendai.com/blog/guia-buen-fin-2026-tienda-online/ (en: https://minitiendai.com/en/blog/buen-fin-2026-online-store-prep/ | pt: https://minitiendai.com/pt/blog/guia-buen-fin-2026-loja-online/)
+- Buen Fin 2026: cifras de ventas online por edición: https://minitiendai.com/blog/buen-fin-2026-cifras-ventas-online/ (en: https://minitiendai.com/en/blog/buen-fin-2026-online-sales-figures/ | pt: https://minitiendai.com/pt/blog/buen-fin-2026-numeros-vendas-online/)
+- Ofertas Buen Fin 2026: cómo montarlas por WhatsApp: https://minitiendai.com/blog/ofertas-descuentos-buen-fin-whatsapp/ (en: https://minitiendai.com/en/blog/buen-fin-2026-deals-whatsapp/ | pt: https://minitiendai.com/pt/blog/ofertas-descontos-buen-fin-whatsapp/)
+- Vender en Navidad: kits de regalo y temporada: https://minitiendai.com/blog/vender-en-navidad-temporada/ (en: https://minitiendai.com/en/blog/christmas-sales-small-business/ | pt: https://minitiendai.com/pt/blog/vendas-de-natal-pequenos-negocios/)
+
+Menús digitales y mercado / Digital menus and market:
+- Menú digital para restaurantes con pedidos por WhatsApp: https://minitiendai.com/blog/menu-digital-restaurante-whatsapp/ (en: https://minitiendai.com/en/blog/digital-menu-restaurant-whatsapp/ | pt: https://minitiendai.com/pt/blog/cardapio-digital-restaurante-whatsapp/)
+- E-commerce en México 2026: cifras y tendencias: https://minitiendai.com/blog/ecommerce-mexico-2026-cifras/ (en: https://minitiendai.com/en/blog/ecommerce-in-mexico-2026-statistics/ | pt: https://minitiendai.com/pt/blog/ecommerce-no-mexico-2026-dados/)
+
+## Datos / Data
+
+- Los datos de tiendas y pedidos se procesan para operar el servicio; la política de privacidad detalla los proveedores involucrados.
+- La analítica de producto es opcional y permanece desactivada hasta que el visitante la acepte.

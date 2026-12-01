@@ -1,0 +1,731 @@
+/* Storefront Design System v3: five composition-level layouts. */
+
+body[class*='layout-'] {
+  --store-shell-max-width: 1280px;
+  --store-grid-min: 280px;
+  --store-grid-gap: var(--space-6);
+  --store-card-radius: 18px;
+  --store-image-ratio: 1 / 1;
+}
+
+.store-catalog-section {
+  display: grid;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.store-trust-section,
+.store-testimonials-section {
+  min-width: 0;
+}
+
+.store-trust-section .store-trust-badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.store-trust-section .store-trust-badges span {
+  min-height: 54px;
+  justify-content: center;
+  padding: var(--space-3) var(--space-4);
+  color: var(--primary-text-on-light, var(--primary-color));
+  background: color-mix(in srgb, var(--primary-color) 8%, var(--bg-surface));
+  border-color: color-mix(in srgb, var(--primary-color) 22%, var(--border-color));
+}
+
+.store-testimonials-section {
+  padding: clamp(var(--space-5), 4vw, var(--space-9));
+  border: 1px solid color-mix(in srgb, var(--primary-color) 16%, var(--border-color));
+  border-radius: var(--store-card-radius);
+  background: color-mix(in srgb, var(--primary-color) 4%, var(--bg-surface));
+}
+
+.store-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--space-4);
+}
+
+.store-testimonial-card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-5);
+  border: 1px solid var(--border-color);
+  border-radius: var(--store-card-radius);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.store-testimonial-card blockquote {
+  margin: 0;
+  color: var(--text-color);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+}
+
+.store-testimonial-card figcaption {
+  display: grid;
+  gap: 2px;
+  color: var(--text-color);
+}
+
+.store-testimonial-card figcaption span {
+  color: var(--text-light);
+  font-size: var(--text-sm);
+}
+
+.store-testimonial-rating {
+  color: var(--state-warning-content, #a16207);
+  letter-spacing: 0.08em;
+}
+
+body[data-hidden-sections~='announcement'] #announcement-section,
+body[data-hidden-sections~='categories'] #categories-section,
+body[data-hidden-sections~='featured'] #featured-section,
+body[data-hidden-sections~='trust'] #trust-section,
+body[data-hidden-sections~='testimonials'] #testimonials-section {
+  display: none !important;
+}
+
+body[data-hidden-sections~='hero'] .store-header {
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body[data-hidden-sections~='hero'] .store-header::before,
+body[data-hidden-sections~='hero'] .store-header::after,
+body[data-hidden-sections~='hero'] .store-info {
+  display: none !important;
+}
+
+body[data-reviews-enabled='false'] #sheet-reviews-section {
+  display: none !important;
+}
+
+[data-store-radius='square'] body {
+  --store-card-radius: 2px;
+  --store-header-radius: 2px;
+  --store-category-radius: 2px;
+}
+
+[data-store-radius='soft'] body {
+  --store-card-radius: 10px;
+  --store-header-radius: 10px;
+  --store-category-radius: 8px;
+}
+
+[data-store-radius='rounded'] body {
+  --store-card-radius: 18px;
+  --store-header-radius: 22px;
+  --store-category-radius: var(--radius-full);
+}
+
+[data-store-radius='pill'] body {
+  --store-card-radius: 28px;
+  --store-header-radius: 32px;
+  --store-category-radius: var(--radius-full);
+}
+
+[data-store-image-ratio='square'] body { --store-image-ratio: 1 / 1; }
+[data-store-image-ratio='portrait'] body { --store-image-ratio: 4 / 5; }
+[data-store-image-ratio='landscape'] body { --store-image-ratio: 4 / 3; }
+[data-store-image-ratio='wide'] body { --store-image-ratio: 16 / 10; }
+
+[data-store-hero-focal-point='center'] .store-hero-product-media img { object-position: center; }
+[data-store-hero-focal-point='top'] .store-hero-product-media img { object-position: top; }
+[data-store-hero-focal-point='bottom'] .store-hero-product-media img { object-position: bottom; }
+[data-store-hero-focal-point='left'] .store-hero-product-media img { object-position: left; }
+[data-store-hero-focal-point='right'] .store-hero-product-media img { object-position: right; }
+[data-store-hero-focal-point='top-left'] .store-hero-product-media img { object-position: left top; }
+[data-store-hero-focal-point='top-right'] .store-hero-product-media img { object-position: right top; }
+[data-store-hero-focal-point='bottom-left'] .store-hero-product-media img { object-position: left bottom; }
+[data-store-hero-focal-point='bottom-right'] .store-hero-product-media img { object-position: right bottom; }
+
+body[class*='layout-'] .store-container {
+  max-width: var(--store-shell-max-width);
+}
+
+body[class*='layout-'] .store-header,
+body[class*='layout-'] .product-card,
+body[class*='layout-'] .product-card::before {
+  border-radius: var(--store-card-radius);
+}
+
+body[class*='layout-'] .store-header {
+  border-radius: var(--store-header-radius, var(--store-card-radius));
+}
+
+body[class*='layout-'] .product-image {
+  aspect-ratio: var(--store-image-ratio);
+  height: auto;
+}
+
+/* Market: familiar merchandising, broad feature rail, balanced catalog. */
+body.layout-market {
+  --store-shell-max-width: 1280px;
+  --store-grid-min: 280px;
+}
+
+body.layout-market .store-header {
+  text-align: center;
+}
+
+body.layout-market .store-info {
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+body.layout-market .products-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--store-grid-min)), 1fr));
+  gap: var(--store-grid-gap);
+}
+
+/* Editorial: split hero and an asymmetric, image-led collection. */
+body.layout-editorial {
+  --store-shell-max-width: 1180px;
+  --store-grid-gap: var(--space-5);
+}
+
+body.layout-editorial .store-header {
+  padding: clamp(var(--space-8), 6vw, var(--space-16));
+  text-align: left;
+}
+
+body.layout-editorial .store-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.72fr);
+  column-gap: clamp(var(--space-6), 5vw, var(--space-12));
+  align-items: center;
+  max-width: none;
+}
+
+body.layout-editorial .store-hero-featured-product {
+  grid-column: 2;
+  grid-row: 1 / span 8;
+  width: 100%;
+  max-width: 420px;
+  margin: 0;
+  flex-direction: column;
+}
+
+body.layout-editorial .store-hero-product-media {
+  width: 100%;
+  height: clamp(260px, 36vw, 480px);
+}
+
+body.layout-editorial .store-description,
+body.layout-editorial .store-merchandising-copy {
+  margin-inline: 0;
+}
+
+body.layout-editorial .products-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--store-grid-gap);
+}
+
+body.layout-editorial .product-card {
+  grid-column: span 4;
+}
+
+body.layout-editorial .product-card:nth-child(6n + 1) {
+  grid-column: span 8;
+}
+
+body.layout-editorial .product-card:nth-child(6n + 1) .product-image {
+  aspect-ratio: 16 / 10;
+}
+
+/* Menu: compact merchant identity, sticky categories, horizontal items. */
+body.layout-menu {
+  --store-shell-max-width: 1120px;
+  --store-grid-gap: var(--space-4);
+}
+
+body.layout-menu .store-header {
+  padding: clamp(var(--space-6), 4vw, var(--space-9));
+  text-align: left;
+}
+
+body.layout-menu .store-name {
+  font-size: clamp(var(--text-2xl), 4vw, var(--text-4xl));
+}
+
+body.layout-menu #categories-section {
+  position: sticky;
+  top: var(--space-2);
+  z-index: var(--z-dropdown);
+  padding: var(--space-2);
+  border: 1px solid var(--border-color);
+  border-radius: var(--store-card-radius);
+  background: color-mix(in srgb, var(--bg-surface) 92%, transparent);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(12px);
+}
+
+body.layout-menu .categories-nav {
+  margin: 0;
+}
+
+body.layout-menu .products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--store-grid-gap);
+}
+
+body.layout-menu .product-card {
+  display: grid;
+  grid-template-columns: minmax(140px, 38%) minmax(0, 1fr);
+  min-height: 190px;
+}
+
+body.layout-menu .product-image {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  border-radius: var(--store-card-radius) 0 0 var(--store-card-radius);
+}
+
+body.layout-menu .product-info {
+  padding: var(--space-5);
+}
+
+body.layout-menu .product-description {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+/* Catalog: search-first, dense scanning, stock and specification emphasis. */
+body.layout-catalog {
+  --store-shell-max-width: 1440px;
+  --store-grid-min: 210px;
+  --store-grid-gap: var(--space-3);
+}
+
+body.layout-catalog .store-header {
+  padding: var(--space-7) clamp(var(--space-5), 4vw, var(--space-9));
+  text-align: left;
+}
+
+body.layout-catalog .store-catalog-section {
+  padding: clamp(var(--space-4), 3vw, var(--space-6));
+  border: 1px solid var(--border-color);
+  border-radius: var(--store-card-radius);
+  background: var(--bg-surface);
+}
+
+body.layout-catalog .store-search-box {
+  max-width: none;
+}
+
+body.layout-catalog .products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--store-grid-min), 1fr));
+  gap: var(--store-grid-gap);
+}
+
+body.layout-catalog .product-info {
+  padding: var(--space-4);
+}
+
+body.layout-catalog .product-name {
+  font-size: var(--text-base);
+}
+
+body.layout-catalog .product-description {
+  display: none;
+}
+
+body.layout-catalog .product-actions {
+  gap: var(--space-2);
+}
+
+/* Showcase: immersive brand hero, trust-first narrative, spacious products. */
+body.layout-showcase {
+  --store-shell-max-width: 1220px;
+  --store-grid-min: 320px;
+  --store-grid-gap: var(--space-8);
+}
+
+body.layout-showcase .store-header {
+  display: grid;
+  align-items: center;
+  min-height: min(720px, 78vh);
+  padding: clamp(var(--space-8), 7vw, var(--space-16));
+  text-align: left;
+}
+
+body.layout-showcase .store-info {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(320px, 1.15fr);
+  align-items: center;
+  gap: clamp(var(--space-7), 6vw, var(--space-14));
+  max-width: none;
+}
+
+body.layout-showcase .store-hero-featured-product {
+  grid-column: 2;
+  grid-row: 1 / span 8;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body.layout-showcase .store-hero-product-media {
+  width: 100%;
+  height: clamp(320px, 42vw, 560px);
+}
+
+body.layout-showcase .store-description,
+body.layout-showcase .store-merchandising-copy {
+  margin-inline: 0;
+}
+
+body.layout-showcase .store-trust-section .store-trust-badges span {
+  min-height: 76px;
+  font-size: var(--text-sm);
+}
+
+body.layout-showcase .products-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--store-grid-min)), 1fr));
+  gap: var(--store-grid-gap);
+}
+
+@media (max-width: 900px) {
+  body.layout-editorial .store-info,
+  body.layout-showcase .store-info {
+    display: block;
+    text-align: center;
+  }
+
+  body.layout-editorial .store-hero-featured-product,
+  body.layout-showcase .store-hero-featured-product {
+    max-width: 560px;
+    margin: 0 auto var(--space-6);
+  }
+
+  body.layout-editorial .store-description,
+  body.layout-editorial .store-merchandising-copy,
+  body.layout-showcase .store-description,
+  body.layout-showcase .store-merchandising-copy {
+    margin-inline: auto;
+  }
+
+  body.layout-editorial .product-card,
+  body.layout-editorial .product-card:nth-child(6n + 1) {
+    grid-column: span 6;
+  }
+
+  body.layout-menu .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  body[class*='layout-'] .store-container {
+    gap: var(--space-4);
+  }
+
+  body.layout-market .store-container .products-grid,
+  body.layout-editorial .store-container .products-grid,
+  body.layout-catalog .store-container .products-grid,
+  body.layout-showcase .store-container .products-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    padding: 0;
+  }
+
+  body.layout-market .store-container .product-card,
+  body.layout-editorial .store-container .product-card,
+  body.layout-catalog .store-container .product-card,
+  body.layout-showcase .store-container .product-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.layout-market .store-container .product-card .product-image,
+  body.layout-editorial .store-container .product-card .product-image,
+  body.layout-catalog .store-container .product-card .product-image,
+  body.layout-showcase .store-container .product-card .product-image {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 210px;
+    border-radius: var(--store-card-radius) var(--store-card-radius) 0 0;
+  }
+
+  body.layout-menu .store-container .products-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  body.layout-menu .store-container .product-card {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr);
+    min-height: 144px;
+  }
+
+  body.layout-menu .store-container .product-card .product-image {
+    width: 116px;
+    min-width: 116px;
+    height: 100%;
+    min-height: 144px;
+  }
+
+  body.layout-menu .product-info {
+    padding: var(--space-3);
+  }
+
+  body.layout-menu .product-description,
+  body.layout-menu .product-category {
+    display: none;
+  }
+
+  body.layout-menu .store-container .product-actions .view-product-btn {
+    display: inline-flex;
+    flex: 0 0 var(--control-min-size, 44px);
+    width: var(--control-min-size, 44px);
+    min-width: var(--control-min-size, 44px);
+    padding-inline: 0;
+    justify-content: center;
+  }
+
+  body.layout-menu .view-product-btn span {
+    display: none;
+  }
+
+  body.layout-showcase .store-header {
+    min-height: auto;
+  }
+
+  .store-testimonials-grid,
+  .store-trust-section .store-trust-badges {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Customer view controls take precedence over the merchant's composition. */
+body[class*='layout-'] .store-container .products-grid.list-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+body[class*='layout-'] .store-container .products-grid.list-view .product-card {
+  display: grid;
+  grid-template-columns: clamp(100px, 24vw, 200px) minmax(0, 1fr);
+  min-height: 0;
+}
+
+body[class*='layout-'] .store-container .products-grid.list-view .product-image {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: 160px;
+  aspect-ratio: auto;
+  border-radius: 0;
+}
+
+body[class*='layout-'] .store-container .products-grid.list-view .product-info {
+  min-width: 0;
+}
+
+body[class*='layout-'] .store-container .products-grid.list-view .product-actions .btn {
+  min-width: var(--control-min-size, 44px);
+  min-height: var(--control-min-size, 44px);
+  flex: 1 1 auto;
+}
+
+@media (max-width: 480px) {
+  body[class*='layout-'] .store-container .products-grid.list-view .product-actions .btn {
+    padding-inline: var(--space-2);
+  }
+
+  body[class*='layout-'] .store-container .products-grid.list-view .product-actions .whatsapp-order-btn {
+    flex: 0 0 var(--control-min-size, 44px);
+  }
+}
+
+@media (forced-colors: active) {
+  .store-trust-section,
+  .store-testimonials-section,
+  .store-testimonial-card,
+  body.layout-catalog .store-catalog-section {
+    border: 1px solid CanvasText;
+  }
+}
+
+/* Decorative dashboard thumbnails use the real renderer in a write-blocked
+   frame, with customer controls removed from the captured surface. */
+body[data-store-design-thumbnail='true'] {
+  overflow: hidden !important;
+  pointer-events: none;
+  user-select: none;
+}
+
+body[data-store-design-thumbnail='true'] *,
+body[data-store-design-thumbnail='true'] *::before,
+body[data-store-design-thumbnail='true'] *::after {
+  animation: none !important;
+  scroll-behavior: auto !important;
+  transition: none !important;
+}
+
+body[data-store-design-thumbnail='true'] .cart-icon,
+body[data-store-design-thumbnail='true'] .share-store-btn,
+body[data-store-design-thumbnail='true'] #store-theme-toggle,
+body[data-store-design-thumbnail='true'] .sticky-cart-bar,
+body[data-store-design-thumbnail='true'] .mobile-bottom-nav,
+body[data-store-design-thumbnail='true'] .whatsapp-prominent {
+  display: none !important;
+}
+
+/* Thumbnail crop (landing gallery, Store Studio directions, AI wizard): the
+   captured frame is ~16:10 and a few hundred CSS px wide, so the page must
+   compose as a storefront poster — secondary chrome drops out, the hero
+   compresses, and the first product row lands inside the frame with legible
+   names and prices. The interactive Store Studio preview never sets this
+   attribute and keeps the full-page composition. */
+body[data-store-design-thumbnail='true'] .store-announcement,
+body[data-store-design-thumbnail='true'] .store-trust-section,
+body[data-store-design-thumbnail='true'] .store-contact,
+body[data-store-design-thumbnail='true'] .business-details,
+body[data-store-design-thumbnail='true'] .store-integrations,
+body[data-store-design-thumbnail='true'] .store-merchandising-copy,
+body[data-store-design-thumbnail='true'] .store-hero-featured-product,
+body[data-store-design-thumbnail='true'] .store-search-container,
+body[data-store-design-thumbnail='true'] .view-toggle-container,
+body[data-store-design-thumbnail='true'] .featured-section,
+body[data-store-design-thumbnail='true'] .categories-section,
+body[data-store-design-thumbnail='true'] .store-testimonials-section,
+body[data-store-design-thumbnail='true'] .store-footer,
+body[data-store-design-thumbnail='true'] #order-tracking-section,
+body[data-store-design-thumbnail='true'] .chatbot-fab,
+body[data-store-design-thumbnail='true'] .chatbot-panel {
+  display: none !important;
+}
+
+body[data-store-design-thumbnail='true'] .store-container {
+  gap: var(--space-2) !important;
+  padding: var(--space-2) !important;
+}
+
+body[data-store-design-thumbnail='true'] .store-header {
+  min-height: 0 !important;
+  padding: var(--space-2) var(--space-3) var(--space-1) !important;
+}
+
+body[data-store-design-thumbnail='true'] .store-info {
+  gap: 0.25rem;
+}
+
+body[data-store-design-thumbnail='true'] .store-name {
+  font-size: clamp(1.25rem, 6vw, 1.9rem);
+  line-height: 1.15;
+}
+
+body[data-store-design-thumbnail='true'] .store-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+  font-size: var(--text-xs);
+  line-height: 1.35;
+}
+
+/* Mini-row catalog: the 16:10 crop fits the store identity plus one readable
+   product row (image left, name + price right) instead of full-size cards
+   whose text lands below the frame. */
+body[data-store-design-thumbnail='true'] .store-container .products-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: var(--space-2) !important;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card {
+  display: grid !important;
+  grid-column: auto !important;
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 0;
+  padding: var(--space-2);
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-image {
+  width: 56px !important;
+  min-width: 56px !important;
+  /* Layout presets reserve a 210px min-height for full-size cards; the
+     mini-row cell must win (min-height would beat the explicit height). */
+  min-height: 0 !important;
+  height: 56px !important;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-md);
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-info {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: 0;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-category {
+  font-size: 10px;
+  margin: 0;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+  font-size: var(--text-sm);
+  line-height: 1.3;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-price {
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-actions,
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-stock-label,
+body[data-store-design-thumbnail='true'] .store-container .product-card .product-description {
+  display: none !important;
+}
+
+/* Branded emoji tiles shrink to the mini-row cell; the card itself carries
+   the product name, so the fallback caption is redundant here. */
+body[data-store-design-thumbnail='true'] .store-container .product-media-fallback {
+  padding: var(--space-1);
+  gap: 0;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-media-fallback span {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-media-fallback .product-media-emoji {
+  font-size: 1.5rem;
+}
+
+body[data-store-design-thumbnail='true'] .store-container .product-media-fallback small {
+  display: none;
+}

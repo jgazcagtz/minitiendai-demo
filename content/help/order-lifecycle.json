@@ -1,0 +1,29 @@
+{
+  "id": "order-lifecycle",
+  "category": "sales",
+  "updatedAt": "2026-08-31",
+  "destination": "orders",
+  "translations": {
+    "es": {
+      "title": "Gestionar el ciclo de vida de un pedido",
+      "summary": "Mantén cada pedido en el estado que refleje su avance real y conserva trazabilidad para el cliente.",
+      "body": ["Los cambios de estado ayudan a organizar la operación. No marques un pedido como pagado, enviado o completado hasta verificar el evento correspondiente."],
+      "steps": ["Abre el pedido que quieres atender.", "Comprueba los datos y el estado actual.", "Realiza la acción operativa fuera del cambio de etiqueta cuando corresponda.", "Actualiza el estado y revisa que la línea de tiempo sea correcta."],
+      "keywords": ["estado de pedido", "ciclo de vida", "enviado", "completado", "seguimiento"]
+    },
+    "en": {
+      "title": "Manage an order lifecycle",
+      "summary": "Keep each order in the status that reflects its real progress and preserve traceability for the customer.",
+      "body": ["Status changes help organize operations. Do not mark an order as paid, shipped, or completed until the corresponding event is verified."],
+      "steps": ["Open the order you want to handle.", "Check its details and current status.", "Perform the operational action separately from changing the label when required.", "Update the status and verify that the timeline is correct."],
+      "keywords": ["order status", "lifecycle", "shipped", "completed", "tracking"]
+    },
+    "pt": {
+      "title": "Gerencie o ciclo de vida de um pedido",
+      "summary": "Mantenha cada pedido no status que representa o avanço real e preserve a rastreabilidade para o cliente.",
+      "body": ["Mudanças de status ajudam a organizar a operação. Não marque um pedido como pago, enviado ou concluído antes de verificar o evento correspondente."],
+      "steps": ["Abra o pedido que deseja atender.", "Confira os dados e o status atual.", "Realize a ação operacional separadamente da mudança de etiqueta quando necessário.", "Atualize o status e confirme que a linha do tempo está correta."],
+      "keywords": ["status do pedido", "ciclo de vida", "enviado", "concluído", "rastreamento"]
+    }
+  }
+}

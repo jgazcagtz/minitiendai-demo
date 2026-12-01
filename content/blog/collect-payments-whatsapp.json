@@ -1,0 +1,267 @@
+{
+  "id": "collect-payments-whatsapp",
+  "publishedAt": "2026-10-05",
+  "updatedAt": "2026-10-05",
+  "reviewedAt": "2026-10-05",
+  "category": "online-sales",
+  "author": { "name": "MiniTiendAI", "url": "/kb.html" },
+  "relatedIds": ["first-online-sales", "online-store-whatsapp"],
+  "starter": { "topic": "first-sales", "templateId": "fashion-women", "method": "ai", "storeType": "store" },
+  "translations": {
+    "es": {
+      "slug": "como-cobrar-por-whatsapp",
+      "title": "Cómo cobrar por WhatsApp: transferencia, enlace de pago y efectivo, sin perder ventas",
+      "description": "Guía práctica para cobrar por WhatsApp: transferencia SPEI y comprobantes, efectivo contra entrega, enlaces de pago, anticipos para pedidos hechos y cómo evitar el 'ya te deposité' falso.",
+      "summary": "Cerrar la venta es la mitad; cobrarla bien es la otra. La mayoría de los pedidos por WhatsApp se pierden o se complican justo ahí: en el '¿cómo te deposito?', en el comprobante borroso y en el 'ya te deposité' que nunca llegó. Esta guía ordena las formas de cobro de la más simple a la más completa, con las reglas que protegen tu dinero y no espantan al cliente.",
+      "cta": "Activar cobros en mi tienda",
+      "sections": [
+        {
+          "heading": "El momento incómodo: '¿cómo te pago?'",
+          "paragraphs": [
+            "Todo vendedor por WhatsApp conoce la escena: el cliente ya eligió, ya preguntó el envío, ya dijo 'va'. Y entonces pregunta cómo paga, tú mandas los datos entre mensajes viejos, y el pedido se enfría. Cobrar no es un detalle operativo: es la última milla de la venta, y donde más ventas se caen.",
+            "La buena noticia es que no necesitas nada sofisticado. Necesitas tener decidido —antes de la primera venta— qué formas de cobro aceptas, qué datos exactos mandas y qué regla sigues para liberar la mercancía. Esa claridad es la que cobra."
+          ]
+        },
+        {
+          "heading": "Efectivo contra entrega: el clásico que nunca falla",
+          "paragraphs": [
+            "En venta de barrio, el efectivo contra entrega sigue siendo el rey: sin comisiones, sin filas, sin tecnología. Sus dos reglas: entrega en punto acordado con hora (no 'por la tarde'), y cambio exacto previsto. La frase '¿traes cambio de 500?' resuelta antes del envío evita la devolución de la venta entera.",
+            "Su riesgo es la venta fantasma: el cliente que pide y no está en el punto. Con cliente nuevo, limite el importe de la primera entrega contra pago, o pida un anticipo pequeño. El cliente serio no se ofende; el que se ofende te ahorró el viaje."
+          ]
+        },
+        {
+          "heading": "Transferencia y SPEI: el pan de cada día",
+          "paragraphs": [
+            "La transferencia es la forma de cobro más usada en México para pedidos por WhatsApp. Para que no te dé dolores de cabeza: manda los datos como texto copiable en un solo mensaje —banco, número de cuenta o CLABE interbancaria y nombre del titular—, no como foto de la tarjeta. El cliente copia, pega, transfiere.",
+            "Y la regla que evita el 90% de los problemas: la mercancía sale cuando el pago se refleja, no cuando llega la captura de pantalla. Exprésalo con amabilidad desde el primer pedido —'en cuanto se refleje te lo mando'— y nunca tendrás que discutirlo. Las transferencias entre bancos distintos pueden tardar; avisarlo es parte del trato."
+          ],
+          "bullets": [
+            "CLABE de 18 dígitos como texto copiable, en un solo mensaje",
+            "Titular de la cuenta a tu nombre: genera confianza",
+            "Entrega tras el reflejo, no tras la captura: dicho con calma, siempre",
+            "Monto exacto: pide que el cliente incluya los centavos o su nombre en el concepto para ubicar el pago"
+          ]
+        },
+        {
+          "heading": "Enlace de pago: cobrar con tarjeta sin ser empresa gigante",
+          "paragraphs": [
+            "Cuando el cliente no tiene efectivo ni quiere transferir, el enlace de pago resuelve: le mandas un link, paga con tarjeta o desde su app bancaria, y tú recibes el aviso. Puedes generarlos desde las apps de cobro individuales (los vendedores usan cuentas de Mercado Pago, PayPal y similares) sin montar una tienda formal.",
+            "Ten presente que cada cobro con tarjeta lleva comisión y, a veces, retención de días. Úsalo cuando suma —tickets medianos, clientes nuevos, distancia— y no para la venta de 80 pesos donde la comisión se come el margen. Publica en tu catálogo qué formas de pago aceptas: el cliente que sabe cómo pagar compra más rápido."
+          ]
+        },
+        {
+          "heading": "Anticipos: cómo cobrar pedidos hechos sin espantar",
+          "paragraphs": [
+            "Pasteles por encargo, piñatas con nombre, pedidos especiales de temporada: ahí el anticipo no es desconfianza, es método. La práctica que funciona en todo negocio por encargo: 50% para agendar la producción y 50% contra entrega. Lo dice la tradición repostera de todo México y lo entiende cualquier clienta.",
+            "El anticipo también ordena tu agenda: se elabora lo que está apartado, no lo que 'ya casi seguro' piden. Con pedidos caros de temporada —Día de las Madres, Buen Fin, Navidad— el anticipo es la diferencia entre vender con ganancia y quedarte con inventario huérfano."
+          ]
+        },
+        {
+          "heading": "El registro que sí llevas: quién pagó, quién debe, qué se entregó",
+          "paragraphs": [
+            "El negocio de WhatsApp sin registro acaba en el error: dos 'Maries' y no sabes cuál pagó. No necesitas un sistema: una nota con nombre, pedido, monto, forma de pago y estado (apartado, pagado, entregado) por cada pedido. El catálogo con carrito ya te da la mitad: el pedido llega escrito, tú solo anotas el pago.",
+            "Cierra el día con dos preguntas: ¿todo lo entregado está cobrado? ¿todo lo cobrado está entregado? Si las dos respuestas son sí, el negocio está sano aunque el día haya sido alocado."
+          ],
+          "links": [
+            { "href": "/que-es-minitiendai/", "label": "Recibir pedidos ordenados por WhatsApp con tu catálogo" },
+            { "href": "/blog/conseguir-primeras-ventas-online/", "label": "Cómo conseguir tus primeras ventas online" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Qué es mejor: efectivo, transferencia o enlace de pago?",
+          "answer": "El que cierre la venta sin comerse tu margen. Efectivo para entregas en persona y tickets chicos; transferencia para pedidos medianos y clientes de confianza (sin comisión, pero con tiempo de reflejo); enlace de pago para tickets medianos y clientes nuevos que no traen efectivo (cobra comisión, pero cierra). Publica las tres en tu catálogo y deja que el cliente elija."
+        },
+        {
+          "question": "¿Cómo sé que la transferencia sí llegó si el cliente manda captura?",
+          "answer": "La captura no es el pago. Revisa el reflejo en tu app bancaria antes de entregar o enviar, y dilo desde el primer pedido como regla del negocio, no como desconfianza personal: 'en cuanto se refleja, te lo mando'. Si el cliente urge, sugiérale transferencia entre cuentas del mismo banco, que refleja al instante."
+        },
+        {
+          "question": "¿Puedo cobrar con tarjeta sin estar dado de alta como empresa?",
+          "answer": "Sí, a través de las apps de cobro individuales que operan con cuenta personal (Mercado Pago, PayPal y similares): generas un enlace o cobro con QR y el dinero llega a tu cuenta, con comisión por transacción. Si tu volumen crece, la formalización fiscal termina conviniendo; para empezar, estas apps resuelven."
+        },
+        {
+          "question": "¿Cuánto anticipo pedir por un pedido hecho?",
+          "answer": "La práctica estándar es 50% para agendar la producción y 50% contra entrega. En pedidos con material caro o fechas de temporada alta, el anticipo puede subir. Exprésalo como método de trabajo —el que encarga pasteles lo espera— y no como sospecha del cliente."
+        }
+      ],
+      "answer": "Para cobrar por WhatsApp decide y publica tus formas de pago: efectivo contra entrega con punto y hora acordados, transferencia con CLABE copiable en un solo mensaje y entrega solo cuando el pago se refleja (no con la captura), enlace de pago de app de cobro para tickets medianos o clientes nuevos, y 50% de anticipo en pedidos hechos. Lleva registro por pedido: monto, forma de pago y estado.",
+      "sources": [
+        { "href": "https://www.banxico.org.mx/", "label": "Banco de México, sistemas de pago SPEI y transferencias" },
+        { "href": "https://www.profeco.gob.mx/", "label": "PROFECO, buenas prácticas en ventas a distancia" },
+        { "href": "/que-es-minitiendai/", "label": "MiniTiendAI, catálogos con pedidos por WhatsApp" }
+      ]
+    },
+    "en": {
+      "slug": "how-to-collect-payments-whatsapp",
+      "title": "How to collect payments on WhatsApp: transfers, payment links, and cash without losing sales",
+      "description": "A practical guide to collecting payments on WhatsApp: SPEI transfers and receipts, cash on delivery, payment links, deposits for made-to-order work, and avoiding the fake 'I already sent it'.",
+      "summary": "Closing the sale is half the job; collecting it well is the other half. Most WhatsApp orders don't die on interest — they die on 'how do I pay you?', the blurry receipt, and the 'I already sent it' that never arrived. This guide orders the payment methods from simplest to most complete, with the rules that protect your money without scaring customers off.",
+      "cta": "Set up payments for my store",
+      "sections": [
+        {
+          "heading": "The awkward moment: 'how do I pay?'",
+          "paragraphs": [
+            "Every WhatsApp seller knows the scene: the customer picked the product, asked about shipping, said 'I'll take it'. Then they ask how to pay, you send bank details buried in old messages, and the order goes cold. Collecting isn't an operational detail: it's the last mile of the sale, and where most sales fall.",
+            "The good news: you don't need anything sophisticated. You need to decide — before the first sale — which payment methods you accept, which exact details you send, and what rule governs releasing the goods. That clarity is what gets you paid."
+          ]
+        },
+        {
+          "heading": "Cash on delivery: the classic that never fails",
+          "paragraphs": [
+            "In neighborhood selling, cash on delivery still reigns: no fees, no lines, no technology. Its two rules: deliver at an agreed point with an agreed time (not 'sometime in the afternoon'), and have change ready. Solving 'do you have change for 500?' before the trip avoids losing the entire sale at the door.",
+            "Its risk is the phantom sale: the customer who orders and isn't there. With new customers, cap the amount of the first cash-on-delivery order, or ask a small deposit. Serious customers aren't offended; the offended one just saved you the trip."
+          ]
+        },
+        {
+          "heading": "Bank transfer: the daily bread",
+          "paragraphs": [
+            "In Mexico, the transfer is the most-used payment method for WhatsApp orders. To keep it painless: send your details as copyable text in a single message — bank, account number or 18-digit CLABE, and account holder name — never as a photo of your card. The customer copies, pastes, pays.",
+            "And the rule that prevents 90% of problems: goods ship when the payment clears, not when the screenshot arrives. Say it kindly from the first order — 'as soon as it clears, I'll send it' — and you'll never have to argue it. Transfers between different banks can take hours; announcing that is part of the deal."
+          ],
+          "bullets": [
+            "The 18-digit CLABE as copyable text, in one message",
+            "Account in your own name: it builds trust",
+            "Delivery after the transfer clears, not after the screenshot — said calmly, every time",
+            "Exact amount: ask customers to include cents or their name as reference so you can match the payment"
+          ]
+        },
+        {
+          "heading": "Payment links: taking cards without being a big company",
+          "paragraphs": [
+            "When the customer has no cash and doesn't want to transfer, the payment link solves it: you send a link, they pay by card or from their banking app, and you get notified. Individual seller apps (Mercado Pago, PayPal, and similar) generate them without setting up a formal store.",
+            "Keep in mind that every card charge carries a fee and sometimes a holding period. Use it when it adds up — medium tickets, new customers, distance — and not for the 80-peso sale where the fee eats the margin. List your accepted payment methods in your catalog: customers who know how to pay buy faster."
+          ]
+        },
+        {
+          "heading": "Deposits: charging made-to-order work without scaring anyone",
+          "paragraphs": [
+            "Custom cakes, name piñatas, special seasonal orders: there, a deposit isn't distrust, it's method. The practice that works across made-to-order businesses: 50% to book the production slot, 50% on delivery. Bakeries across Mexico have run on it forever, and every customer understands it.",
+            "The deposit also organizes your calendar: you produce what's reserved, not what's 'almost surely' ordered. In expensive seasonal rushes — Mother's Day, Buen Fin, Christmas — the deposit is the difference between selling at a profit and being stuck with orphan inventory."
+          ]
+        },
+        {
+          "heading": "The ledger you do keep: who paid, who owes, what shipped",
+          "paragraphs": [
+            "A WhatsApp business without records ends in error: two Marias and you don't know which one paid. You don't need a system: one note per order with name, order, amount, payment method, and status (reserved, paid, delivered). A cart catalog gives you half of it — the order arrives written; you just log the payment.",
+            "Close each day with two questions: is everything delivered collected? Is everything collected delivered? If both answers are yes, the business is healthy even if the day was chaos."
+          ],
+          "links": [
+            { "href": "/en/what-is-minitiendai/", "label": "Receive organized WhatsApp orders with your catalog" },
+            { "href": "/en/blog/get-first-online-sales/", "label": "How to get your first online sales" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Which is better: cash, transfer, or payment link?",
+          "answer": "Whichever closes the sale without eating your margin. Cash for in-person delivery and small tickets; transfer for medium orders and trusted customers (no fee, but clearing time); payment link for medium tickets and new customers without cash (fees apply, but it closes). List all three in your catalog and let the customer choose."
+        },
+        {
+          "question": "How do I know the transfer actually arrived if the customer sends a screenshot?",
+          "answer": "The screenshot is not the payment. Check that it clears in your banking app before delivering or shipping, and frame it as a business rule from the first order, not personal distrust: 'as soon as it clears, I'll send it'. If the customer is in a hurry, suggest a transfer between accounts at the same bank, which clears instantly."
+        },
+        {
+          "question": "Can I take card payments without being a registered company?",
+          "answer": "Yes, through individual seller apps that work with personal accounts (Mercado Pago, PayPal, and similar): you generate a link or QR charge and the money lands in your account, with a per-transaction fee. As volume grows, formalizing eventually pays off; to start, these apps solve it."
+        },
+        {
+          "question": "How much deposit should I ask for made-to-order work?",
+          "answer": "The standard practice is 50% to book production and 50% on delivery. For orders with expensive materials or high-season dates, the deposit can rise. Present it as how you work — anyone who orders custom cakes expects it — not as suspicion of the customer."
+        }
+      ],
+      "answer": "To collect payments on WhatsApp, decide and publish your methods: cash on delivery with an agreed point and time; transfers with a copyable CLABE in a single message, delivering only once the payment clears (not on the screenshot); payment links from a seller app for medium tickets or new customers; and 50% deposits on made-to-order work. Keep a per-order ledger: amount, method, status.",
+      "sources": [
+        { "href": "https://www.banxico.org.mx/", "label": "Banco de México, SPEI and payment systems" },
+        { "href": "https://www.profeco.gob.mx/", "label": "PROFECO, good practices in remote sales" },
+        { "href": "/en/what-is-minitiendai/", "label": "MiniTiendAI, catalogs with WhatsApp orders" }
+      ]
+    },
+    "pt": {
+      "slug": "como-receber-pagamentos-pelo-whatsapp",
+      "title": "Como receber pagamentos pelo WhatsApp: PIX, cartão e dinheiro, sem perder vendas",
+      "description": "Guia prático para receber pelo WhatsApp no Brasil: PIX e comprovante, dinheiro na entrega, link de pagamento, sinal para encomendas e como não cair no 'já fiz o PIX' que não chegou.",
+      "summary": "Fechar a venda é metade; receber bem é a outra. A maioria dos pedidos pelo WhatsApp não morre no interesse — morre no 'como eu pago?', no comprovante embaçado e no 'já fiz o PIX' que nunca chegou. No Brasil o PIX resolveu boa parte disso, mas cada forma de receber tem sua regra. Este guia organiza do mais simples ao mais completo, com as regras que protegem o seu dinheiro sem espantar o cliente.",
+      "cta": "Ativar recebimentos na minha loja",
+      "sections": [
+        {
+          "heading": "O momento constrangedor: 'como eu te pago?'",
+          "paragraphs": [
+            "Todo vendedor de WhatsApp conhece a cena: o cliente já escolheu, já perguntou o frete, já disse 'fechado'. Aí pergunta como paga, você manda a chave entre mensagens velhas e o pedido esfria. Receber não é detalhe operacional: é a última milha da venda, e é onde mais venda cai.",
+            "A boa notícia: você não precisa de nada sofisticado. Precisa decidir — antes da primeira venda — quais formas de recebimento aceita, quais dados exatos manda e qual regra segue para liberar a mercadoria. Essa clareza é a que recebe."
+          ]
+        },
+        {
+          "heading": "Dinheiro na entrega: o clássico que nunca falha",
+          "paragraphs": [
+            "Na venda de bairro, dinheiro na entrega segue reinando: sem taxa, sem fila, sem tecnologia. As duas regras: entregar em ponto combinado com hora (não 'à tarde'), e troco previsto. O 'você tem troco de 100?' resolvido antes do envio evita perder a venda inteira na porta.",
+            "O risco é a venda fantasma: o cliente que pede e não está no ponto. Com cliente novo, limite o valor da primeira entrega ou peça um sinal pequeno. Cliente sério não se ofende; o que se ofende te poupou a viagem."
+          ]
+        },
+        {
+          "heading": "PIX: o padrão brasileiro que simplificou tudo",
+          "paragraphs": [
+            "No Brasil, o PIX virou a forma padrão de receber pedido pelo WhatsApp: cai na hora, de graça para pessoa física, a qualquer hora do dia. Para aproveitar bem: mande a chave PIX como texto copiável em uma única mensagem —chave CPF, telefone, e-mail ou aleatória—, e se usar a aleatória, avise que é aquela mesmo, para ninguém desconfiar de código grande.",
+            "E a regra que evita 90% dos problemas: mercadoria sai quando o PIX cai na sua conta, não quando chega o print. Diga com naturalidade desde o primeiro pedido —'assim que cair aqui eu já te confirmo'— e nunca vai precisar discutir. PIX cai em segundos; a espera longa é sinal de print antigo ou edição."
+          ],
+          "bullets": [
+            "Chave PIX como texto copiável, em uma só mensagem",
+            "Conta no seu nome: gera confiança e evita problema fiscal alheio",
+            "Entrega quando cair na conta, não quando chegar o print",
+            "Confira o valor antes de confirmar: print cortado já enganou muita gente"
+          ]
+        },
+        {
+          "heading": "Link de pagamento: cartão sem ser empresa grande",
+          "paragraphs": [
+            "Quando o cliente não tem dinheiro na hora nem quer sair do cartão, o link resolve: você manda um link, ele paga no cartão ou no app do banco e você recebe o aviso. As maquininhas e apps de cobrança para pessoa física geram link ou QR sem loja formal.",
+            "Lembre que cada cobrança no cartão tem taxa e, às vezes, repasse em dias. Use quando vale a pena — tickets médios, clientes novos, venda a distância — e não na venda de R$ 20 em que a taxa come a margem. Publique no catálogo quais formas aceita: cliente que sabe como paga compra mais rápido."
+          ]
+        },
+        {
+          "heading": "Sinal: como cobrar encomenda sem espantar",
+          "paragraphs": [
+            "Bolo por encomenda, cesta personalizada, peça sob medida: aí o sinal não é desconfiança, é método. A prática que funciona em todo negócio de encomenda: 50% para agendar a produção e 50% na entrega. É o jeito que as confeiteiras do Brasil inteiro sempre trabalharam e qualquer cliente entende.",
+            "O sinal também organiza a agenda: produz o que está reservado, não o que 'quase certeza' vão pedir. Em datas caras —Dia das Mães, Black Friday, Natal— o sinal é a diferença entre vender com margem e ficar com estoque órfão."
+          ]
+        },
+        {
+          "heading": "O controle que você precisa levar: quem pagou, quem deve, o que saiu",
+          "paragraphs": [
+            "Negócio de WhatsApp sem controle termina em erro: duas 'Marias' e você não sabe qual pagou. Não precisa de sistema: uma nota por pedido com nome, pedido, valor, forma de recebimento e situação (reservado, pago, entregue). O catálogo com carrinho já dá a metade: o pedido chega escrito, você só anota o pagamento.",
+            "Feche o dia com duas perguntas: tudo que saiu foi pago? Tudo que foi pago saiu? Se as duas respostas forem sim, o negócio está saudável mesmo que o dia tenha sido corrido."
+          ],
+          "links": [
+            { "href": "/pt/o-que-e-minitiendai/", "label": "Receber pedidos organizados pelo WhatsApp com seu catálogo" },
+            { "href": "/pt/blog/conseguir-primeiras-vendas-online/", "label": "Como conseguir as primeiras vendas online" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Qual é melhor: dinheiro, PIX ou link de pagamento?",
+          "answer": "O que fechar a venda sem comer a margem. Dinheiro para entrega em pessoa e tickets pequenos; PIX para a maioria dos pedidos — cai na hora e não tem taxa para pessoa física; link de pagamento para tickets médios e clientes novos que querem cartão, lembrando da taxa. Publique as opções no catálogo e deixe o cliente escolher."
+        },
+        {
+          "question": "Como sei que o PIX caiu se o cliente manda print?",
+          "answer": "O print não é o pagamento. Confirme na sua conta antes de entregar ou enviar e trate como regra do negócio, não desconfiança pessoal: 'assim que cair aqui eu te confirmo'. PIX cai em segundos; atraso longo é sinal de print antigo ou editado. E confira o valor no print: print cortado já enganou muita gente."
+        },
+        {
+          "question": "Posso receber no cartão sem ter empresa?",
+          "answer": "Sim, pelas maquininhas e apps de cobrança para pessoa física ou mei: você gera link ou QR e o valor cai na sua conta, com taxa por transação. Conforme o volume cresce, formalizar como MEI costuma valer a pena; para começar, esses apps resolvem."
+        },
+        {
+          "question": "Quanto de sinal pedir numa encomenda?",
+          "answer": "A prática padrão é 50% para agendar a produção e 50% na entrega. Em encomendas com material caro ou de alta temporada, o sinal pode subir. Apresente como o seu jeito de trabalhar — quem encomenda bolo espera isso — e não como suspeita do cliente."
+        }
+      ],
+      "answer": "Para receber pelo WhatsApp no Brasil, decida e publique suas formas: dinheiro na entrega com ponto e hora combinados; PIX com chave copiável em uma só mensagem, entregando quando cair na conta e não no print, conferindo sempre o valor; link de pagamento por app de cobrança para tickets médios ou clientes novos; e sinal de 50% em encomendas. Leve um controle por pedido: valor, forma e situação.",
+      "sources": [
+        { "href": "https://www.bcb.gov.br/", "label": "Banco Central do Brasil, PIX e meios de pagamento" },
+        { "href": "https://www.sebrae.com.br/", "label": "Sebrae, recebimentos para pequenos negócios" },
+        { "href": "/pt/o-que-e-minitiendai/", "label": "MiniTiendAI, catálogos com pedidos pelo WhatsApp" }
+      ]
+    }
+  }
+}

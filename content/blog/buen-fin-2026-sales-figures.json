@@ -1,0 +1,359 @@
+{
+  "id": "buen-fin-2026-sales-figures",
+  "publishedAt": "2026-10-18",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "ecommerce-best-practices",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "ecommerce-mexico-2026",
+    "buen-fin-2026-guide"
+  ],
+  "starter": {
+    "topic": "first-sales",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "buen-fin-2026-cifras-ventas-online",
+      "title": "Buen Fin 2026: cifras de ventas online por edición",
+      "description": "Qué es el Buen Fin, cuánto se vendió en línea en cada edición según la AMVO y qué significa para una tienda pequeña en 2026 (13 al 17 de noviembre).",
+      "summary": "El Buen Fin 2026 se celebra del 13 al 17 de noviembre. Las ventas online del evento crecen a doble dígito cada edición: 45.9 mil millones de pesos en 2025, un tercio más que en 2024, según la AMVO. Aquí están las cifras verificadas edición por edición, sus fuentes, y lo que implican para una tienda pequeña.",
+      "cta": "Preparar mi tienda para el Buen Fin",
+      "sections": [
+        {
+          "heading": "Qué es el Buen Fin (y de dónde salen las cifras)",
+          "paragraphs": [
+            "El Buen Fin es el evento de promociones coordinado entre el gobierno mexicano y la iniciativa privada, activo desde 2011: unos días al año en los que Participan cadenas, tiendas medianas y negocios pequeños con descuentos supervisados por la PROFECO para que sean reales. En la práctica, es el Black Friday de México, con una diferencia clave para un negocio pequeño: el registro oficial es gratuito y está abierto a cualquier comercio con obligaciones fiscales al corriente.",
+            "Las cifras de este artículo vienen de la AMVO (Asociación Mexicana de Venta Online), que publica los resultados de cada edición junto con la Secretaría de Economía, y del sitio oficial del evento. Cada número lleva su fuente; donde solo hay estimación, se dice. No repetimos cifras de prensa que no coinciden con el reporte original."
+          ]
+        },
+        {
+          "heading": "Fechas de la edición 2026",
+          "paragraphs": [
+            "El Buen Fin 2026 se celebra del viernes 13 al martes 17 de noviembre: cinco días oficiales, uno más que el formato tradicional de cuatro. El registro de comercios en la plataforma oficial va del 8 de septiembre al 12 de noviembre y es gratuito; los comercios registrados entran al listado del evento y las compras con medios electrónicos participan en el sorteo del SAT. El lunes 16 es día inhábil en México, así que la ventana efectiva de compra suele estirarse hacia el puente."
+          ]
+        },
+        {
+          "heading": "Las cifras de ventas online, edición por edición",
+          "paragraphs": [
+            "La serie que importa para una tienda pequeña es la del canal online, porque es donde juega. Según la AMVO, las ventas en línea durante el Buen Fin pasaron de 23.7 mil millones de pesos en 2022 a 45.9 mil millones en 2025, un crecimiento de 31 por ciento solo en el último año. La cifra de 2024 no se publicó desglosada con el mismo método; como estimación a partir del crecimiento reportado para 2025, habría rondado los 35 mil millones de pesos.",
+            "El total del evento (tiendas físicas más online) fue de 219 mil millones de pesos en 2025, 26.6 por ciento arriba de 2024, con 216 mil comercios Participando y 307.1 millones de visitas a sitios de los participantes —56 por ciento más que el año anterior. El canal online ya representa alrededor de una quinta parte de las ventas del evento."
+          ],
+          "bullets": [
+            "2022: 23.7 mil millones de pesos en ventas online (AMVO)",
+            "2024: sin cifra oficial desglosada; estimación de alrededor de 35 mil millones a partir del +31% reportado para 2025",
+            "2025: 45.9 mil millones de pesos online (+31% vs 2024), 21% de los 219 mil millones del evento (AMVO)",
+            "2025: 216 mil comercios Participando y 307.1 millones de visitas a sitios (+56%)",
+            "2026: resultados pendientes; se publicarán semanas después del evento"
+          ]
+        },
+        {
+          "heading": "Qué espera el comprador en 2026",
+          "paragraphs": [
+            "Para la edición 2026, el estudio previo de la AMVO (publicado el 7 de octubre de 2026) reporta que 77 por ciento de los consumidores encuestados considera probable o muy probable comprar durante el evento; tres de cada cuatro ya participaron en ediciones anteriores y uno de cada cuatro planea comprar por primera vez. En canales, 62 por ciento planea mezclar online y tienda física, 25 por ciento compraría solo online y 13 por ciento solo en tienda.",
+            "Las categorías con mayor intención de compra: moda (38 por ciento), electrónicos (30), belleza (27), electrodomésticos (24) y celulares (21). Si vendes en esos ramos, la demanda del evento ya está anunciada; si vendes otra cosa, la ventaja del Buen Fin es otra: el cliente llega con la cartera abierta y esperando descuentos en todas partes."
+          ]
+        },
+        {
+          "heading": "Qué significan las cifras para una tienda pequeña",
+          "paragraphs": [
+            "Primero: el canal online del evento crece más rápido que el total, y un negocio pequeño compite justo ahí, en el catálogo de WhatsApp con enlace propio, no en el piso de una cadena. Segundo: los 307 millones de visitas a sitios de comercios dicen que la gente explora antes de comprar; tu catálogo publicado desde octubre es lo que puede aparecer en esa exploración. Tercero: una quinta parte de las ventas del evento ya es online, y esa fracción es la parte a la que un negocio con tienda en internet puede aspirar sin pelear con la logística de las grandes superficies.",
+            "Ninguna cifra garantiza tu venta: la concentran. La diferencia la sigue haciendo lo operativo —respuesta rápida, oferta con margen real, entrega cumplida— y eso está en tus manos, no en las cifras del evento."
+          ]
+        },
+        {
+          "heading": "Cómo usar estas cifras al preparar tu edición",
+          "paragraphs": [
+            "Convierte los números en decisiones: si la intención de compra concentra moda y electrónicos, arma tus ofertas ahí primero. Si un cuarto de los compradores será primera vez, deja visible la explicación de cómo pedir y cómo pagar, no solo el descuento. Y si tu categoría no está en el top, usa el evento como campaña de captación de contactos: el comprador de Buen Fin que te conoce en noviembre compra en diciembre.",
+            "Para el contexto más amplio del comercio electrónico mexicano —tamaño anual del canal, Hot Sale, reparto por categoría—, revisa el análisis general de cifras del e-commerce en México, y para la parte operativa, la guía de preparación y la de ofertas concretas por WhatsApp."
+          ],
+          "links": [
+            {
+              "href": "/blog/ecommerce-mexico-2026-cifras/",
+              "label": "E-commerce en México 2026: cifras y tendencias"
+            },
+            {
+              "href": "/blog/guia-buen-fin-2026-tienda-online/",
+              "label": "Guía con fechas para preparar tu tienda"
+            },
+            {
+              "href": "/blog/ofertas-descuentos-buen-fin-whatsapp/",
+              "label": "Cómo armar ofertas de Buen Fin por WhatsApp"
+            },
+            {
+              "href": "/blog/que-vender-por-whatsapp/",
+              "label": "Qué vender por WhatsApp y cómo elegir"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuánto se vendió en línea en el Buen Fin 2025?",
+          "answer": "45.9 mil millones de pesos, 31 por ciento más que en 2024, según la AMVO. Representó alrededor del 21 por ciento de los 219 mil millones de pesos que movió el evento completo entre canal físico y online."
+        },
+        {
+          "question": "¿Cuándo es el Buen Fin 2026?",
+          "answer": "Del viernes 13 al martes 17 de noviembre de 2026, según el sitio oficial del evento. Cinco días oficiales; el registro gratuito de comercios cierra el 12 de noviembre."
+        },
+        {
+          "question": "¿Las cifras del Buen Fin incluyen a negocios pequeños?",
+          "answer": "El reporte de la AMVO cubre las ventas de los comercios Participantes, que en 2025 fueron 216 mil, desde cadenas hasta negocios pequeños registrados en la plataforma oficial. Las cifras agregadas no se desglosan por tamaño de negocio."
+        },
+        {
+          "question": "¿Conviene participar si mi negocio es muy pequeño?",
+          "answer": "El registro es gratuito y la demanda está concentrada, así que el costo de participar es tu margen en las ofertas, no una cuota. Define dos o tres ofertas con la resta de margen hecha, publica tu catálogo antes de noviembre y asegura respuesta rápida por WhatsApp; eso está al alcance de un negocio de barrio."
+        }
+      ],
+      "answer": "Las ventas online del Buen Fin sumaron 45.9 mil millones de pesos en 2025 (+31% vs 2024) sobre un total de evento de 219 mil millones, según la AMVO. La edición 2026 es del 13 al 17 de noviembre con registro gratuito de comercios hasta el 12 de noviembre; para una tienda pequeña, las cifras dicen que el canal online del evento crece a doble dígito y concentra demanda lista para comprar.",
+      "sources": [
+        {
+          "href": "https://blog.amvo.org.mx/blog/pulso-el-buen-fin-2026-los-datos-clave-para-la-toma-de-decisiones-en-el-ecommerce-mexicano",
+          "label": "AMVO, Pulso El Buen Fin 2026 (7 de octubre de 2026): resultados 2025 e intención de compra 2026"
+        },
+        {
+          "href": "https://retailers.mx/compras-digitales-durante-el-buen-fin-2025-alcanzan-45-9-mmdp",
+          "label": "Retailers.mx, Compras digitales del Buen Fin 2025 (45.9 mmdp)"
+        },
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, sitio oficial: fechas 2026 y registro de comercios"
+        },
+        {
+          "href": "/blog/ecommerce-mexico-2026-cifras/",
+          "label": "MiniTiendAI, e-commerce en México 2026: cifras"
+        }
+      ]
+    },
+    "en": {
+      "slug": "buen-fin-2026-online-sales-figures",
+      "title": "Buen Fin 2026: online sales figures by edition",
+      "description": "What Buen Fin is, how much was sold online each edition per AMVO, and what the verified numbers mean for a small store ahead of Nov 13-17, 2026.",
+      "summary": "Buen Fin 2026 — Mexico's biggest sales event, its Black Friday — runs November 13–17. Online sales for the event grow at double digits every edition: 45.9 billion pesos in 2025, a third more than 2024, per AMVO. Here are the verified figures edition by edition, their sources, and what they mean for a small store.",
+      "cta": "Get my store ready",
+      "sections": [
+        {
+          "heading": "What Buen Fin is (and where the figures come from)",
+          "paragraphs": [
+            "Buen Fin is Mexico's coordinated sales event, run by the federal government together with industry since 2011: a few days each year when chains, mid-size stores, and small businesses run discounts supervised by the consumer protection agency PROFECO so they stay real. In practice it is Mexico's Black Friday, with one key difference for a small business: official registration is free and open to any business current on its tax obligations.",
+            "The figures in this article come from AMVO (the Mexican online sales association), which publishes each edition's results together with the Economy Ministry, and from the official event site. Every number carries its source; where there is only an estimate, it says so. We don't repeat press figures that don't match the original report."
+          ]
+        },
+        {
+          "heading": "Dates for the 2026 edition",
+          "paragraphs": [
+            "Buen Fin 2026 runs Friday November 13 through Tuesday November 17: five official days, one more than the traditional four-day format. Merchant registration on the official platform runs September 8 to November 12 and is free; registered merchants get listed in the event directory and electronic purchases at their stores enter the tax agency's raffle. Monday the 16th is a public holiday in Mexico, so the effective buying window usually stretches over the long weekend."
+          ]
+        },
+        {
+          "heading": "Online sales figures, edition by edition",
+          "paragraphs": [
+            "The series that matters to a small store is the online channel, because that's where it plays. Per AMVO, online sales during Buen Fin went from 23.7 billion pesos in 2022 to 45.9 billion in 2025, a 31 percent jump in the last year alone. The 2024 figure wasn't published broken out under the same method; as an estimate derived from the growth reported for 2025, it would have been around 35 billion pesos.",
+            "The event total (physical stores plus online) was 219 billion pesos in 2025, up 26.6 percent from 2024, with 216,000 participating merchants and 307.1 million visits to participants' sites — 56 percent more than the prior year. The online channel already represents roughly one fifth of event sales."
+          ],
+          "bullets": [
+            "2022: 23.7 billion pesos in online sales (AMVO)",
+            "2024: no official break-out; estimated around 35 billion from the +31% reported for 2025",
+            "2025: 45.9 billion pesos online (+31% vs 2024), 21% of the event's 219 billion total (AMVO)",
+            "2025: 216,000 participating merchants and 307.1 million site visits (+56%)",
+            "2026: results pending; published weeks after the event"
+          ]
+        },
+        {
+          "heading": "What shoppers expect in 2026",
+          "paragraphs": [
+            "For the 2026 edition, AMVO's pre-event study (published October 7, 2026) reports that 77 percent of surveyed consumers consider it probable or very probable they'll buy during the event; three in four participated in previous editions and one in four plans to buy for the first time. By channel, 62 percent plan to mix online and physical stores, 25 percent would buy online only, and 13 percent in-store only.",
+            "The categories with the highest purchase intent: fashion (38 percent), electronics (30), beauty (27), home appliances (24), and phones (21). If you sell in those categories, the event's demand is already announced; if you sell something else, Buen Fin's advantage is different: customers arrive with open wallets expecting deals everywhere."
+          ]
+        },
+        {
+          "heading": "What the figures mean for a small store",
+          "paragraphs": [
+            "First: the event's online channel grows faster than its total, and a small business competes exactly there — in a WhatsApp catalog on its own link, not on a big-box sales floor. Second: 307 million visits to merchants' sites means people browse before buying; a catalog live since October is what can surface in that browsing. Third: one fifth of event sales are already online, and that fraction is the part an internet-first business can reach without fighting the logistics of large retailers.",
+            "No figure guarantees your sale; it concentrates it. The difference still comes from operations — fast replies, offers with real margin, deliveries that happen — and that is in your hands, not in the event's numbers."
+          ]
+        },
+        {
+          "heading": "How to use these numbers for your edition",
+          "paragraphs": [
+            "Turn figures into decisions: if purchase intent concentrates in fashion and electronics, build your first offers there. If a quarter of buyers will be first-timers, make how-to-order and how-to-pay visible, not just the discount. And if your category isn't in the top list, use the event as a contact-capture campaign: the customer who meets you in November buys in December — the same logic that applies to your local Black Friday.",
+            "For the broader context of Mexican e-commerce — annual market size, Hot Sale, category split — see the full Mexico e-commerce figures analysis, and for the operational side, the prep checklist and the WhatsApp offers guide."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/ecommerce-in-mexico-2026-statistics/",
+              "label": "E-commerce in Mexico 2026: numbers and trends"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-online-store-prep/",
+              "label": "The dated checklist to prep your store"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-deals-whatsapp/",
+              "label": "How to set up event offers on WhatsApp"
+            },
+            {
+              "href": "/en/blog/what-to-sell-on-whatsapp/",
+              "label": "What to sell on WhatsApp and how to pick"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How much was sold online during Buen Fin 2025?",
+          "answer": "45.9 billion pesos, 31 percent more than 2024, per AMVO. That was about 21 percent of the 219 billion pesos the whole event moved across physical and online channels."
+        },
+        {
+          "question": "When is Buen Fin 2026?",
+          "answer": "Friday November 13 to Tuesday November 17, 2026, per the official event site. Five official days; free merchant registration closes November 12."
+        },
+        {
+          "question": "Do the Buen Fin figures include small businesses?",
+          "answer": "AMVO's report covers sales from participating merchants — 216,000 in 2025 — ranging from chains to small businesses registered on the official platform. The aggregate figures aren't broken out by business size."
+        },
+        {
+          "question": "Is it worth participating with a very small business?",
+          "answer": "Registration is free and demand is concentrated, so your cost of participating is your offer margin, not a fee. Define two or three offers with the margin math done, publish your catalog before November, and guarantee fast WhatsApp replies; that's within reach of a neighborhood business."
+        }
+      ],
+      "answer": "Buen Fin online sales reached 45.9 billion pesos in 2025 (+31% vs 2024) out of a 219-billion-peso event total, per AMVO. The 2026 edition runs November 13–17 with free merchant registration until November 12; for a small store, the figures show the event's online channel growing at double digits with demand ready to buy.",
+      "sources": [
+        {
+          "href": "https://blog.amvo.org.mx/blog/pulso-el-buen-fin-2026-los-datos-clave-para-la-toma-de-decisiones-en-el-ecommerce-mexicano",
+          "label": "AMVO, Pulso El Buen Fin 2026 (October 7, 2026): 2025 results and 2026 purchase intent"
+        },
+        {
+          "href": "https://retailers.mx/compras-digitales-durante-el-buen-fin-2025-alcanzan-45-9-mmdp",
+          "label": "Retailers.mx, Buen Fin 2025 digital sales (45.9 bn MXN)"
+        },
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, official site: 2026 dates and merchant registration"
+        },
+        {
+          "href": "/en/blog/ecommerce-in-mexico-2026-statistics/",
+          "label": "MiniTiendAI, e-commerce in Mexico 2026: figures"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "buen-fin-2026-numeros-vendas-online",
+      "title": "Buen Fin 2026: números das vendas online",
+      "description": "O que é o Buen Fin, quanto se vendeu online em cada edição segundo a AMVO e o que os números dizem para uma loja pequena em 2026 (13 a 17 de novembro).",
+      "summary": "O Buen Fin 2026 — o maior evento de descontos do México, a Black Friday mexicana — acontece de 13 a 17 de novembro. As vendas online do evento crescem dois dígitos a cada edição: 45,9 bilhões de pesos em 2025, um terço acima de 2024, segundo a AMVO. Aqui estão os números verificados edição por edição, as fontes e o que eles significam para uma loja pequena.",
+      "cta": "Preparar minha loja para o evento",
+      "sections": [
+        {
+          "heading": "O que é o Buen Fin (e de onde vêm os números)",
+          "paragraphs": [
+            "O Buen Fin é o evento de descontos coordenado entre o governo mexicano e a iniciativa privada, ativo desde 2011: alguns dias por ano em que redes, lojas médias e negócios pequenos fazem descontos fiscalizados pela agência de proteção ao consumidor (PROFECO) para que sejam reais. Na prática, é a Black Friday do México, com uma diferença importante para o pequeno negócio: o cadastro oficial é gratuito e aberto a qualquer comercio em dia com as obrigações fiscais.",
+            "Os números deste artigo vêm da AMVO (associação mexicana de venda online), que publica os resultados de cada edição junto com o ministério da economia, e do site oficial do evento. Cada número traz a fonte; onde só há estimativa, está escrito. Não repetimos cifras de imprensa que não batem com o relatório original."
+          ]
+        },
+        {
+          "heading": "Datas da edição 2026",
+          "paragraphs": [
+            "O Buen Fin 2026 acontece de sexta-feira 13 a terça-feira 17 de novembro: cinco dias oficiais, um a mais que o formato tradicional de quatro. O cadastro de comercios na plataforma oficial vai de 8 de setembro a 12 de novembro e é gratuito; quem se cadastra entra na listagem do evento e as compras com meios eletrônicos concorrem ao sorteio da receita federal. A segunda-feira 16 é feriado no México, então a janela efetiva de compras costuma esticar pelo fim de semana prolongado."
+          ]
+        },
+        {
+          "heading": "Os números de vendas online, edição por edição",
+          "paragraphs": [
+            "A série que importa para uma loja pequena é a do canal online, porque é aí que ela joga. Segundo a AMVO, as vendas online durante o Buen Fin passaram de 23,7 bilhões de pesos em 2022 para 45,9 bilhões em 2025, um salto de 31 por cento só no último ano. O número de 2024 não foi publicado aberto com o mesmo método; como estimativa a partir do crescimento reportado para 2025, teria ficado em torno de 35 bilhões de pesos.",
+            "O total do evento (lojas físicas mais online) foi de 219 bilhões de pesos em 2025, 26,6 por cento acima de 2024, com 216 mil comercios participantes e 307,1 milhões de visitas aos sites — 56 por cento mais que no ano anterior. O canal online já representa cerca de um quinto das vendas do evento."
+          ],
+          "bullets": [
+            "2022: 23,7 bilhões de pesos em vendas online (AMVO)",
+            "2024: sem cifra oficial aberta; estimativa de cerca de 35 bilhões a partir do +31% reportado para 2025",
+            "2025: 45,9 bilhões de pesos online (+31% vs 2024), 21% dos 219 bilhões do evento (AMVO)",
+            "2025: 216 mil comercios participantes e 307,1 milhões de visitas a sites (+56%)",
+            "2026: resultados pendentes; publicados semanas depois do evento"
+          ]
+        },
+        {
+          "heading": "O que o consumidor espera em 2026",
+          "paragraphs": [
+            "Para a edição 2026, o estudo prévio da AMVO (publicado em 7 de outubro de 2026) mostra que 77 por cento dos consumidores ouvidos consideram provável ou muito provável comprar durante o evento; três em cada quatro já participaram de edições anteriores e um em cada quatro planeja comprar pela primeira vez. Por canal, 62 por cento pretendem misturar online e loja física, 25 por cento comprariam só online e 13 por cento só em loja.",
+            "As categorias com maior intenção de compra: moda (38 por cento), eletrônicos (30), beleza (27), eletrodomésticos (24) e celulares (21). Se você vende nesses ramos, a demanda do evento já está anunciada; se vende outra coisa, a vantagem do Buen Fin é outra: o cliente chega com a carteira aberta esperando desconto em todo lugar."
+          ]
+        },
+        {
+          "heading": "O que os números significam para uma loja pequena",
+          "paragraphs": [
+            "Primeiro: o canal online do evento cresce mais rápido que o total, e um pequeno negócio compete exatamente aí — no catálogo de WhatsApp com link próprio, não no piso de uma rede. Segundo: os 307 milhões de visitas a sites dizem que as pessoas exploram antes de comprar; um catálogo no ar desde outubro é o que pode aparecer nessa exploração. Terceiro: um quinto das vendas do evento já é online, e essa fração é a parte que um negócio digital alcança sem brigar com a logística das grandes redes.",
+            "Nenhum número garante a sua venda; ela concentra. A diferença continua vindo da operação — resposta rápida, oferta com margem real, entrega cumprida — e isso está nas suas mãos, não nos números do evento."
+          ]
+        },
+        {
+          "heading": "Como usar esses números na sua edição",
+          "paragraphs": [
+            "Transforme números em decisões: se a intenção de compra se concentra em moda e eletrônicos, monte suas primeiras ofertas aí. Se um quarto dos compradores será primeira vez, deixe visível como pedir e como pagar, não só o desconto. E se a sua categoria não está no topo, use o evento como campanha de captura de contatos: o cliente que te conhece em novembro compra em dezembro — a mesma lógica da sua Black Friday local.",
+            "Para o contexto mais amplo do e-commerce mexicano — tamanho anual do canal, Hot Sale, divisão por categoria —, veja a análise completa dos números do e-commerce no México, e para a parte operativa, o checklist de preparação e o guia de ofertas pelo WhatsApp."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/ecommerce-no-mexico-2026-dados/",
+              "label": "E-commerce no México 2026: dados e tendências"
+            },
+            {
+              "href": "/pt/blog/guia-buen-fin-2026-loja-online/",
+              "label": "Checklist com datas para preparar sua loja"
+            },
+            {
+              "href": "/pt/blog/ofertas-descontos-buen-fin-whatsapp/",
+              "label": "Como montar ofertas do evento no WhatsApp"
+            },
+            {
+              "href": "/pt/blog/o-que-vender-pelo-whatsapp/",
+              "label": "O que vender pelo WhatsApp e como escolher"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quanto se vendeu online no Buen Fin 2025?",
+          "answer": "45,9 bilhões de pesos, 31 por cento mais que em 2024, segundo a AMVO. Foi cerca de 21 por cento dos 219 bilhões de pesos que o evento inteiro movimentou entre canal físico e online."
+        },
+        {
+          "question": "Quando é o Buen Fin 2026?",
+          "answer": "De sexta-feira 13 a terça-feira 17 de novembro de 2026, segundo o site oficial do evento. Cinco dias oficiais; o cadastro gratuito de comercios fecha em 12 de novembro."
+        },
+        {
+          "question": "Os números do Buen Fin incluem negócios pequenos?",
+          "answer": "O relatório da AMVO cobre as vendas dos comercios participantes — 216 mil em 2025 —, de grandes redes a negócios pequenos cadastrados na plataforma oficial. Os números agregados não são abertos por tamanho de negócio."
+        },
+        {
+          "question": "Vale participar com um negócio muito pequeno?",
+          "answer": "O cadastro é gratuito e a demanda está concentrada, então o custo de participar é a sua margem nas ofertas, não uma taxa. Defina duas ou três ofertas com a conta de margem feita, publique o catálogo antes de novembro e garanta resposta rápida no WhatsApp; isso está ao alcance de um negócio de bairro."
+        }
+      ],
+      "answer": "As vendas online do Buen Fin somaram 45,9 bilhões de pesos em 2025 (+31% vs 2024) dentro de um evento de 219 bilhões, segundo a AMVO. A edição 2026 vai de 13 a 17 de novembro, com cadastro gratuito até 12 de novembro; para uma loja pequena, os números mostram um canal online crescendo dois dígitos com demanda pronta para comprar.",
+      "sources": [
+        {
+          "href": "https://blog.amvo.org.mx/blog/pulso-el-buen-fin-2026-los-datos-clave-para-la-toma-de-decisiones-en-el-ecommerce-mexicano",
+          "label": "AMVO, Pulso El Buen Fin 2026 (7 de outubro de 2026): resultados 2025 e intenção de compra 2026"
+        },
+        {
+          "href": "https://retailers.mx/compras-digitales-durante-el-buen-fin-2025-alcanzan-45-9-mmdp",
+          "label": "Retailers.mx, vendas digitais do Buen Fin 2025 (45,9 bi de pesos)"
+        },
+        {
+          "href": "https://www.elbuenfin.org",
+          "label": "El Buen Fin, site oficial: datas 2026 e cadastro de comercios"
+        },
+        {
+          "href": "/pt/blog/ecommerce-no-mexico-2026-dados/",
+          "label": "MiniTiendAI, e-commerce no México 2026: números"
+        }
+      ]
+    }
+  }
+}

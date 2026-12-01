@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+dist/
+output/
+playwright-report/
+test-results/
+.playwright-cli/
+
+# Vercel
+.vercel
+
+# Env files — may contain FIREBASE_SERVICE_ACCOUNT JSON and other secrets
+.env
+.env.*
+!.env.example
+
+# Service-account keys (never commit these)
+/.private/
+*-service-account*.json
+*firebase-adminsdk*.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+.vercel
+.env*.local
+
+# Mimosa security-hook session state (never ship tooling artifacts)
+.mimosa/
+
+.env*.local
+
+# Local agent session state (audit B7)
+.claude/
+
+.vercel
+.env*

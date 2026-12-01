@@ -1,0 +1,267 @@
+{
+  "id": "sell-pet-products",
+  "publishedAt": "2026-10-05",
+  "updatedAt": "2026-10-05",
+  "reviewedAt": "2026-10-05",
+  "category": "store-creation",
+  "author": { "name": "MiniTiendAI", "url": "/kb.html" },
+  "relatedIds": ["what-to-sell-whatsapp", "product-selection"],
+  "starter": { "topic": "create-store", "templateId": "fashion-women", "method": "ai", "storeType": "store" },
+  "translations": {
+    "es": {
+      "slug": "tienda-de-mascotas-online",
+      "title": "Tienda de mascotas online: cómo vender productos para perros y gatos por WhatsApp",
+      "description": "Cómo montar una tienda de mascotas online: qué vender, cómo manejar pesos y presentaciones, pedidos recurrentes de comida por WhatsApp y el detalle que genera confianza en un dueño de mascota.",
+      "summary": "Una tienda de mascotas online tiene algo que pocos negocios tienen: el cliente vuelve solo. La comida se acaba cada mes, el dueño no quiere cambiar de marca y el antojo de consentir no entiende de crisis. Esta guía cubre qué vender, cómo ordenar pesos y presentaciones en el catálogo, y cómo convertir la recompra mensual en pedidos que llegan solos por WhatsApp.",
+      "cta": "Crear mi tienda de mascotas",
+      "sections": [
+        {
+          "heading": "¿Por qué las mascotas son un negocio que recompra solo?",
+          "paragraphs": [
+            "El gasto en mascotas en México crece año tras año y ya se comporta como gasto de familia: la comida no se posterga, las vacunas y desparasitantes tienen calendario, y el juguete o la snacks nueva se compran por gusto, no por necesidad. Para un negocio chico eso es oro: no tienes que convencer a nadie de que compre, solo de que te compre a ti.",
+            "El dueño de mascota además es de los clientes más leales que existen. Si su perro digiere bien una marca, no la cambia ni por precio. Ganas esa recompra una vez y la cobras todos los meses."
+          ]
+        },
+        {
+          "heading": "Qué vender: el catálogo de tres pisos",
+          "paragraphs": [
+            "Ordena tu catálogo en tres niveles. El piso de abajo es la comida, tu ingreso recurrente: croquetas por presentación (3, 7, 15 kilos), sobres húmedos, snacks dentales. El piso de en medio es la salud y cuidado: desparasitantes, vitaminas, shampú, pipetas antipulgas —ojo: revisa cuáles requieren receta o venta regulada en tu país antes de ofrecerlos—. El piso de arriba es el gusto: juguetes, camas, placas con nombre, bandanas.",
+            "Empieza con pocas marcas y presentaciones bien elegidas para perros chicos, medianos y grandes, y agrega gato cuando el piso canino ya recompre. Un catálogo corto pero completo de una marca rinde más que veinte marcas a medias."
+          ],
+          "bullets": [
+            "Comida por presentación y tamaño de mascota: la base recurrente",
+            "Cuidado y salud: lo que se agota con calendario",
+            "Antojos y regalos: el ticket que sube la venta promedio",
+            "Pocas marcas, bien surtidas: la recomendación es tu mejor venta"
+          ]
+        },
+        {
+          "heading": "Pesos, edades y tamaños: el catálogo que contesta solo",
+          "paragraphs": [
+            "En comida para mascotas, la pregunta que más se repite no es el precio sino la equivalencia: '¿cuánto dura el saco de 7 kilos en un chihuahua?'. Tu catálogo tiene que traer esa respuesta en la descripción: presentación, tamaño recomendado de mascota, edad (cachorro, adulto, senior) y una orientación de consumo. Cada dato en la ficha es un mensaje menos en tu chat.",
+            "Y publica precio por presentación, no solo el más chico. El dueño que compra de 15 kilos odia preguntar como si fuera caso especial: es tu mejor cliente, hazle fácil gastar más."
+          ]
+        },
+        {
+          "heading": "La recompra mensual: pedidos que llegan solos",
+          "paragraphs": [
+            "El secreto de una tienda de mascotas es el recordatorio. Un saco de 7 kilos le dura a un perro mediano alrededor de un mes; anótalo con la fecha del pedido y escríbele al cliente un par de días antes de que se le acabe. Ese mensaje de dos líneas —'¿te aparto tu saco de siempre para el viernes?'— es la venta más barata que existe: sin costo de adquisición, sin convencer.",
+            "Con un catálogo online el cliente también reordena solo: el enlace queda en su chat, entra, pide lo de siempre y el resumen te llega armado. Tú solo confirmas entrega. Entre el recordatorio y la reorden espontánea, la mitad de tus ventas del mes ya no dependen de que publiques algo nuevo."
+          ]
+        },
+        {
+          "heading": "Confianza: lo que mira un dueño antes de pagar",
+          "paragraphs": [
+            "El dueño de mascota desconfía por defecto de la comida: ha visto croquetas falsificadas y sacos mal almacenados. Gana su confianza con señales concretas: fecha de fabricación y caducidad visibles en la foto o descripción, saco cerrado con sello original, y honestidad sobre lo que no tienes —'esa marca no la traigo, esta es la equivalente y te queda más barata'—.",
+            "El delivery también cuenta: la comida de mascota es pesada. Define desde el inicio si entregas tú, usas repartidor por aplicación, o recogida en tienda, y cobra el flete según peso sin sorpresas. Un 'el envío te sale 80 porque son dos sacos' dicho antes del pago evita el reclamo después."
+          ]
+        },
+        {
+          "heading": "Cómo empezar con poco inventario",
+          "paragraphs": [
+            "No necesitas bodega. El arranque típico que funciona: una marca de croquetas con las tres presentaciones más pedidas, una línea de snacks, desparasitante y shampú, y dos o tres juguetes. Publica el catálogo con fotos reales del producto, avísale a tus contactos que ya entregas a domicilio, y deja que la recompra haga el resto.",
+            "Cuando un producto se repita tres veces en pedidos distintos, súbelo de planta. Tu inventario lo debe escribir tu clientela, no el proveedor."
+          ],
+          "links": [
+            { "href": "/que-es-minitiendai/", "label": "Publicar tu tienda de mascotas con pedidos por WhatsApp" },
+            { "href": "/blog/productos-para-vender-por-internet/", "label": "Cómo elegir productos para vender por internet" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Es rentable una tienda de mascotas online?",
+          "answer": "Sí, con la salvedad de siempre: la rentabilidad está en la recompra. La comida para mascotas se acaba cada mes y el dueño no cambia de marca, así que un cliente ganado compra doce veces al año. El margen por producto es normal de retail; el negocio está en el costo de venta casi cero del cliente recurrente."
+        },
+        {
+          "question": "¿Qué productos de mascotas se venden más por WhatsApp?",
+          "answer": "Croquetas por presentación, snacks y premios, desparasitantes y antipulgas, y artículos de higiene como shampú. Los juguetes y accesorios suben el ticket promedio pero no recompran igual: úsalos para acompañar la venta de comida, no como base del negocio."
+        },
+        {
+          "question": "¿Puedo vender medicamentos veterinarios en línea?",
+          "answer": "Depende del producto y del país. Desparasitantes y vitaminas de venta libre suelen poder venderse en tienda de mascotas; medicamentos con receta no. Revisa la regulación vigente donde vendes antes de publicarlos, y cuando dudes, quédate con la línea de higiene y nutrición."
+        },
+        {
+          "question": "¿Cómo calculo el envío de comida para mascotas?",
+          "answer": "Por peso, y declarado antes del pago. Un saco de croquetas pesa varios kilos, así que define tarifa por rango de peso y dila al confirmar el pedido. Ofrecer recogida en tienda y pedidos programados mensuales con un solo envío ayuda a absorber el flete."
+        }
+      ],
+      "answer": "Una tienda de mascotas online funciona por la recompra: comida por presentación y tamaño en el catálogo, con edad y consumo orientativo en la ficha; recordatorio por WhatsApp un par de días antes de que el saco se acabe; precios por presentación visibles; fechas de caducidad en la foto; y envío calculado por peso dicho antes del pago. La base del negocio es la comida recurrente; los juguetes suben el ticket.",
+      "sources": [
+        { "href": "https://amvo.org.mx/", "label": "AMVO, Estudio de Venta Online (mascotas entre las categorías de mayor crecimiento)" },
+        { "href": "https://www.inegi.org.mx/", "label": "INEGI, cifras de gasto en mascotas en hogares mexicanos" },
+        { "href": "/que-es-minitiendai/", "label": "MiniTiendAI, catálogos con pedidos por WhatsApp" }
+      ]
+    },
+    "en": {
+      "slug": "online-pet-store",
+      "title": "Online pet store: selling dog and cat products on WhatsApp",
+      "description": "How to set up an online pet store: what to sell, handling bag sizes and weights, recurring food orders on WhatsApp, and the details that earn a pet owner's trust.",
+      "summary": "An online pet store has something few businesses have: customers who come back on their own. Food runs out every month, owners hate switching brands, and the urge to spoil doesn't care about the economy. This guide covers what to sell, how to organize weights and bag sizes in the catalog, and how to turn monthly repurchase into orders that arrive by themselves on WhatsApp.",
+      "cta": "Create my pet store",
+      "sections": [
+        {
+          "heading": "Why pets are a business that repurchases itself",
+          "paragraphs": [
+            "Pet spending in Mexico grows year after year and behaves like family spending: food doesn't get postponed, dewormers and vitamins follow a calendar, and the new toy or treat is bought for joy, not necessity. For a small business that's gold: you don't have to convince anyone to buy — only to buy from you.",
+            "Pet owners are also among the most loyal customers alive. If a dog digests a brand well, the owner won't switch, not even for price. Win that repeat purchase once and you collect it every month."
+          ]
+        },
+        {
+          "heading": "What to sell: the three-floor catalog",
+          "paragraphs": [
+            "Organize your catalog in three levels. The ground floor is food, your recurring income: kibble by bag size (3, 7, 15 kg), wet pouches, dental snacks. The middle floor is health and care: dewormers, vitamins, shampoo, flea drops — note: check which require a prescription or regulated sale in your country before offering them. The top floor is the fun: toys, beds, name tags, bandanas.",
+            "Start with few brands and bag sizes well chosen for small, medium, and large dogs, and add cats once the dog side is repurchasing. A short but complete catalog of one brand outsells twenty half-stocked brands."
+          ],
+          "bullets": [
+            "Food by bag size and pet size: the recurring base",
+            "Health and care: what runs out on a schedule",
+            "Treats and gifts: the add-on that lifts average ticket",
+            "Few brands, well stocked: your recommendation is your best sale"
+          ]
+        },
+        {
+          "heading": "Weights, ages, and sizes: the catalog that answers by itself",
+          "paragraphs": [
+            "In pet food, the most repeated question isn't price but equivalence: 'how long does a 7 kg bag last a chihuahua?'. Your catalog should carry that answer in the description: bag size, recommended pet size, life stage (puppy, adult, senior), and a rough feeding guide. Every field in the listing is one fewer message in your chat.",
+            "And publish the price for every bag size, not just the smallest. The owner who buys 15 kg bags hates asking as if it were a special case — that's your best customer; make it easy to spend more."
+          ]
+        },
+        {
+          "heading": "Monthly repurchase: orders that arrive on their own",
+          "paragraphs": [
+            "The secret of a pet store is the reminder. A 7 kg bag lasts a medium dog roughly a month; note it down with the order date and message the customer a couple of days before it runs out. That two-line message —'shall I set aside your usual bag for Friday?'— is the cheapest sale there is: no acquisition cost, no persuading.",
+            "With an online catalog the customer also reorders alone: the link stays in their chat, they open it, order the usual, and a summary arrives pre-built. You just confirm delivery. Between reminders and spontaneous reorders, half your monthly sales stop depending on you posting something new."
+          ]
+        },
+        {
+          "heading": "Trust: what an owner checks before paying",
+          "paragraphs": [
+            "Pet owners distrust food by default: they've seen counterfeit kibble and badly stored bags. Earn trust with concrete signals: manufacture and expiry dates visible in the photo or description, sealed bags with original packaging, and honesty about what you don't carry —'I don't stock that brand; this is the equivalent and it's cheaper'.",
+            "Delivery counts too: pet food is heavy. Decide from day one whether you deliver, use an app courier, or offer store pickup, and charge shipping by weight with no surprises. A 'shipping is 80 pesos because it's two bags' said before payment avoids the complaint after."
+          ]
+        },
+        {
+          "heading": "How to start with little inventory",
+          "paragraphs": [
+            "You don't need a warehouse. The typical working start: one kibble brand in the three most-requested bag sizes, a snack line, dewormer and shampoo, and two or three toys. Publish the catalog with real product photos, tell your contacts you now deliver, and let repurchase do the rest.",
+            "When a product shows up three times in different orders, make it permanent stock. Your inventory should be written by your customers, not by the supplier."
+          ],
+          "links": [
+            { "href": "/en/what-is-minitiendai/", "label": "Publish your pet store with WhatsApp orders" },
+            { "href": "/en/blog/choose-products-to-sell-online/", "label": "How to choose products to sell online" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is an online pet store profitable?",
+          "answer": "Yes, with the usual caveat: profitability lives in repurchase. Pet food runs out monthly and owners don't switch brands, so a won customer buys twelve times a year. Per-product margin is normal retail; the business is the near-zero selling cost of the recurring customer."
+        },
+        {
+          "question": "Which pet products sell most on WhatsApp?",
+          "answer": "Kibble by bag size, snacks and treats, dewormers and flea treatments, and hygiene items like shampoo. Toys and accessories raise average ticket but don't repurchase the same way: use them to accompany food sales, not as the foundation."
+        },
+        {
+          "question": "Can I sell veterinary medicines online?",
+          "answer": "It depends on the product and the country. Over-the-counter dewormers and vitamins can usually be sold by pet stores; prescription medicines cannot. Check current regulations where you sell before listing them, and when in doubt, stay on the hygiene and nutrition line."
+        },
+        {
+          "question": "How do I calculate shipping for pet food?",
+          "answer": "By weight, declared before payment. A kibble bag weighs several kilos, so set rates by weight bracket and state it when confirming the order. Offering store pickup and scheduled monthly orders with a single shipment helps absorb the freight."
+        }
+      ],
+      "answer": "An online pet store works through repurchase: food by bag and pet size in the catalog, with life stage and feeding guidance in the listing; a WhatsApp reminder a couple of days before the bag runs out; visible prices for every bag size; expiry dates in the photo; and shipping by weight stated before payment. Recurring food is the base; treats lift the ticket.",
+      "sources": [
+        { "href": "https://amvo.org.mx/", "label": "AMVO, Estudio de Venta Online (pets among the fastest-growing categories)" },
+        { "href": "https://www.inegi.org.mx/", "label": "INEGI, household pet spending figures in Mexico" },
+        { "href": "/en/what-is-minitiendai/", "label": "MiniTiendAI, catalogs with WhatsApp orders" }
+      ]
+    },
+    "pt": {
+      "slug": "loja-de-produtos-pet-online",
+      "title": "Loja de produtos pet online: como vender para cães e gatos pelo WhatsApp",
+      "description": "Como montar uma loja de produtos pet online: o que vender, como organizar pesos e embalagens, pedidos recorrentes de ração pelo WhatsApp e os detalhes que geram confiança de um tutor.",
+      "summary": "Uma loja de produtos pet tem algo que poucos negócios têm: o cliente volta sozinho. A ração acaba todo mês, o tutor não quer trocar de marca e o impulso de mimar não entende de crise. No Brasil, onde a população de pets já supera a de crianças em muitas cidades, é um dos mercados mais estáveis para um pequeno negócio. Este guia cobre o que vender, como organizar pesos e embalagens no catálogo e como transformar a recompra mensal em pedidos que chegam sozinhos pelo WhatsApp.",
+      "cta": "Criar minha loja de pet",
+      "sections": [
+        {
+          "heading": "Por que pet é um negócio que recompra sozinho",
+          "paragraphs": [
+            "O gasto com pets no Brasil cresce ano após ano e já se comporta como gasto de família: a ração não é adiada, vermífugos e vacinas têm calendário, e o petisco ou brinquedo novo se compra por vontade, não por necessidade. Para um negócio pequeno isso é ouro: você não precisa convencer ninguém a comprar, só a comprar de você.",
+            "O tutor de pet é também um dos clientes mais fiéis que existem. Se o cachorro digere bem uma ração, ele não troca nem por preço. Você ganha essa recompra uma vez e recebe todo mês."
+          ]
+        },
+        {
+          "heading": "O que vender: o catálogo de três andares",
+          "paragraphs": [
+            "Organize o catálogo em três níveis. O andar de baixo é a ração, sua renda recorrente: rações secas por embalagem (3, 7, 15 kg), sachês, petiscos dentais. O andar do meio é saúde e cuidado: vermífugos, vitaminas, xampu, pipetas antipulgas — atenção: confira quais exigem receita ou venda controlada antes de oferecer. O andar de cima é o mimo: brinquedos, camas, plaquinhas de identificação, bandanas.",
+            "Comece com poucas marcas e embalagens bem escolhidas para cães pequenos, médios e grandes, e adicione gato quando o lado canino já estiver recomprando. Um catálogo curto mas completo de uma marca rende mais do que vinte marcas pela metade."
+          ],
+          "bullets": [
+            "Ração por embalagem e porte do pet: a base recorrente",
+            "Saúde e cuidado: o que acaba com calendário",
+            "Petiscos e presentes: o item que sobe o ticket médio",
+            "Poucas marcas, bem sortidas: a sua indicação é a sua melhor venda"
+          ]
+        },
+        {
+          "heading": "Pesos, idades e portes: o catálogo que responde sozinho",
+          "paragraphs": [
+            "Em ração, a pergunta que mais se repete não é o preço, é a equivalência: 'quanto dura o saco de 7 kg num poodle?'. Seu catálogo precisa trazer essa resposta na descrição: embalagem, porte recomendado, fase (filhote, adulto, sênior) e uma orientação de consumo. Cada dado na ficha é uma mensagem a menos no seu chat.",
+            "E publique o preço de todas as embalagens, não só da menor. O tutor que compra saco de 15 kg detesta perguntar como se fosse caso especial: é o seu melhor cliente, facilite para ele gastar mais."
+          ]
+        },
+        {
+          "heading": "A recompra mensal: pedidos que chegam sozinhos",
+          "paragraphs": [
+            "O segredo de uma loja de pet é o lembrete. Um saco de 7 kg dura cerca de um mês para um cão de porte médio; anote a data do pedido e mande mensagem para o cliente um ou dois dias antes de acabar. Essa mensagem de duas linhas —'reservo seu saco de sempre para sexta?'— é a venda mais barata que existe: sem custo de aquisição, sem convencer.",
+            "Com um catálogo online o cliente também repete o pedido sozinho: o link fica no chat dele, ele entra, pede o de sempre e o resumo chega pronto. Você só confirma a entrega. Entre lembretes e recompras espontâneas, metade das vendas do mês deixa de depender de você publicar algo novo."
+          ]
+        },
+        {
+          "heading": "Confiança: o que o tutor olha antes de pagar",
+          "paragraphs": [
+            "O tutor desconfia de ração por padrão: já viu embalagem falsificada e ração mal armazenada. Ganhe a confiança com sinais concretos: data de fabricação e validade visíveis na foto ou na descrição, saco lacrado com selo original e honestidade sobre o que você não tem —'essa marca eu não trabalho, essa aqui é a equivalente e sai mais barato'.",
+            "A entrega também conta: produto pet é pesado. Defina desde o início se você entrega, usa aplicativo de entrega ou permite retirada, e cobre o frete por peso sem surpresa. Um 'o frete fica em R$ 25 porque são dois sacos' dito antes do pagamento evita a reclamação depois."
+          ]
+        },
+        {
+          "heading": "Como começar com pouco estoque",
+          "paragraphs": [
+            "Você não precisa de depósito. O começo típico que funciona: uma marca de ração nas três embalagens mais pedidas, uma linha de petiscos, vermífugo e xampu, e dois ou três brinquedos. Publique o catálogo com fotos reais, avise seus contatos que agora entrega e deixe a recompra fazer o resto.",
+            "Quando um produto aparecer três vezes em pedidos diferentes, transforme-o em estoque fixo. O seu estoque deve ser escrito pela sua clientela, não pelo fornecedor."
+          ],
+          "links": [
+            { "href": "/pt/o-que-e-minitiendai/", "label": "Publicar sua loja de pet com pedidos pelo WhatsApp" },
+            { "href": "/pt/blog/produtos-para-vender-pela-internet/", "label": "O que vender pela internet: teste seu primeiro catálogo" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Vale a pena uma loja de produtos pet online?",
+          "answer": "Sim, com a ressalva de sempre: a rentabilidade está na recompra. A ração acaba todo mês e o tutor não troca de marca, então um cliente conquistado compra doze vezes por ano. A margem por produto é a normal de varejo; o negócio está no custo de venda quase zero do cliente recorrente."
+        },
+        {
+          "question": "Quais produtos pet vendem mais pelo WhatsApp?",
+          "answer": "Ração por embalagem, petiscos, vermífugos e antipulgas e itens de higiene como xampu. Brinquedos e acessórios sobem o ticket médio, mas não recompram no mesmo ritmo: use-os para acompanhar a venda de ração, não como base do negócio."
+        },
+        {
+          "question": "Posso vender medicamentos veterinários pela internet?",
+          "answer": "Depende do produto e do país. Vermífugos e vitaminas de venda livre costumam poder ser vendidos em lojas de pet; medicamentos com receita, não. Confira a regulamentação vigente onde você vende antes de publicar e, na dúvida, fique na linha de higiene e nutrição."
+        },
+        {
+          "question": "Como calcular o frete de produtos pet?",
+          "answer": "Por peso, e informado antes do pagamento. Um saco de ração pesa vários quilos, então defina tarifa por faixa de peso e diga ao confirmar o pedido. Oferecer retirada e pedidos mensais programados num único envio ajuda a diluir o frete."
+        }
+      ],
+      "answer": "Uma loja de produtos pet online funciona pela recompra: ração por embalagem e porte no catálogo, com fase e orientação de consumo na ficha; lembrete pelo WhatsApp um ou dois dias antes de o saco acabar; preço de cada embalagem visível; datas de validade na foto; e frete por peso informado antes do pagamento. A base do negócio é a ração recorrente; os petiscos sobem o ticket.",
+      "sources": [
+        { "href": "https://www.sebrae.com.br/", "label": "Sebrae, mercado pet para pequenos negócios no Brasil" },
+        { "href": "https://www.inegi.org.mx/", "label": "INEGI, gasto com pets nos domicílios (contexto regional)" },
+        { "href": "/pt/o-que-e-minitiendai/", "label": "MiniTiendAI, catálogos com pedidos pelo WhatsApp" }
+      ]
+    }
+  }
+}

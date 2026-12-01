@@ -1,0 +1,29 @@
+{
+  "id": "custom-domain-connect",
+  "category": "publishing",
+  "updatedAt": "2026-08-31",
+  "destination": "deploy",
+  "translations": {
+    "es": {
+      "title": "Comprar y conectar un dominio personalizado",
+      "summary": "Compra el dominio con un registrador, vuelve a MiniTiendAI y conecta únicamente los registros DNS mostrados.",
+      "body": ["La compra del dominio y la edición de DNS ocurren con tu registrador. MiniTiendAI verifica la conexión de una tienda publicada; tu URL gratuita permanece disponible durante el proceso. La propagación depende del registrador y de DNS."],
+      "steps": ["Compra el dominio con el registrador que prefieras.", "Regresa a MiniTiendAI y publica la tienda que vas a conectar.", "Abre el Centro de dominios y agrega ese dominio a la tienda seleccionada.", "En el registrador, añade únicamente los registros DNS exactos que MiniTiendAI muestra.", "Vuelve al Centro de dominios para verificar el estado; no borres otros registros si la pantalla no lo solicita."],
+      "keywords": ["dominio", "registrador", "DNS", "publicar tienda", "Centro de dominios", "Hostinger"]
+    },
+    "en": {
+      "title": "Buy and connect a custom domain",
+      "summary": "Buy the domain from a registrar, return to MiniTiendAI, and connect only the displayed DNS records.",
+      "body": ["Domain purchase and DNS editing happen with your registrar. MiniTiendAI verifies the connection for a published store; your free URL remains available during the process. Propagation depends on the registrar and DNS."],
+      "steps": ["Buy the domain from your preferred registrar.", "Return to MiniTiendAI and publish the store you will connect.", "Open Domain Center and add the domain to the selected store.", "At the registrar, add only the exact DNS records shown by MiniTiendAI.", "Return to Domain Center to verify status; do not delete other records unless the screen asks you to."],
+      "keywords": ["domain", "registrar", "DNS", "publish store", "Domain Center", "Hostinger"]
+    },
+    "pt": {
+      "title": "Compre e conecte um domínio personalizado",
+      "summary": "Compre o domínio em um registrador, volte ao MiniTiendAI e conecte somente os registros DNS exibidos.",
+      "body": ["A compra do domínio e a edição do DNS acontecem no registrador. O MiniTiendAI verifica a conexão de uma loja publicada; sua URL gratuita continua disponível durante o processo. A propagação depende do registrador e do DNS."],
+      "steps": ["Compre o domínio no registrador de sua preferência.", "Volte ao MiniTiendAI e publique a loja que será conectada.", "Abra a Central de domínios e adicione o domínio à loja selecionada.", "No registrador, adicione somente os registros DNS exatos exibidos pelo MiniTiendAI.", "Volte à Central de domínios para verificar o status; não apague outros registros se a tela não solicitar."],
+      "keywords": ["domínio", "registrador", "DNS", "publicar loja", "Central de domínios", "Hostinger"]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "create-first-store",
+  "category": "getting-started",
+  "updatedAt": "2026-09-21",
+  "destination": "overview",
+  "translations": {
+    "es": {
+      "title": "Crear y seleccionar tu primera o segunda tienda",
+      "summary": "Puedes tener hasta dos negocios activos: dos tiendas online, dos menús digitales o uno de cada tipo. Selecciona el correcto antes de editar.",
+      "body": ["Una tienda nueva empieza como borrador. Puedes revisar el catálogo y el diseño antes de publicarla; crearla no la hace pública automáticamente.", "Tu cuenta permite hasta dos negocios activos en cualquier combinación de tiendas online y menús digitales. Si ya tienes uno activo, puedes crear otro del mismo tipo. Los borradores activos también ocupan un espacio; archivar un negocio libera su espacio. La creación con IA tiene límites de uso separados."],
+      "steps": ["En la vista general, inicia el flujo para crear una tienda.", "Elige el tipo de negocio y completa la información solicitada.", "Guarda el borrador y confirma que la tienda correcta está seleccionada.", "Revisa productos, configuración y vista previa antes de publicar."],
+      "keywords": ["crear tienda", "primera tienda", "segunda tienda", "otro negocio", "dos negocios", "menú digital", "borrador", "seleccionar tienda"]
+    },
+    "en": {
+      "title": "Create and select your first or second store",
+      "summary": "You can have up to two active businesses: two online stores, two digital menus or one of each. Select the right one before editing.",
+      "body": ["A new store starts as a draft. You can review its catalog and design before publishing it; creation does not make it public automatically.", "Your account supports up to two active businesses in any combination of online stores and digital menus. If you have one active business, you can create another of the same type. Active drafts also occupy a slot; archiving a business frees its slot. AI creation has separate usage limits."],
+      "steps": ["From the overview, start the store creation flow.", "Choose the business type and complete the requested information.", "Save the draft and confirm that the correct store is selected.", "Review products, settings, and preview before publishing."],
+      "keywords": ["create store", "first store", "second store", "another business", "two businesses", "digital menu", "draft", "select store"]
+    },
+    "pt": {
+      "title": "Crie e selecione sua primeira ou segunda loja",
+      "summary": "Você pode ter até dois negócios ativos: duas lojas online, dois cardápios digitais ou um de cada tipo. Selecione o correto antes de editar.",
+      "body": ["Uma loja nova começa como rascunho. Você pode revisar catálogo e design antes de publicar; criar a loja não a torna pública automaticamente.", "Sua conta permite até dois negócios ativos em qualquer combinação de lojas online e cardápios digitais. Se já tiver um negócio ativo, poderá criar outro do mesmo tipo. Rascunhos ativos também ocupam uma vaga; arquivar um negócio libera sua vaga. A criação com IA tem limites de uso separados."],
+      "steps": ["Na visão geral, inicie o fluxo para criar uma loja.", "Escolha o tipo de negócio e complete as informações solicitadas.", "Salve o rascunho e confirme que a loja correta está selecionada.", "Revise produtos, configurações e prévia antes de publicar."],
+      "keywords": ["criar loja", "primeira loja", "segunda loja", "outro negócio", "dois negócios", "cardápio digital", "rascunho", "selecionar loja"]
+    }
+  }
+}

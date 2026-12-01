@@ -1,0 +1,79 @@
+{
+  "id": "local-delivery-pickup",
+  "publishedAt": "2026-09-09",
+  "updatedAt": "2026-09-09",
+  "reviewedAt": "2026-09-09",
+  "category": "online-sales",
+  "author": { "name": "MiniTiendAI", "url": "/kb.html" },
+  "worksheet": "margin",
+  "starter": { "topic": "hardware", "templateId": "hardware", "method": "template", "storeType": "store" },
+  "relatedIds": ["whatsapp-stock-confirmation", "hardware-store-catalog"],
+  "translations": {
+    "es": {
+      "slug": "organizar-entrega-local-recoleccion-negocio",
+      "title": "Entrega local y recolección: organiza pedidos en tu negocio de barrio",
+      "description": "Define cobertura, horarios, tarifa y recolección para pedidos locales. Prueba el carrito y coordina cada entrega sin prometer rutas o cobros automáticos.",
+      "summary": "Diseña una operación de entrega que puedas cumplir: cobertura clara, costo visible, confirmación por WhatsApp y revisión antes de entregar.",
+      "answer": "Activa solo las opciones que realmente ofreces, explica cobertura y horarios y prueba el total del carrito. Confirma con el cliente el lugar, costo y momento de entrega o recolección antes de preparar el pedido.",
+      "cta": "Preparar mi catálogo para pedidos locales",
+      "sections": [
+        { "heading": "Empieza con una zona que puedas atender", "paragraphs": ["Para una ferretería, papelería o tienda de abarrotes de barrio, recibir un pedido online no resuelve cómo entregarlo. Define primero las colonias o zonas que atiendes, quién lleva el pedido y qué horarios puedes confirmar. Publica una descripción comprensible de la cobertura. Si una dirección queda fuera, acuerda otra opción antes de aceptar el pedido; no presentes una cobertura escrita como validación automática por código postal."] },
+        { "heading": "Configura una tarifa que corresponda a tu operación", "paragraphs": ["En Store Studio, revisa las opciones de envío y recolección. Activa las que ofreces y completa tarifa fija, umbral de envío gratis o dirección cuando corresponda. Elige importes que puedas sostener. Si algunos artículos requieren una entrega especial por volumen, peso o manejo, explica cómo confirmarás ese costo antes del pago. La configuración de la tienda no contrata ni rastrea por sí sola una paquetería."], "links": [{ "href": "/kb.html#help-shipping", "label": "Configurar envío y recolección en Store Studio" }] },
+        { "heading": "Revisa cuánto queda después de entregar", "paragraphs": ["Usa el mismo tipo de moneda para precio, costo de producto, empaque y costo de entrega en la calculadora de esta guía. Incluye solo una vez cada gasto. Si parte del envío la paga el cliente, define con claridad qué ingresos y costos estás comparando para ese pedido. El resultado es una contribución estimada con los valores ingresados; faltan gastos generales, impuestos u otros costos de tu operación, por lo que no equivale a la utilidad neta."] },
+        { "heading": "Haz que recoger sea una opción clara", "paragraphs": ["Indica dónde y en qué horario puede recoger el cliente, y explica si debe esperar un mensaje de pedido listo. No prometas atención fuera de tu horario. Puedes usar una referencia de pedido para localizar la compra al llegar, sin exponer listas de clientes en el mostrador. Si operas desde casa, acuerda un punto de entrega apropiado para tu negocio y publica solo la información que deba conocer el cliente."] },
+        { "heading": "Prueba escenarios antes de compartir el enlace", "paragraphs": ["Abre la tienda desde un teléfono sin sesión y arma un carrito con cantidades reales de prueba. Revisa envío y recolección, y confirma que las opciones visibles coincidan con lo configurado. Si activaste un umbral de envío gratis, prueba importes por debajo y por encima. Comprueba subtotal, costo de entrega y total, además del resumen al abrir WhatsApp. Una prueba que termina ahí todavía no demuestra pago ni entrega."] },
+        { "heading": "Confirma el acuerdo y registra el resultado", "paragraphs": ["Antes de preparar, confirma disponibilidad, dirección o punto de recolección, referencia de pedido, total y horario acordado. Comparte únicamente los datos necesarios con quien realiza la entrega. Actualiza el estado del pedido después de comprobar lo ocurrido. Cuando haya retrasos o una entrega fallida, registra la incidencia y acuerda el siguiente paso con el cliente; no marques completado un pedido solo porque salió del local."], "links": [{ "href": "/kb.html#help-order-lifecycle", "label": "Revisar estados y seguimiento del pedido" }] }
+      ],
+      "faq": [
+        { "question": "¿La tienda asigna un repartidor automáticamente?", "answer": "No. Configurar envío comunica opciones y costos. Debes organizar por separado quién entrega y cómo confirmarás el resultado." },
+        { "question": "¿Puedo ofrecer recolección y envío?", "answer": "Activa en Store Studio las opciones disponibles para tu negocio y prueba el carrito. Mantén dirección, cobertura, horario y tarifa actualizados." },
+        { "question": "¿La calculadora muestra mi ganancia neta?", "answer": "No. Estima la contribución con los ingresos y costos que introduzcas. No incluye automáticamente todos los gastos, obligaciones ni impuestos del negocio." }
+      ],
+      "sources": [{ "href": "/kb.html#help-shipping", "label": "Opciones de entrega y recolección" }, { "href": "/kb.html#help-publish-share", "label": "Publicar y probar tu tienda" }, { "href": "/kb.html#help-order-lifecycle", "label": "Ciclo de vida del pedido" }]
+    },
+    "en": {
+      "slug": "local-delivery-pickup-neighborhood-business",
+      "title": "Local delivery and pickup: organize orders for your neighborhood business",
+      "description": "Set service areas, hours, delivery fees and pickup for local orders. Test the cart and coordinate fulfilment without promising automatic routing or collection.",
+      "summary": "Build a delivery operation you can fulfil: clear coverage, visible costs, WhatsApp confirmation and a final check before handing over each order.",
+      "answer": "Enable only the options you actually offer, explain service areas and hours, and test cart totals. Confirm the place, cost and timing of delivery or pickup with the customer before preparing the order.",
+      "cta": "Prepare my catalog for local orders",
+      "sections": [
+        { "heading": "Start with an area you can serve", "paragraphs": ["For a neighborhood hardware, stationery or grocery shop in Latin America, receiving an online order does not solve fulfilment. First define the neighborhoods you serve, who takes the order and which times you can confirm. Publish a clear description of coverage. If an address is outside that area, agree on another option before accepting; do not present written service-area information as automatic postal-code validation."] },
+        { "heading": "Configure a rate that fits your operation", "paragraphs": ["In Store Studio, review shipping and pickup options. Enable those you offer and complete the flat rate, free-shipping threshold or address when applicable. Choose amounts you can sustain. If some products need special delivery because of size, weight or handling, explain how you will confirm that cost before payment. Store settings do not hire or track a carrier by themselves."], "links": [{ "href": "/en/kb.html#help-shipping", "label": "Configure shipping and pickup in Store Studio" }] },
+        { "heading": "Check what remains after fulfilment", "paragraphs": ["Use the same currency for price, product cost, packaging and delivery cost in this guide’s worksheet. Include each expense only once. If the customer pays part of delivery, clearly define the income and costs you are comparing for that order. The result estimates contribution using the values entered; overheads, taxes and other operational costs are not automatically included, so it is not net profit."] },
+        { "heading": "Make pickup instructions clear", "paragraphs": ["State where and when customers can collect and whether they should wait for an order-ready message. Do not promise service outside your opening hours. Use an order reference to find the purchase on arrival without exposing customer lists at the counter. If you work from home, agree on a suitable handover point for your business and publish only the information customers need."] },
+        { "heading": "Test scenarios before sharing the link", "paragraphs": ["Open the store on a phone while signed out and create a cart with realistic test quantities. Review delivery and pickup, checking that visible choices match your settings. If a free-shipping threshold is enabled, test amounts below and above it. Verify subtotal, delivery fee and total, plus the summary when opening WhatsApp. A test ending at that point still does not establish payment or delivery."] },
+        { "heading": "Confirm the arrangement and record the outcome", "paragraphs": ["Before preparing the order, confirm availability, delivery address or pickup point, order reference, total and agreed timing. Share only necessary information with the person making the delivery. Update the order status after checking what happened. If there is a delay or failed delivery, record the issue and agree on the next step with the customer; do not mark an order complete merely because it left the shop."], "links": [{ "href": "/en/kb.html#help-order-lifecycle", "label": "Review order status and tracking" }] }
+      ],
+      "faq": [
+        { "question": "Does the store assign a courier automatically?", "answer": "No. Shipping settings communicate options and costs. Separately arrange who delivers and how you will confirm the outcome." },
+        { "question": "Can I offer both pickup and delivery?", "answer": "Enable the options available to your business in Store Studio and test the cart. Keep the address, service areas, hours and rates current." },
+        { "question": "Does the worksheet show net profit?", "answer": "No. It estimates contribution using the income and costs you enter. It does not automatically include all business expenses, obligations or taxes." }
+      ],
+      "sources": [{ "href": "/en/kb.html#help-shipping", "label": "Delivery and pickup options" }, { "href": "/en/kb.html#help-publish-share", "label": "Publish and test your store" }, { "href": "/en/kb.html#help-order-lifecycle", "label": "Order lifecycle" }]
+    },
+    "pt": {
+      "slug": "organizar-entrega-local-retirada-comercio-bairro",
+      "title": "Entrega local e retirada: organize pedidos no seu comércio de bairro",
+      "description": "Defina cobertura, horários, tarifa e retirada para pedidos locais. Teste o carrinho e coordene cada entrega sem prometer rotas ou cobranças automáticas.",
+      "summary": "Planeje uma operação de entrega que consiga cumprir: cobertura clara, custo visível, confirmação pelo WhatsApp e conferência antes de entregar.",
+      "answer": "Ative apenas as opções que realmente oferece, explique cobertura e horários e teste o total do carrinho. Confirme com o cliente local, custo e momento da entrega ou retirada antes de preparar o pedido.",
+      "cta": "Preparar meu catálogo para pedidos locais",
+      "sections": [
+        { "heading": "Comece por uma área que consiga atender", "paragraphs": ["Para uma loja de ferragens, papelaria ou mercearia de bairro, receber um pedido online não resolve como entregá-lo. Primeiro defina os bairros atendidos, quem leva o pedido e quais horários consegue confirmar. Publique uma descrição compreensível da cobertura. Se um endereço ficar fora, combine outra opção antes de aceitar; não apresente uma área descrita em texto como validação automática por CEP."] },
+        { "heading": "Configure uma tarifa coerente com sua operação", "paragraphs": ["No Store Studio, revise as opções de entrega e retirada. Ative as que oferece e preencha tarifa fixa, limite para frete grátis ou endereço quando necessário. Escolha valores que consiga sustentar. Se alguns artigos precisarem de entrega especial por volume, peso ou manuseio, explique como confirmará esse custo antes do pagamento. A configuração da loja não contrata nem rastreia uma transportadora sozinha."], "links": [{ "href": "/pt/kb.html#help-shipping", "label": "Configurar entrega e retirada no Store Studio" }] },
+        { "heading": "Confira quanto sobra depois de entregar", "paragraphs": ["Use a mesma moeda para preço, custo do produto, embalagem e custo da entrega na calculadora deste guia. Inclua cada gasto apenas uma vez. Se o cliente pagar parte do frete, defina claramente quais receitas e custos está comparando naquele pedido. O resultado estima a contribuição com os valores informados; despesas gerais, impostos e outros custos operacionais não entram automaticamente, portanto não equivale ao lucro líquido."] },
+        { "heading": "Deixe as instruções de retirada claras", "paragraphs": ["Informe onde e em qual horário o cliente pode retirar, e se deve esperar uma mensagem de pedido pronto. Não prometa atendimento fora do expediente. Use uma referência do pedido para localizar a compra na chegada sem expor listas de clientes no balcão. Se trabalhar de casa, combine um ponto de entrega adequado ao negócio e publique apenas as informações necessárias para o cliente."] },
+        { "heading": "Teste situações antes de compartilhar o link", "paragraphs": ["Abra a loja em um celular sem estar conectado e monte um carrinho com quantidades realistas de teste. Confira entrega e retirada, verificando se as opções visíveis correspondem à configuração. Se ativou um limite para frete grátis, teste valores abaixo e acima dele. Revise subtotal, custo de entrega e total, além do resumo ao abrir o WhatsApp. Um teste encerrado nesse ponto ainda não comprova pagamento nem entrega."] },
+        { "heading": "Confirme o combinado e registre o resultado", "paragraphs": ["Antes de preparar, confirme disponibilidade, endereço ou ponto de retirada, referência do pedido, total e horário combinado. Compartilhe apenas os dados necessários com quem entrega. Atualize o status depois de conferir o que aconteceu. Se houver atraso ou entrega frustrada, registre a ocorrência e combine o próximo passo com o cliente; não marque como concluído um pedido apenas porque saiu do estabelecimento."], "links": [{ "href": "/pt/kb.html#help-order-lifecycle", "label": "Revisar status e acompanhamento do pedido" }] }
+      ],
+      "faq": [
+        { "question": "A loja atribui um entregador automaticamente?", "answer": "Não. Configurar entrega comunica opções e custos. Você precisa organizar separadamente quem entrega e como confirmará o resultado." },
+        { "question": "Posso oferecer retirada e entrega?", "answer": "Ative no Store Studio as opções disponíveis para seu negócio e teste o carrinho. Mantenha endereço, cobertura, horário e tarifa atualizados." },
+        { "question": "A calculadora mostra meu lucro líquido?", "answer": "Não. Ela estima a contribuição com as receitas e custos informados. Não inclui automaticamente todas as despesas, obrigações e impostos do negócio." }
+      ],
+      "sources": [{ "href": "/pt/kb.html#help-shipping", "label": "Opções de entrega e retirada" }, { "href": "/pt/kb.html#help-publish-share", "label": "Publicar e testar sua loja" }, { "href": "/pt/kb.html#help-order-lifecycle", "label": "Ciclo de vida do pedido" }]
+    }
+  }
+}

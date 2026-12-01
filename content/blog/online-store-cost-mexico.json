@@ -1,0 +1,374 @@
+{
+  "id": "online-store-cost-mexico",
+  "publishedAt": "2026-09-26",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "store-creation",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "create-online-store-ai",
+    "best-store-platforms-mexico"
+  ],
+  "starter": {
+    "topic": "create-store",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "cuanto-cuesta-tienda-online-mexico",
+      "title": "Cuánto cuesta crear una tienda online en México en 2026",
+      "description": "Montos de referencia en pesos mexicanos para abrir una tienda online: plataformas, dominio, hosting, comisiones y costos ocultos, con una ruta para empezar en cero.",
+      "summary": "Abrir una tienda online en México puede costar desde cero hasta decenas de miles de pesos: depende del camino que elijas. La plataforma, el dominio, el catálogo y las comisiones por venta son las cuatro partidas que definen el presupuesto, y conviene calcularlas antes de pagar nada.",
+      "cta": "Empezar mi tienda sin mensualidad",
+      "sections": [
+        {
+          "heading": "Respuesta corta: rangos de referencia en pesos",
+          "paragraphs": [
+            "El costo de crear una tienda online en México depende del camino que tomes. Como referencia orientativa de 2026: comenzar con una plataforma sin mensualidad cuesta 0 pesos; las plataformas de suscripción entran típicamente entre 200 y 1,000 pesos al mes en su plan básico; un dominio propio cuesta entre 250 y 600 pesos al año; y una tienda hecha a medida por una agencia parte de alrededor de 5,000 pesos y puede pasar de 30,000.",
+            "Son montos aproximados para dimensionar el presupuesto, no cotizaciones: los precios de cada proveedor cambian y conviene verificarlos vigentes. Lo importante es entender que la pregunta no es cuánto cuesta una tienda online, sino cuánto cuesta el camino que corresponde a tu etapa."
+          ]
+        },
+        {
+          "heading": "Las cuatro partidas que definen tu presupuesto",
+          "paragraphs": [
+            "Antes de comparar plataformas, separa el costo en cuatro partidas. La primera es la plataforma: suscripción mensual, porcentaje por venta o gratis con servicios opcionales. La segunda es el dominio propio, que no es obligatorio para empezar pero da imagen profesional. La tercera es el contenido: fotos de producto, descripciones y, en algunos casos, un diseñador. La cuarta es la venta misma: comisiones del canal, tarifas de la pasarela de pago y, si aplican, envíos."
+          ],
+          "bullets": [
+            "Plataforma: mensualidad, comisión por venta o 0 pesos al iniciar",
+            "Dominio propio: gasto anual opcional, desde unos cientos de pesos",
+            "Contenido: fotos, textos y diseño, la partida más subestimada",
+            "Cobro: tarifa del proveedor de pagos por cada transacción"
+          ]
+        },
+        {
+          "heading": "Cuatro caminos, cuatro presupuestos distintos",
+          "paragraphs": [
+            "Vender en un marketplace no exige mensualidad, pero cobra comisiones por venta y te deja sin control de la marca ni del cliente. Una plataforma SaaS de e-commerce cobra mensualidad y ofrece herramientas completas para catálogos grandes. Un sitio a medida con agencia es el camino más caro y tiene sentido cuando la operación ya es seria. Y una tienda ligera basada en WhatsApp parte de costo cero: publicas un catálogo con carrito, recibes el pedido en tu chat y cobras como ya cobras hoy."
+          ],
+          "bullets": [
+            "Marketplace: sin mensualidad, con comisiones por venta y marca compartida",
+            "SaaS de e-commerce: mensualidad fija, ideal para catálogos grandes",
+            "Sitio a medida: el más caro, para operaciones consolidadas",
+            "Tienda ligera con WhatsApp: arranca en 0 pesos, ideal para empezar esta semana"
+          ]
+        },
+        {
+          "heading": "Los costos ocultos que casi nadie calcula",
+          "paragraphs": [
+            "El gasto real rara vez es la mensualidad. Aparece en las fotos de producto repetidas cada temporada, en el tiempo que toma actualizar precios, en la publicidad para atraer visitantes y en las devoluciones mal calculadas. También aparece en el cobro: cada pasarela cobra un porcentaje más una cuota fija por transacción, y ese costo debe caber dentro de tu margen.",
+            "Calcula la contribución real de cada producto antes de fijar precios: precio de venta menos costo, empaque, entrega y comisiones. Si ese número sale negativo o casi nulo, ninguna plataforma barata lo va a arreglar."
+          ]
+        },
+        {
+          "heading": "Cómo empezar con presupuesto cero (y sin renunciar a lo esencial)",
+          "paragraphs": [
+            "Empezar en cero no significa una tienda improvisada. Con MiniTiendAI describes tu negocio, recibes una base con IA y la corriges con tus productos y precios reales; publicas gratis y sin mensualidad, con hasta dos negocios por cuenta. Los pedidos llegan por WhatsApp sin comisión de la plataforma, y el cobro puede empezar con transferencia o efectivo contra entrega.",
+            "El dominio propio y la ayuda experta son opcionales y se agregan cuando el canal ya vende. Es el orden recomendado para un presupuesto apretado: primero catálogo claro y pedidos fluidos, después marca y paid media."
+          ],
+          "bullets": [
+            "Publicación gratis, sin mensualidad de plataforma",
+            "Pedidos por WhatsApp con 0% de comisión de MiniTiendAI",
+            "Dominio propio y configuración experta como extras posteriores",
+            "Pagos integrados opcionales: 1% por pago confirmado, en piloto en México"
+          ],
+          "links": [
+            {
+              "href": "/que-es-minitiendai/",
+              "label": "Ver qué incluye MiniTiendAI"
+            },
+            {
+              "href": "/kb.html#help-create-first-store",
+              "label": "Pasos para publicar tu primera tienda"
+            },
+            {
+              "href": "/blog/guia-buen-fin-2026-tienda-online/",
+              "label": "Con presupuesto cero también puedes vender en el Buen Fin: guía con fechas"
+            }
+          ]
+        },
+        {
+          "heading": "Cuándo sí vale la pena pagar",
+          "paragraphs": [
+            "Hay dos gastos que suelen regresar su costo. El dominio propio, cuando la tienda ya recibe visitas constantes y quieres una marca memorable en tarjetas, etiquetas y redes. Y la publicidad, cuando el catálogo convierte: si de cada diez visitas tres preguntan, un peso en anuncios rinde más que un peso en rediseño.",
+            "En cambio, pagar más plataforma antes de validar la demanda suele ser dinero adelantado. La regla práctica: gasta cuando algo ya funciona y necesita escala, no para resolver un problema que aún no tienes."
+          ]
+        },
+        {
+          "heading": "Ejemplo: presupuesto de arranque para una boutique",
+          "paragraphs": [
+            "Una boutique que empieza esta semana con catálogo de 20 productos puede operar así: tienda publicada en 0 pesos con base creada por IA y corregida a mano; dominio propio de unos 300 a 500 pesos al año contratado en el primer mes de ventas; fotos tomadas con el teléfono con luz natural; cobro por transferencia o efectivo contra entrega; y un fondo pequeño de contenido para redes. Total del primer mes: de 0 a 500 pesos.",
+            "El mismo negocio con plataforma de suscripción y diseñador arrancaría en varios miles de pesos. La diferencia no es profesionalismo, es etapa: el presupuesto chico bien usado valida la demanda que después justifica invertir más."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Se puede tener una tienda online completamente gratis?",
+          "answer": "Sí para empezar. Con MiniTiendAI publicas sin mensualidad y recibes pedidos por WhatsApp sin comisión de la plataforma; puedes cobrar por transferencia o efectivo contra entrega sin costo adicional. Los gastos aparecen después y son opcionales: dominio propio, pagos integrados en piloto y ayuda experta."
+        },
+        {
+          "question": "¿Cuánto cuesta un dominio propio en México?",
+          "answer": "Como referencia, un dominio .com cuesta típicamente entre 250 y 600 pesos mexicanos al año según el registrador y promociones vigentes. No es obligatorio para publicar: primero valida ventas con tu enlace gratuito y contrata el dominio cuando la tienda ya recibe visitas."
+        },
+        {
+          "question": "¿Qué comisiones debo considerar al vender en línea?",
+          "answer": "Tres tipos: la comisión del canal donde vendes (los marketplaces suelen cobrar por venta), la tarifa del proveedor de pagos por transacción y, en tu propio cálculo, el costo de entrega. Los pedidos por WhatsApp en MiniTiendAI no tienen comisión de la plataforma; los pagos integrados opcionales cobran 1% por pago confirmado más la tarifa del proveedor, en piloto en México."
+        },
+        {
+          "question": "¿Conviene empezar con una plataforma de pago o con una gratuita?",
+          "answer": "Si aún no validas demanda, empieza gratis: la mensualidad no vende por ti y el catálogo claro sí. Cambia a un plan pagado cuando necesites funciones específicas que tu operación ya justifica, no antes."
+        }
+      ],
+      "answer": "Crear una tienda online en México cuesta desde 0 pesos (plataforma sin mensualidad, pedidos por WhatsApp, cobro por transferencia) hasta varios miles de pesos al año (suscripciones, dominio, diseño, publicidad); las cuatro partidas a calcular son plataforma, dominio, contenido y comisiones por cobro.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online (contexto del mercado mexicano)"
+        },
+        {
+          "href": "/que-es-minitiendai/",
+          "label": "Precios y límites de MiniTiendAI"
+        }
+      ]
+    },
+    "en": {
+      "slug": "how-much-does-an-online-store-cost",
+      "title": "How much does it cost to create an online store in Mexico (2026)",
+      "description": "Reference amounts in Mexican pesos for opening an online store: platforms, domain, hosting, fees, and hidden costs, plus a zero-budget way to start.",
+      "summary": "Opening an online store in Mexico can cost from zero to tens of thousands of pesos: it depends on the path you choose. Platform, domain, catalog content, and selling fees are the four budget lines that define the total, and they are worth pricing out before you pay anything.",
+      "cta": "Start my store with no subscription",
+      "sections": [
+        {
+          "heading": "Short answer: reference ranges in pesos",
+          "paragraphs": [
+            "The cost of creating an online store in Mexico depends on the path you take. As an approximate 2026 reference: starting on a platform with no subscription costs 0 pesos; subscription platforms typically run 200 to 1,000 pesos per month on entry plans; a custom domain costs 250 to 600 pesos per year; and a store built by an agency starts around 5,000 pesos and can exceed 30,000.",
+            "These are rough amounts for sizing a budget, not quotes: every provider changes prices, so verify current rates. The useful insight is that the real question is not what an online store costs, but what the path that matches your stage costs."
+          ]
+        },
+        {
+          "heading": "The four budget lines that define your total",
+          "paragraphs": [
+            "Before comparing platforms, split the cost into four lines. First, the platform: monthly subscription, a cut of each sale, or free with optional services. Second, the custom domain, which is not required to start but reads as professional. Third, content: product photos, descriptions, and sometimes a designer. Fourth, the sale itself: channel fees, payment processor fees, and shipping where it applies."
+          ],
+          "bullets": [
+            "Platform: subscription, per-sale fee, or 0 pesos to start",
+            "Custom domain: optional annual cost, a few hundred pesos",
+            "Content: photos, copy, and design, the most underestimated line",
+            "Charging: the payment provider's fee on every transaction"
+          ]
+        },
+        {
+          "heading": "Four paths, four different budgets",
+          "paragraphs": [
+            "Selling on a marketplace requires no subscription but charges per sale and leaves you without control of the brand or the customer relationship. An e-commerce SaaS platform charges a monthly fee and offers full tooling for large catalogs. A custom-built site is the most expensive path and makes sense once operations are serious. And a lightweight WhatsApp-based store starts at zero: you publish a catalog with a cart, receive the order in your chat, and charge the way you already charge today."
+          ],
+          "bullets": [
+            "Marketplace: no subscription, per-sale fees, shared branding",
+            "E-commerce SaaS: fixed monthly fee, best for large catalogs",
+            "Custom site: most expensive, for consolidated operations",
+            "Lightweight WhatsApp store: starts at 0 pesos, ready this week"
+          ]
+        },
+        {
+          "heading": "The hidden costs almost nobody budgets",
+          "paragraphs": [
+            "The real expense is rarely the subscription. It shows up in product photos redone every season, in the time it takes to update prices, in advertising to attract visitors, and in badly calculated returns. It also shows up when charging: every processor takes a percentage plus a fixed fee per transaction, and that cost must fit inside your margin.",
+            "Calculate each product's real contribution before setting prices: sale price minus cost, packaging, delivery, and fees. If that number is negative or near zero, no cheap platform will fix it."
+          ]
+        },
+        {
+          "heading": "How to start on a zero budget (without giving up the essentials)",
+          "paragraphs": [
+            "Starting at zero does not mean an improvised store. With MiniTiendAI you describe your business, receive an AI-drafted base, and correct it with your real products and prices; you publish for free with no subscription, up to two businesses per account. Orders arrive on WhatsApp with no platform commission, and charging can start with bank transfer or cash on delivery.",
+            "A custom domain and expert setup are optional add-ons for when the channel already sells. That is the recommended order on a tight budget: first a clear catalog and smooth orders, then brand and paid traffic."
+          ],
+          "bullets": [
+            "Free publishing, no platform subscription",
+            "WhatsApp orders with 0% MiniTiendAI commission",
+            "Custom domain and expert setup as later extras",
+            "Optional integrated payments: 1% per confirmed payment, Mexico pilot"
+          ],
+          "links": [
+            {
+              "href": "/en/what-is-minitiendai/",
+              "label": "See what MiniTiendAI includes"
+            },
+            {
+              "href": "/en/kb.html#help-create-first-store",
+              "label": "Steps to publish your first store"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-online-store-prep/",
+              "label": "Selling during the big sales event on a zero budget: the dated checklist"
+            }
+          ]
+        },
+        {
+          "heading": "When paying is actually worth it",
+          "paragraphs": [
+            "Two expenses tend to return their cost. A custom domain, once the store receives steady visits and you want a memorable brand on cards, labels, and social media. And advertising, once the catalog converts: if three out of ten visitors ask about a product, a peso in ads outperforms a peso in redesign.",
+            "Paying for a bigger platform before validating demand is usually money spent early. The practical rule: spend when something already works and needs scale, not to solve a problem you do not have yet."
+          ]
+        },
+        {
+          "heading": "Example: a boutique's starting budget",
+          "paragraphs": [
+            "A boutique launching this week with a 20-product catalog can operate like this: store published at 0 pesos with an AI-drafted base corrected by hand; a custom domain of roughly 300 to 500 pesos per year bought in the first month of sales; phone photos with natural light; charging by transfer or cash on delivery; and a small content fund for social media. First-month total: 0 to 500 pesos.",
+            "The same business with a subscription platform and a designer would start at several thousand pesos. The difference is not professionalism, it is stage: a small budget used well validates the demand that later justifies investing more."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can you really have an online store completely free?",
+          "answer": "Yes, to start. On MiniTiendAI you publish with no subscription and receive WhatsApp orders with no platform commission; you can charge by transfer or cash on delivery at no extra cost. Expenses appear later and are optional: custom domain, integrated payments in pilot, and expert help."
+        },
+        {
+          "question": "How much does a custom domain cost in Mexico?",
+          "answer": "As a reference, a .com domain typically costs 250 to 600 Mexican pesos per year depending on the registrar and current promotions. It is not required to publish: validate sales with your free link first and buy the domain once the store gets steady visits."
+        },
+        {
+          "question": "Which fees should I consider when selling online?",
+          "answer": "Three kinds: the channel fee (marketplaces usually take a cut per sale), the payment provider's per-transaction fee, and delivery cost inside your own math. WhatsApp orders on MiniTiendAI carry no platform commission; optional integrated payments charge 1% per confirmed payment plus the provider fee, in a Mexico pilot."
+        },
+        {
+          "question": "Should I start with a paid platform or a free one?",
+          "answer": "If you have not validated demand yet, start free: a subscription does not sell for you, but a clear catalog does. Move to a paid plan when you need specific features your operation already justifies, not before."
+        }
+      ],
+      "answer": "Creating an online store in Mexico costs from 0 pesos (no-subscription platform, WhatsApp orders, transfer payments) to thousands of pesos a year (subscriptions, domain, design, ads); the four lines to price out are platform, domain, content, and charging fees.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online (Mexican market context)"
+        },
+        {
+          "href": "/en/what-is-minitiendai/",
+          "label": "MiniTiendAI pricing and limits"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "quanto-custa-loja-virtual",
+      "title": "Quanto custa criar uma loja virtual no México em 2026",
+      "description": "Valores de referência em pesos mexicanos para abrir uma loja virtual: plataformas, domínio, hospedagem, comissões e custos escondidos, com um caminho para começar sem gastar.",
+      "summary": "Abrir uma loja virtual no México pode custar de zero a dezenas de milhares de pesos: depende do caminho escolhido. Plataforma, domínio, conteúdo do catálogo e taxas de venda são as quatro linhas que definem o orçamento, e vale precificá-las antes de pagar qualquer coisa.",
+      "cta": "Começar minha loja sem mensalidade",
+      "sections": [
+        {
+          "heading": "Resposta curta: faixas de referência em pesos",
+          "paragraphs": [
+            "O custo de criar uma loja virtual no México depende do caminho. Como referência aproximada de 2026: começar em uma plataforma sem mensalidade custa 0 pesos; plataformas de assinatura ficam tipicamente entre 200 e 1.000 pesos por mês no plano básico; um domínio próprio custa de 250 a 600 pesos por ano; e uma loja feita por agência começa perto de 5.000 pesos e pode passar de 30.000.",
+            "São valores aproximados para dimensionar o orçamento, não cotações: os preços de cada provedor mudam e devem ser conferidos na data da contratação. O ponto importante é que a pergunta certa não é quanto custa uma loja virtual, e sim quanto custa o caminho que combina com a sua fase."
+          ]
+        },
+        {
+          "heading": "As quatro linhas que definem o seu orçamento",
+          "paragraphs": [
+            "Antes de comparar plataformas, separe o custo em quatro linhas. A primeira é a plataforma: assinatura mensal, porcentagem por venda ou grátis com serviços opcionais. A segunda é o domínio próprio, que não é obrigatório para começar, mas passa profissionalismo. A terceira é o conteúdo: fotos de produto, descrições e, às vezes, um designer. A quarta é a venda em si: comissões do canal, tarifa do meio de pagamento e, quando houver, frete."
+          ],
+          "bullets": [
+            "Plataforma: mensalidade, comissão por venda ou 0 pesos para começar",
+            "Domínio próprio: gasto anual opcional, a partir de poucas centenas de pesos",
+            "Conteúdo: fotos, textos e design, a linha mais subestimada",
+            "Recebimento: tarifa do provedor de pagamentos em cada transação"
+          ]
+        },
+        {
+          "heading": "Quatro caminhos, quatro orçamentos diferentes",
+          "paragraphs": [
+            "Vender em um marketplace não exige mensalidade, mas cobra comissão por venda e deixa você sem controle da marca e do cliente. Uma plataforma SaaS de e-commerce cobra mensalidade e oferece ferramentas completas para catálogos grandes. Um site feito sob medida é o caminho mais caro e faz sentido quando a operação já é consolidada. E uma loja leve baseada no WhatsApp parte do custo zero: você publica um catálogo com carrinho, recebe o pedido no seu chat e cobra como já cobra hoje."
+          ],
+          "bullets": [
+            "Marketplace: sem mensalidade, com comissões e marca compartilhada",
+            "SaaS de e-commerce: mensalidade fixa, ideal para catálogos grandes",
+            "Site sob medida: o mais caro, para operações consolidadas",
+            "Loja leve com WhatsApp: começa em 0 pesos, pronta nesta semana"
+          ]
+        },
+        {
+          "heading": "Os custos escondidos que quase ninguém calcula",
+          "paragraphs": [
+            "O gasto real raramente é a mensalidade. Ele aparece nas fotos refeitas a cada temporada, no tempo para atualizar preços, na publicidade para atrair visitantes e nas devoluções mal calculadas. Também aparece no recebimento: todo provedor cobra uma porcentagem mais uma taxa fixa por transação, e esse custo precisa caber na sua margem.",
+            "Calcule a contribuição real de cada produto antes de definir preços: preço de venda menos custo, embalagem, entrega e taxas. Se esse número der negativo ou quase zero, nenhuma plataforma barata vai resolver."
+          ]
+        },
+        {
+          "heading": "Como começar com orçamento zero (sem abrir mão do essencial)",
+          "paragraphs": [
+            "Começar sem gastar não significa uma loja improvisada. No MiniTiendAI você descreve o seu negócio, recebe uma base criada por IA e a corrige com seus produtos e preços reais; publica grátis e sem mensalidade, com até dois negócios por conta. Os pedidos chegam pelo WhatsApp sem comissão da plataforma, e o recebimento pode começar com transferência ou dinheiro na entrega.",
+            "O domínio próprio e a ajuda especializada são opcionais e entram quando o canal já vende. Essa é a ordem recomendada com orçamento apertado: primeiro catálogo claro e pedidos fluidos, depois marca e mídia paga."
+          ],
+          "bullets": [
+            "Publicação grátis, sem mensalidade de plataforma",
+            "Pedidos pelo WhatsApp com 0% de comissão do MiniTiendAI",
+            "Domínio próprio e configuração especializada como extras futuros",
+            "Pagamentos integrados opcionais: 1% por pagamento confirmado, em piloto no México"
+          ],
+          "links": [
+            {
+              "href": "/pt/o-que-e-minitiendai/",
+              "label": "Ver o que o MiniTiendAI inclui"
+            },
+            {
+              "href": "/pt/kb.html#help-create-first-store",
+              "label": "Passos para publicar sua primeira loja"
+            },
+            {
+              "href": "/pt/blog/guia-buen-fin-2026-loja-online/",
+              "label": "Com orçamento zero também dá para vender na temporada de descontos: checklist com datas"
+            }
+          ]
+        },
+        {
+          "heading": "Quando vale a pena pagar",
+          "paragraphs": [
+            "Dois gastos costumam retornar o investimento. O domínio próprio, quando a loja já recebe visitas constantes e você quer uma marca memorável em cartões, etiquetas e redes. E a publicidade, quando o catálogo converte: se três em cada dez visitas perguntam sobre um produto, um peso em anúncios rende mais que um peso em redesign.",
+            "Já pagar por uma plataforma maior antes de validar a demanda costuma ser dinheiro adiantado. A regra prática: gaste quando algo já funciona e precisa de escala, não para resolver um problema que você ainda não tem."
+          ]
+        },
+        {
+          "heading": "Exemplo: orçamento de arranque para uma loja de roupa",
+          "paragraphs": [
+            "Uma loja feminina que começa nesta semana com catálogo de 20 produtos pode operar assim: loja publicada por 0 pesos com base criada por IA e corrigida à mão; domínio próprio de 300 a 500 pesos por ano contratado no primeiro mês de vendas; fotos feitas com o celular com luz natural; recebimento por transferência ou dinheiro na entrega; e uma verba pequena de conteúdo para redes. Total do primeiro mês: de 0 a 500 pesos.",
+            "O mesmo negócio com plataforma de assinatura e designer começaria em vários milhares de pesos. A diferença não é profissionalismo, é fase: o orçamento pequeno bem usado valida a demanda que depois justifica investir mais."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Dá para ter uma loja virtual completamente grátis?",
+          "answer": "Sim, para começar. No MiniTiendAI você publica sem mensalidade e recebe pedidos pelo WhatsApp sem comissão da plataforma; pode receber por transferência ou dinheiro na entrega sem custo adicional. Os gastos aparecem depois e são opcionais: domínio próprio, pagamentos integrados em piloto e ajuda especializada."
+        },
+        {
+          "question": "Quanto custa um domínio próprio no México?",
+          "answer": "Como referência, um domínio .com custa tipicamente entre 250 e 600 pesos mexicanos por ano, conforme o registrador e as promoções vigentes. Ele não é obrigatório para publicar: valide vendas com o seu link gratuito e contrate o domínio quando a loja já receber visitas."
+        },
+        {
+          "question": "Quais taxas preciso considerar ao vender online?",
+          "answer": "Três tipos: a comissão do canal (marketplaces costumam cobrar por venda), a tarifa do provedor de pagamentos por transação e o custo de entrega dentro da sua conta. Os pedidos pelo WhatsApp no MiniTiendAI não têm comissão da plataforma; os pagamentos integrados opcionais cobram 1% por pagamento confirmado mais a tarifa do provedor, em piloto no México."
+        },
+        {
+          "question": "Vale mais a pena começar com plataforma paga ou grátis?",
+          "answer": "Se você ainda não validou a demanda, comece grátis: a mensalidade não vende por você, e o catálogo claro sim. Mude para um plano pago quando precisar de funções específicas que a sua operação já justifica, não antes."
+        }
+      ],
+      "answer": "Criar uma loja virtual no México custa de 0 pesos (plataforma sem mensalidade, pedidos pelo WhatsApp, recebimento por transferência) a milhares de pesos por ano (assinaturas, domínio, design, anúncios); as quatro linhas a calcular são plataforma, domínio, conteúdo e taxas de recebimento.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online (contexto do mercado mexicano)"
+        },
+        {
+          "href": "/pt/o-que-e-minitiendai/",
+          "label": "Preços e limites do MiniTiendAI"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "id": "product-selection",
+  "publishedAt": "2026-09-05",
+  "updatedAt": "2026-09-05",
+  "reviewedAt": "2026-09-05",
+  "category": "entrepreneurship",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "worksheet": "margin",
+  "starter": {
+    "topic": "product-selection",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "relatedIds": [
+    "validate-business-idea",
+    "sell-pet-products"
+  ],
+  "translations": {
+    "es": {
+      "slug": "productos-para-vender-por-internet",
+      "title": "Qué productos vender por internet: prueba tu primer catálogo",
+      "description": "Compara ideas por costo, entrega y demanda. Calcula la contribución de un pedido y prepara un catálogo pequeño en MiniTiendAI.",
+      "summary": "Elige productos que puedas conseguir, explicar y entregar con costos claros. Convierte una lista de ideas en una prueba pequeña con clientes reales.",
+      "cta": "Crear mi catálogo de prueba",
+      "sections": [
+        {
+          "heading": "Elige una situación de compra concreta",
+          "paragraphs": [
+            "Describe quién compraría, para qué ocasión y cómo recibiría el pedido. Los regalos para recoger el viernes necesitan una oferta distinta de los artículos de limpieza con entrega semanal. Descarta ideas que dependen de proveedores o plazos que todavía no puedes confirmar."
+          ]
+        },
+        {
+          "heading": "Compara ideas con sus dificultades reales",
+          "paragraphs": [
+            "Papelería: fácil de fotografiar, pero el envío pesa en pedidos baratos. Regalos personalizados: requieren plazos y aprobación. Limpieza: revisa envases y transporte. Alimentos empacados: informa fechas y conservación. Accesorios para mascotas: explica tamaños y materiales. Artesanías: muestra medidas y diferencias entre piezas. Son ejemplos para evaluar, no tendencias ni ganancias garantizadas."
+          ]
+        },
+        {
+          "heading": "Verifica el abastecimiento",
+          "paragraphs": [
+            "Pregunta por compra mínima, reposición, defectos y condiciones del proveedor. Pide una muestra cuando la calidad sea relevante y toma fotos propias. Si trabajas por encargo, muestra el plazo junto al producto; no anuncies entrega inmediata de mercancía que aún no has conseguido."
+          ]
+        },
+        {
+          "heading": "Calcula el pedido completo",
+          "image": { "src": "/assets/images/guides/product-selection-es.png", "alt": "Calculadora de contribución de MiniTiendAI en español con un pedido de ejemplo y sus costos", "width": 1120, "height": 444, "caption": "Captura real de la calculadora de esta guía: el ejemplo de 100 deja una contribución de 37 antes de otros gastos. Son cifras ilustrativas, no una previsión de ganancias." },
+          "paragraphs": [
+            "La calculadora de esta página compara precio de venta con producto, empaque, entrega y comisión. El ejemplo vende por 100 y deja 37 antes de otros gastos. Cambia las cifras por las tuyas. Faltan costos como tiempo, renta e impuestos; un resultado positivo no garantiza ganancias."
+          ]
+        },
+        {
+          "heading": "Prepara cinco fichas en MiniTiendAI",
+          "paragraphs": [
+            "Abre Crear gratis con IA y describe productos, ciudad y cliente. Guarda la base y abre Productos para corregir nombres, precios, imágenes y disponibilidad. Empieza con cinco fichas completas. Incluye material, tamaño o presentación; elimina promesas y testimonios inventados. Conserva el borrador privado hasta poder cumplir sus condiciones."
+          ]
+        },
+        {
+          "heading": "Busca señales de compra",
+          "paragraphs": [
+            "Comparte el catálogo publicado con personas que tengan la necesidad que buscas atender. Pide que encuentren un artículo y expliquen qué información falta. Una solicitud con cantidad, fecha y zona es distinta de un elogio al diseño. Confirma por WhatsApp y registra el resultado; los clics no son ventas pagadas."
+          ]
+        },
+        {
+          "heading": "Decide qué conservar",
+          "paragraphs": [
+            "Revisa preguntas repetidas, costos reales, retrasos y cancelaciones. Mantén productos que puedas abastecer y explicar. Si nadie solicita un artículo, cambia una cosa a la vez: foto, presentación o audiencia. Registra la fecha y el resultado. El catálogo debe reflejar lo aprendido y tus existencias reales."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Qué productos son más rentables?",
+          "answer": "Depende de compra, entrega, devoluciones, comisiones y operación. Calcula tus propios costos y valida solicitudes reales antes de invertir."
+        },
+        {
+          "question": "¿La IA garantiza que venderé?",
+          "answer": "No. StoreCraft AI prepara una base editable. Tú verificas información, demanda, precios y disponibilidad antes de publicar."
+        },
+        {
+          "question": "¿Necesito mucho inventario?",
+          "answer": "Puedes probar una selección pequeña o trabajar por encargo con plazos honestos. No confirmes una entrega que no puedas cumplir."
+        }
+      ],
+      "answer": "Elige productos que puedas conseguir, explicar y entregar con costos claros. Convierte una lista de ideas en una prueba pequeña con clientes reales.",
+      "sources": [
+        {
+          "href": "/kb.html#help-products-categories",
+          "label": "Administrar productos en MiniTiendAI"
+        }
+      ]
+    },
+    "en": {
+      "slug": "choose-products-to-sell-online",
+      "title": "What should you sell online? Test your first small catalog",
+      "description": "Compare product ideas by fulfilment, cost and demand. Calculate an order’s contribution and build a small test catalog with MiniTiendAI.",
+      "summary": "Choose products you can source, explain and fulfil at a known cost. Turn a list of possibilities into a small experiment with real customers.",
+      "cta": "Create my test catalog",
+      "sections": [
+        {
+          "heading": "Choose a specific buying situation",
+          "paragraphs": [
+            "Describe who would buy, for which occasion and how the order would reach them. Gifts for Friday pickup need a different offer from household supplies delivered weekly. Set aside ideas that depend on suppliers or lead times you cannot yet confirm."
+          ]
+        },
+        {
+          "heading": "Compare ideas with their actual tradeoffs",
+          "paragraphs": [
+            "Stationery is easy to photograph, but shipping can dominate small orders. Personalized gifts need lead times and approval. Cleaning products need suitable packaging and transport. Packaged foods need dates and storage details. Pet accessories need sizes and materials. Crafts need measurements and explanations of differences between pieces. These are examples to evaluate, not verified trends or earnings promises."
+          ]
+        },
+        {
+          "heading": "Check your supply",
+          "paragraphs": [
+            "Ask about minimum purchases, replenishment, defects and supplier terms. Order a sample when quality matters and take your own pictures. If products are made to order, display preparation time beside each item; do not advertise immediate delivery for merchandise you have not secured."
+          ]
+        },
+        {
+          "heading": "Calculate the whole order",
+          "image": { "src": "/assets/images/guides/product-selection-en.png", "alt": "MiniTiendAI contribution worksheet in English with an example order and its costs", "width": 1120, "height": 444, "caption": "Actual worksheet from this guide: the example selling price of 100 leaves a contribution of 37 before other expenses. These are illustrative figures, not an earnings forecast." },
+          "paragraphs": [
+            "The worksheet compares a selling price with product cost, packaging, delivery and processing fees. The example sells for 100 and leaves 37 before other expenses. Replace the figures with yours. Costs such as your time, rent and taxes are excluded; a positive result does not guarantee profit."
+          ]
+        },
+        {
+          "heading": "Prepare five listings in MiniTiendAI",
+          "paragraphs": [
+            "Open the free AI creator and describe your products, city and customers. Save the draft and open Products to correct names, prices, pictures and availability. Start with five complete listings. Include materials, dimensions or pack size; remove invented promises and testimonials. Keep the draft private until you can fulfil its terms."
+          ]
+        },
+        {
+          "heading": "Look for buying signals",
+          "paragraphs": [
+            "Share the published catalog with people who have the need you want to serve. Ask them to find an item and explain what information is missing. A request with quantity, date and service area differs from a design compliment. Confirm through WhatsApp and record the outcome; clicks are not paid sales."
+          ]
+        },
+        {
+          "heading": "Decide what to keep",
+          "paragraphs": [
+            "Review repeated questions, actual costs, delays and cancellations. Keep items you can source and explain. If nobody requests a product, change one thing at a time: its picture, presentation or audience. Record the date and result. Your catalog should reflect what you learned and the stock you actually have."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Which products are most profitable?",
+          "answer": "Purchasing, delivery, returns, fees and operations all matter. Calculate your own costs and validate real requests before investing."
+        },
+        {
+          "question": "Does AI guarantee sales?",
+          "answer": "No. StoreCraft AI prepares an editable draft. You verify information, demand, pricing and availability before publishing."
+        },
+        {
+          "question": "Do I need a large inventory?",
+          "answer": "You can test a small selection or sell made-to-order items with honest lead times. Do not confirm an order you cannot fulfil."
+        }
+      ],
+      "answer": "Choose products you can source, explain and fulfil at a known cost. Turn a list of possibilities into a small experiment with real customers.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-products-categories",
+          "label": "Manage products in MiniTiendAI"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "produtos-para-vender-pela-internet",
+      "title": "O que vender pela internet: teste seu primeiro catálogo",
+      "description": "Compare ideias por custo, entrega e demanda. Calcule a contribuição de um pedido e prepare um catálogo pequeno no MiniTiendAI.",
+      "summary": "Escolha produtos que consegue obter, explicar e entregar com custos conhecidos. Transforme uma lista de ideias em um pequeno teste com clientes reais.",
+      "cta": "Criar meu catálogo de teste",
+      "sections": [
+        {
+          "heading": "Escolha uma situação de compra concreta",
+          "paragraphs": [
+            "Descreva quem compraria, para qual ocasião e como receberia o pedido. Presentes para retirada na sexta precisam de uma oferta diferente de produtos de limpeza com entrega semanal. Deixe de lado ideias que dependem de fornecedores ou prazos ainda não confirmados."
+          ]
+        },
+        {
+          "heading": "Compare ideias com suas dificuldades reais",
+          "paragraphs": [
+            "Papelaria é fácil de fotografar, mas o frete pesa em pedidos baratos. Presentes personalizados exigem prazo e aprovação. Limpeza pede embalagem e transporte adequados. Alimentos embalados precisam de datas e conservação. Acessórios para animais exigem tamanhos e materiais. Artesanato pede medidas e explicação das diferenças entre peças. São exemplos para avaliar, não tendências nem promessas de lucro."
+          ]
+        },
+        {
+          "heading": "Confira o fornecimento",
+          "paragraphs": [
+            "Pergunte sobre compra mínima, reposição, defeitos e condições do fornecedor. Peça uma amostra quando a qualidade importar e faça fotos próprias. Se trabalhar por encomenda, mostre o prazo junto ao produto; não anuncie entrega imediata de mercadorias que ainda não conseguiu."
+          ]
+        },
+        {
+          "heading": "Calcule o pedido completo",
+          "image": { "src": "/assets/images/guides/product-selection-pt.png", "alt": "Calculadora de contribuição do MiniTiendAI em português com um pedido de exemplo e seus custos", "width": 1120, "height": 443, "caption": "Captura real da calculadora deste guia: o exemplo de 100 deixa uma contribuição de 37 antes de outras despesas. São valores ilustrativos, não uma previsão de lucro." },
+          "paragraphs": [
+            "A calculadora compara preço de venda com produto, embalagem, entrega e taxa de pagamento. O exemplo vende por 100 e deixa 37 antes de outros gastos. Troque os valores pelos seus. Faltam custos como tempo, aluguel e impostos; um resultado positivo não garante lucro."
+          ]
+        },
+        {
+          "heading": "Prepare cinco fichas no MiniTiendAI",
+          "paragraphs": [
+            "Abra o criador grátis com IA e descreva produtos, cidade e público. Salve a base e abra Produtos para corrigir nomes, preços, fotos e disponibilidade. Comece com cinco fichas completas. Informe material, tamanho ou apresentação; remova promessas e depoimentos inventados. Mantenha o rascunho privado até poder cumprir suas condições."
+          ]
+        },
+        {
+          "heading": "Procure sinais de compra",
+          "paragraphs": [
+            "Compartilhe o catálogo publicado com pessoas que tenham a necessidade que você quer atender. Peça que encontrem um item e expliquem quais informações faltam. Uma solicitação com quantidade, data e área de entrega difere de um elogio ao visual. Confirme pelo WhatsApp e registre o resultado; cliques não são vendas pagas."
+          ]
+        },
+        {
+          "heading": "Decida o que manter",
+          "paragraphs": [
+            "Revise dúvidas repetidas, custos reais, atrasos e cancelamentos. Mantenha produtos que consegue obter e explicar. Se ninguém solicitar um item, mude uma coisa por vez: foto, apresentação ou público. Registre data e resultado. O catálogo deve refletir o aprendizado e o estoque que você realmente possui."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quais produtos são mais lucrativos?",
+          "answer": "Compra, entrega, devoluções, taxas e operação influenciam o resultado. Calcule seus custos e valide solicitações reais antes de investir."
+        },
+        {
+          "question": "A IA garante vendas?",
+          "answer": "Não. O StoreCraft AI prepara uma base editável. Você verifica informações, demanda, preços e disponibilidade antes de publicar."
+        },
+        {
+          "question": "Preciso de muito estoque?",
+          "answer": "Você pode testar uma seleção pequena ou trabalhar por encomenda com prazos honestos. Não confirme pedidos que não possa atender."
+        }
+      ],
+      "answer": "Escolha produtos que consegue obter, explicar e entregar com custos conhecidos. Transforme uma lista de ideias em um pequeno teste com clientes reais.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-products-categories",
+          "label": "Gerenciar produtos no MiniTiendAI"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "coupons",
+  "category": "commerce",
+  "updatedAt": "2026-08-31",
+  "destination": "store",
+  "translations": {
+    "es": {
+      "title": "Crear y controlar cupones",
+      "summary": "Define códigos, tipo de descuento y condiciones, y prueba cada cupón antes de compartirlo.",
+      "body": ["Los cupones pueden tener monto mínimo, vigencia, límite de usos y estado activo. Revisa el impacto comercial del descuento y desactiva campañas terminadas."],
+      "steps": ["Selecciona la tienda y abre la gestión de cupones.", "Crea un código y define descuento y condiciones.", "Guarda y prueba el código en la tienda pública.", "Controla usos y desactiva el cupón cuando deje de aplicar."],
+      "keywords": ["cupones", "descuento", "código promocional", "vigencia", "pedido mínimo"]
+    },
+    "en": {
+      "title": "Create and control coupons",
+      "summary": "Define codes, discount type, and conditions, then test each coupon before sharing it.",
+      "body": ["Coupons can include a minimum order, expiry, usage limit, and active status. Review the business impact of a discount and disable finished campaigns."],
+      "steps": ["Select the store and open coupon management.", "Create a code and define its discount and conditions.", "Save and test the code in the public store.", "Monitor uses and disable the coupon when it no longer applies."],
+      "keywords": ["coupons", "discount", "promo code", "expiry", "minimum order"]
+    },
+    "pt": {
+      "title": "Crie e controle cupons",
+      "summary": "Defina códigos, tipo de desconto e condições, e teste cada cupom antes de compartilhar.",
+      "body": ["Cupons podem ter pedido mínimo, validade, limite de usos e status ativo. Revise o impacto comercial do desconto e desative campanhas encerradas."],
+      "steps": ["Selecione a loja e abra o gerenciamento de cupons.", "Crie um código e defina desconto e condições.", "Salve e teste o código na loja pública.", "Acompanhe os usos e desative o cupom quando não for mais aplicável."],
+      "keywords": ["cupons", "desconto", "código promocional", "validade", "pedido mínimo"]
+    }
+  }
+}

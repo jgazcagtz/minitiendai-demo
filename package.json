@@ -1,0 +1,63 @@
+{
+  "name": "ministoreai",
+  "version": "1.0.0",
+  "description": "MiniTiendAI — Plataforma gratuita para crear tiendas online y menús digitales con IA",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/patch-jwks-rsa.mjs",
+    "lint": "eslint js/ api/ scripts/ tests/",
+    "lint:fix": "eslint js/ api/ scripts/ tests/ --fix",
+    "format": "prettier --write \"js/**/*.js\" \"api/**/*.js\" \"css/**/*.css\" \"*.html\"",
+    "format:check": "prettier --check \"js/**/*.js\" \"api/**/*.js\" \"css/**/*.css\"",
+    "test": "vitest run",
+    "docs:state-machines": "node scripts/generate-state-machines-docs.mjs",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "perf:landing": "npm run build && node scripts/measure-landing-performance.mjs",
+    "test:rules": "npx --yes firebase-tools@15.24.0 emulators:exec --project demo-minitiendai-tests --only firestore \"vitest run tests/firestore-rules.test.js tests/order-inventory-emulator.test.js\"",
+    "test:storage-rules": "npx --yes firebase-tools@15.24.0 emulators:exec --only firestore,storage \"vitest run tests/storage-rules-emulator.test.js\"",
+    "env:check": "node scripts/validate-env.mjs --env-file=.env.local",
+    "firebase:smoke": "node scripts/firebase-smoke.mjs --env-file=.env.local",
+    "ai:smoke": "node scripts/ai-smoke.mjs --env-file=.env.local",
+    "smoke:deployment": "node scripts/smoke-deployment.mjs",
+    "smoke:writes": "node scripts/smoke-write-flows.mjs --env-file=.env.local",
+    "admin:claims:dry-run": "node scripts/migrate-admin-claims.mjs --env-file=.env.local",
+    "data:audit": "node scripts/audit-store-integrity.mjs --env-file=.env.local",
+    "vercel:env:sync": "node scripts/sync-vercel-env.mjs --env-file=.env.local",
+    "build": "node scripts/build.mjs",
+    "verify": "npm run test && npm run lint && npm run build && npm run test:e2e"
+  },
+  "engines": {
+    "node": "24.22.1"
+  },
+  "dependencies": {
+    "firebase-admin": "14.1.0",
+    "nodemailer": "^7.0.13"
+  },
+  "overrides": {
+    "gaxios": "7.2.0",
+    "google-auth-library": "10.9.0",
+    "retry-request": "8.0.3",
+    "teeny-request": "10.1.3",
+    "brace-expansion@2.0.0 - 2.1.6": "2.1.7",
+    "brace-expansion@3.0.0 - 5.0.7": "5.0.8",
+    "@fastify/busboy": ">=3.2.2",
+    "@grpc/grpc-js": ">=1.14.5"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@eslint/js": "^10.0.1",
+    "@firebase/rules-unit-testing": "^5.0.1",
+    "@playwright/test": "^1.62.1",
+    "@vitest/coverage-v8": "^4.1.10",
+    "esbuild": "0.28.1",
+    "eslint": "10.7.0",
+    "eslint-config-prettier": "^10.1.8",
+    "espree": "11.2.0",
+    "lightningcss": "1.32.0",
+    "prettier": "3.9.5",
+    "vitest": "4.1.10"
+  }
+}

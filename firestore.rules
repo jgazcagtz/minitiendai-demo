@@ -1,0 +1,397 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── Helpers ────────────────────────────────────────────────────────────
+    // NOTE: These helpers intentionally avoid extra get()/exists() calls.
+    // Ownership is denormalized as `ownerId` on every child doc (products,
+    // categories, orders) so rule evaluation reads 0 extra documents.
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isSuperAdmin() {
+      return isSignedIn() && request.auth.token.admin == true;
+    }
+
+    function ownsIncoming() {
+      return isSignedIn() && request.resource.data.ownerId == request.auth.uid;
+    }
+
+    function ownsExisting() {
+      return isSignedIn() && resource.data.ownerId == request.auth.uid;
+    }
+
+    function ownsStore(storeId) {
+      return isSignedIn() &&
+        get(/databases/$(database)/documents/stores/$(storeId)).data.userId == request.auth.uid;
+    }
+
+    function isPublishedStoreData(data) {
+      return (
+        ('publicationStatus' in data) && data.publicationStatus == 'published'
+      ) || (
+        !('publicationStatus' in data) && (
+          (('deployed' in data) && data.deployed == true) ||
+          (('published' in data) && data.published == true)
+        )
+      );
+    }
+
+    function canReadStoreData(data) {
+      return isSuperAdmin() ||
+        (isSignedIn() && data.userId == request.auth.uid);
+    }
+
+    function canReadStoreContent(storeId) {
+      return exists(/databases/$(database)/documents/stores/$(storeId)) &&
+        canReadStoreData(get(/databases/$(database)/documents/stores/$(storeId)).data);
+    }
+
+    // ─── Users ──────────────────────────────────────────────────────────────
+    match /users/{userId} {
+      allow read: if isSignedIn() &&
+        (request.auth.uid == userId || isSuperAdmin());
+
+      // Own-doc writes must not touch privilege fields.
+      allow create: if isSignedIn() && request.auth.uid == userId &&
+        (!('isSuperAdmin' in request.resource.data) || request.resource.data.isSuperAdmin == false) &&
+        (!('hasMultipleStores' in request.resource.data) || request.resource.data.hasMultipleStores == false) &&
+        (!('subscriptionStatus' in request.resource.data) || request.resource.data.subscriptionStatus == 'free');
+
+      // Allow-list on changed keys: the owner may only touch their own legal
+      // consent trail plus the local AI-usage timestamp the dashboard writes.
+      // Every server-owned field (counters, plan, billing, payment access,
+      // identity) fails closed by default instead of leaking into client
+      // reach when a deny-list is forgotten.
+      allow update: if isSignedIn() && request.auth.uid == userId &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'termsAcceptedAt', 'termsVersion', 'privacyAcceptedAt', 'privacyVersion',
+          'lastAIGenerationAt'
+        ]);
+
+      // Super admins can write anything
+      allow write: if isSuperAdmin();
+    }
+
+    // ─── Stores ─────────────────────────────────────────────────────────────
+    // Raw store documents are owner/admin-only. Public storefronts are served
+    // by the allowlisted API DTO. `userId` is the canonical owner field.
+    // Creation quotas and counters are enforced by the authenticated API.
+    // Direct creation cannot bypass its milestones or ownership checks.
+    match /stores/{storeId} {
+      allow read: if canReadStoreData(resource.data);
+
+      // Creation is centralized in POST /api/stores/create (Admin SDK).
+      allow create: if false;
+
+      // Lifecycle transitions and deletion are centralized in
+      // POST /api/stores/lifecycle so confirmation, cleanup and counters cannot
+      // be bypassed by a direct SDK call (Admin SDK bypasses these rules).
+      // Allow-list on changed keys: owners may only change the merchant-
+      // editable storefront fields; super admins additionally may correct the
+      // store type. Server-owned fields (lifecycle, publication, domains,
+      // counters, translations, telegramChatId, aiReview, ownership) fail
+      // closed for every client — a new server field can never silently
+      // become client-writable the way a deny-list leak would.
+      allow update: if
+        (isSuperAdmin() &&
+          request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+            'name', 'description', 'industry', 'keywords', 'email', 'phone',
+            'whatsappNumber', 'logo', 'logoUrl',
+            'theme', 'designPreset', 'designSettings', 'designVersion',
+            'merchandising', 'seo', 'shipping', 'assistant',
+            'instagram', 'facebook', 'tiktok', 'twitter', 'youtube', 'linkedin',
+            'storeType'
+          ])) ||
+        (isSignedIn() &&
+          resource.data.userId == request.auth.uid &&
+          request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+            'name', 'description', 'industry', 'keywords', 'email', 'phone',
+            'whatsappNumber', 'logo', 'logoUrl',
+            'theme', 'designPreset', 'designSettings', 'designVersion',
+            'merchandising', 'seo', 'shipping', 'assistant',
+            'instagram', 'facebook', 'tiktok', 'twitter', 'youtube', 'linkedin',
+            // Settings-form fields the dashboard writes directly (2026-11-10
+            // P0: the 2026-10-30 allow-list missed these and denied EVERY
+            // settings save because updatedAt always changes).
+            'currency', 'hours', 'address', 'paypalMeLink', 'mercadoPagoLink',
+            'returnPolicyDays', 'updatedAt'
+          ]));
+      allow delete: if false;
+
+      // Period counters are produced by the server and read through the
+      // authenticated reporting endpoint. A legacy cumulative total is not a day.
+      match /metricsDaily/{day} {
+        allow read, write: if false;
+      }
+
+      // ── Reviews (subcollection) ──────────────────────────────────────────
+      // Raw reviews are owner/admin-only. Public reads go through the
+      // allowlisted API response; creation remains centralized in the API.
+      match /reviews/{reviewId} {
+        allow read: if canReadStoreContent(storeId);
+        // Creation is rate-limited and validated by POST /api/reviews.
+        allow create: if false;
+        // Audit B1: owners moderate (approve/reject) through the API but
+        // cannot hard-delete — removal is a super-admin action only.
+        allow delete: if isSuperAdmin();
+        allow update: if false;
+      }
+
+      // ── Coupons (subcollection) ──────────────────────────────────────────
+      // Coupon previews go through POST /api/coupons/validate; never enumerate publicly.
+      match /coupons/{couponId} {
+        allow read: if isSignedIn() &&
+          (get(/databases/$(database)/documents/stores/$(storeId)).data.userId == request.auth.uid || isSuperAdmin());
+        allow create, update, delete: if isSignedIn() &&
+          (get(/databases/$(database)/documents/stores/$(storeId)).data.userId == request.auth.uid || isSuperAdmin());
+      }
+    }
+
+    // ─── Products ───────────────────────────────────────────────────────────
+    // Raw catalog reads follow owner/admin access to the parent store. Public
+    // catalog data is served by the allowlisted storefront API DTO.
+    match /products/{productId} {
+      allow read: if canReadStoreContent(resource.data.storeId);
+      allow create: if ownsIncoming() && ownsStore(request.resource.data.storeId) &&
+        !request.resource.data.keys().hasAny(['pendingTranslations', 'translationSourceHashes']);
+      allow update: if (ownsExisting() || isSuperAdmin()) &&
+        request.resource.data.ownerId == resource.data.ownerId &&
+        request.resource.data.storeId == resource.data.storeId &&
+        !request.resource.data.diff(resource.data).affectedKeys().hasAny(['pendingTranslations', 'translationSourceHashes']);
+      allow delete: if ownsExisting() || isSuperAdmin();
+    }
+
+    // ─── Categories ─────────────────────────────────────────────────────────
+    match /categories/{categoryId} {
+      allow read: if canReadStoreContent(resource.data.storeId);
+      allow create: if ownsIncoming() && ownsStore(request.resource.data.storeId) &&
+        !request.resource.data.keys().hasAny(['pendingTranslations', 'translationSourceHashes']);
+      allow update: if (ownsExisting() || isSuperAdmin()) &&
+        request.resource.data.ownerId == resource.data.ownerId &&
+        request.resource.data.storeId == resource.data.storeId &&
+        !request.resource.data.diff(resource.data).affectedKeys().hasAny(['pendingTranslations', 'translationSourceHashes']);
+      allow delete: if ownsExisting() || isSuperAdmin();
+    }
+
+    // ─── Payments ───────────────────────────────────────────────────────────
+    match /payments/{paymentId} {
+      allow read: if isSignedIn() &&
+        (resource.data.userId == request.auth.uid || isSuperAdmin());
+      allow write: if isSignedIn() && isSuperAdmin();
+    }
+
+    // Marketplace credentials, account binding, monetary snapshots, webhook
+    // journals and refund intents are server-only, including for admin clients.
+    match /paymentConnections/{connectionId} {
+      allow read, write: if false;
+    }
+    // One-time cross-origin session handoff tickets (marketing origin →
+    // app.minitiendai.com). Digests only; minted and redeemed exclusively by
+    // the API with the Admin SDK.
+    match /auth_tickets/{ticketId} {
+      allow read, write: if false;
+    }
+    match /paymentConnectionVersions/{versionId} {
+      allow read, write: if false;
+    }
+    match /paymentLedger/{ledgerId} {
+      allow read, write: if false;
+    }
+    match /paymentEvents/{eventId} {
+      allow read, write: if false;
+    }
+    match /paymentRefunds/{refundId} {
+      allow read, write: if false;
+    }
+    match /_payment_oauth/{stateId} {
+      allow read, write: if false;
+    }
+
+    // ─── Domain purchases ───────────────────────────────────────────────────
+    match /domain_purchases/{purchaseId} {
+      allow read: if isSignedIn() &&
+        (request.auth.uid == purchaseId || isSuperAdmin());
+      allow write: if isSignedIn() && isSuperAdmin();
+    }
+
+    // Custom-domain reservations and lifecycle events are server-owned. The
+    // authenticated API returns an owner-scoped, sanitized DTO; clients cannot
+    // enumerate hostnames, claim a reservation, or forge activation state.
+    match /custom_domains/{hostname} {
+      allow read, write: if false;
+    }
+
+    match /custom_domain_events/{eventId} {
+      allow read, write: if false;
+    }
+
+    match /product_events/{eventId} {
+      allow read, write: if false;
+    }
+
+    // ─── Premium store purchases ────────────────────────────────────────────
+    match /premium_store_purchases/{purchaseId} {
+      allow read: if isSignedIn() &&
+        (request.auth.uid == purchaseId || isSuperAdmin());
+      allow write: if isSignedIn() && isSuperAdmin();
+    }
+
+    // Premium subscription ledger (W0): immutable, written only by the
+    // premium webhook through the Admin SDK. No client read or write.
+    match /premium_ledger/{ledgerId} {
+      allow read, write: if false;
+    }
+
+    // Buyer-agent sessions (W14/W15): server-owned conversation state, one
+    // document per channel:chatKey. No client read or write — the agent
+    // runtime (Admin SDK) is the only writer.
+    match /agent_sessions/{sessionId} {
+      allow read, write: if false;
+    }
+
+    // Archived buyer-agent conversations (expired or re-entered with another
+    // store). Server-only; `archivedAt` can carry a Firestore TTL policy.
+    match /agent_session_archive/{archiveId} {
+      allow read, write: if false;
+    }
+
+    // Merchant Twilio channels (W15): BYO credentials are server-only, like
+    // paymentConnections. No client read or write.
+    match /twilio_channels/{channelId} {
+      allow read, write: if false;
+    }
+
+    // Premium support threads (W13): tickets created from the bound Telegram
+    // chat, answered by the admin. Server-owned; no client read or write.
+    match /support_premium/{ticketId} {
+      allow read, write: if false;
+    }
+
+    // Buyer marketing opt-outs (W10): HMAC-authenticated one-click
+    // unsubscribes. Server-owned; no client read or write.
+    match /marketing_unsubscribes/{docId} {
+      allow read, write: if false;
+    }
+
+    // Email campaigns (W10): drafted/scheduled through the API, sent by the
+    // handler or the daily cron. Recipient addresses never reach a client.
+    match /marketing_campaigns/{campaignId} {
+      allow read, write: if false;
+    }
+
+    // Auto-SEO posts (W12): AI drafts the owner approves in the dashboard.
+    // Visitors may read only PUBLISHED posts (the public HTML view queries
+    // exactly that); drafts are invisible, and no client ever writes.
+    match /seo_posts/{postId} {
+      allow get, list: if resource.data.status == 'published';
+      allow create, update, delete: if false;
+    }
+
+    // ─── Subscriptions ──────────────────────────────────────────────────────
+    match /subscriptions/{subscriptionId} {
+      allow read: if isSignedIn() &&
+        (request.auth.uid == subscriptionId || isSuperAdmin());
+      allow write: if isSuperAdmin();
+    }
+
+    // ─── Orders ─────────────────────────────────────────────────────────────
+    // Customer checkout flows go through /api/create-order (Admin SDK),
+    // which re-reads prices from the products collection to prevent tampering.
+    // Manual creation, edits, cancellation, reactivation and stock reconciliation
+    // use POST /api/orders/mutate. Archive/restore use POST /api/orders/lifecycle.
+    // Both owner and admin browsers must use these transactions; they cannot
+    // forge stock balances or financial/status fields with a direct SDK write.
+    match /orders/{orderId} {
+      allow get: if isSignedIn() && (ownsExisting() || isSuperAdmin());
+      allow list: if isSignedIn() && (ownsExisting() || isSuperAdmin());
+      allow create, update, delete: if false;
+    }
+
+    // ─── Support messages ───────────────────────────────────────────────────
+    match /support_messages/{messageId} {
+      allow create: if isSignedIn() &&
+        request.resource.data.keys().hasOnly([
+          'userId', 'userEmail', 'subject', 'message', 'status',
+          'createdAt', 'updatedAt', 'adminNotes', 'replies', 'userRead'
+        ]) &&
+        request.resource.data.keys().hasAll([
+          'userId', 'userEmail', 'subject', 'message', 'status',
+          'createdAt', 'updatedAt', 'adminNotes'
+        ]) &&
+        request.resource.data.userId is string &&
+        request.resource.data.userId == request.auth.uid &&
+        request.resource.data.userEmail is string &&
+        request.resource.data.userEmail.size() > 3 &&
+        request.resource.data.userEmail.size() <= 254 &&
+        // Audit B7: the support identity cannot be spoofed — it must be the
+        // verified email of the signed-in account.
+        request.resource.data.userEmail == request.auth.token.email &&
+        request.resource.data.subject is string &&
+        request.resource.data.subject in [
+          'setup', 'upgrade', 'domain', 'technical', 'payments', 'features', 'privacy', 'other'
+        ] &&
+        request.resource.data.message is string &&
+        request.resource.data.message.size() > 0 &&
+        request.resource.data.message.size() <= 5000 &&
+        request.resource.data.status is string &&
+        request.resource.data.status == 'new' &&
+        request.resource.data.createdAt is timestamp &&
+        request.resource.data.createdAt == request.time &&
+        request.resource.data.updatedAt is timestamp &&
+        request.resource.data.updatedAt == request.time &&
+        request.resource.data.adminNotes is string &&
+        request.resource.data.adminNotes == '' &&
+        (!('replies' in request.resource.data) ||
+          (request.resource.data.replies is list && request.resource.data.replies.size() == 0)) &&
+        (!('userRead' in request.resource.data) ||
+          (request.resource.data.userRead is bool && request.resource.data.userRead == true));
+
+      allow read: if isSignedIn() &&
+        (resource.data.userId == request.auth.uid || isSuperAdmin());
+
+      allow update: if isSignedIn() && (
+        isSuperAdmin() ||
+        (resource.data.userId == request.auth.uid &&
+         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['userRead']))
+      );
+      allow delete: if isSignedIn() && isSuperAdmin();
+    }
+
+    // ─── Leads ──────────────────────────────────────────────────────────────
+    match /leads/{leadId} {
+      // Creation is rate-limited and validated by POST /api/leads.
+      allow create: if false;
+      allow read, update, delete: if isSignedIn() && isSuperAdmin();
+    }
+
+    // ─── Admin settings ────────────────────────────────────────────────────
+    // Super-admin only reads/writes for dashboard configuration.
+    match /admin_settings/{settingId} {
+      allow read, write: if isSignedIn() && isSuperAdmin();
+    }
+
+    // ─── Admin audit log ──────────────────────────────────────────────────
+    match /admin_audit_log/{logId} {
+      allow read: if isSignedIn() && isSuperAdmin();
+      allow create: if isSignedIn() && isSuperAdmin();
+      allow update, delete: if false;
+    }
+
+    // ─── Rate limit counters (server-only via Admin SDK) ────────────────────
+    match /_rate_limits/{docId} {
+      allow read, write: if false;
+    }
+
+    match /_idempotency/{docId} {
+      allow read, write: if false;
+    }
+
+    // Durable replay journal, including deleted orders. No client writes/reads.
+    match /_order_operations/{docId} {
+      allow read, write: if false;
+    }
+  }
+}

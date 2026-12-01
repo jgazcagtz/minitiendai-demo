@@ -1,0 +1,29 @@
+{
+  "id": "store-studio",
+  "category": "studio",
+  "updatedAt": "2026-08-31",
+  "destination": "store",
+  "translations": {
+    "es": {
+      "title": "Editar diseño y datos en Store Studio",
+      "summary": "Usa Store Studio para mantener la identidad, información y experiencia de la tienda seleccionada.",
+      "body": ["Trabaja siempre sobre la tienda correcta. La vista previa ayuda a detectar problemas, pero debes guardar los cambios y revisar la versión publicada por separado."],
+      "steps": ["Selecciona la tienda y abre Store Studio.", "Edita solo la sección que necesitas: identidad, contacto, diseño o configuración.", "Revisa la vista previa en pantalla grande y móvil.", "Guarda y confirma que los cambios quedaron en la tienda esperada."],
+      "keywords": ["Store Studio", "diseño", "tema", "configuración", "vista previa"]
+    },
+    "en": {
+      "title": "Edit design and store data in Store Studio",
+      "summary": "Use Store Studio to maintain the selected store's identity, information, and experience.",
+      "body": ["Always work on the correct store. Preview helps detect issues, but you must save changes and review the published version separately."],
+      "steps": ["Select the store and open Store Studio.", "Edit only the section you need: identity, contact, design, or settings.", "Review the preview on large and mobile screens.", "Save and confirm that changes belong to the intended store."],
+      "keywords": ["Store Studio", "design", "theme", "settings", "preview"]
+    },
+    "pt": {
+      "title": "Edite design e dados no Store Studio",
+      "summary": "Use o Store Studio para manter identidade, informações e experiência da loja selecionada.",
+      "body": ["Trabalhe sempre na loja correta. A prévia ajuda a detectar problemas, mas é necessário salvar as alterações e revisar a versão publicada separadamente."],
+      "steps": ["Selecione a loja e abra o Store Studio.", "Edite apenas a seção necessária: identidade, contato, design ou configurações.", "Revise a prévia em telas grandes e móveis.", "Salve e confirme que as mudanças pertencem à loja desejada."],
+      "keywords": ["Store Studio", "design", "tema", "configurações", "prévia"]
+    }
+  }
+}

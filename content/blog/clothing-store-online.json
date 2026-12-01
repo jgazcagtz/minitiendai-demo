@@ -1,0 +1,264 @@
+{
+  "id": "clothing-store-online",
+  "publishedAt": "2026-10-05",
+  "updatedAt": "2026-10-05",
+  "reviewedAt": "2026-10-05",
+  "category": "store-creation",
+  "author": { "name": "MiniTiendAI", "url": "/kb.html" },
+  "relatedIds": ["product-catalog-conversion", "what-to-sell-whatsapp"],
+  "starter": { "topic": "create-store", "templateId": "fashion-women", "method": "ai", "storeType": "store" },
+  "translations": {
+    "es": {
+      "slug": "vender-ropa-por-whatsapp",
+      "title": "Cómo vender ropa por WhatsApp y online: tallas, fotos y pedidos sin caos",
+      "description": "Guía para vender ropa por WhatsApp con un catálogo online: tallas y colores, fotos que venden, pedidos con resumen automático, cambios y devoluciones, sin ahogarte en mensajes.",
+      "summary": "Vender ropa por WhatsApp es de las formas más rápidas de empezar un negocio: la clienta ya está en el chat. El problema no es la demanda, es el desorden: '¿tienes la blusa en M?' repetido veinte veces al día, fotos que llegan por partes y pedidos que se pierden. Esta guía ordena todo: catálogo con tallas, fotos que convierten, pedidos armados y una política de cambios clara.",
+      "cta": "Crear mi tienda de ropa",
+      "sections": [
+        {
+          "heading": "¿Por qué la ropa funciona tan bien por WhatsApp?",
+          "paragraphs": [
+            "La ropa es compra visual y de conversación. La clienta quiere ver la prenda, preguntar si la talla le queda y que alguien le confirme el envío el mismo día. Eso en una tienda grande toma un formulario; en WhatsApp toma tres mensajes. Por eso los catálogos de ropa son de los negocios que más pedidos reciben: el canal ya existe, solo falta el orden.",
+            "El otro motivo es la recompra: quien compró una vez y quedó bien atendida vuelve cada temporada, y recomienda. Un negocio de ropa bien llevado crece casi solo por contacto a contacto."
+          ]
+        },
+        {
+          "heading": "Tallas y colores: donde se pierde media venta",
+          "paragraphs": [
+            "El error clásico es publicar 'blusa azul $250' y que cada clienta pregunte si hay en mediana. Cada pregunta es una venta esperando que contestes. El catálogo tiene que responder solo: nombre del producto con talla y color en el título o en opciones visibles, y si algo se agotó, marcado como agotado en lugar de seguir recibiendo pedidos.",
+            "Si manejas tallas chicas, medianas y grandes, publica la guía de medidas una sola vez —un enlace fijo en tu catálogo— y refiérela en cada producto. La pregunta '¿cómo sé mi talla?' respondida antes de que la hagan es una devolución menos después."
+          ],
+          "bullets": [
+            "Título completo: 'Blusa manga larga — talla M — azul marino'",
+            "Variantes visibles: color y talla como opciones, no como sorpresa",
+            "Guía de medidas fija y enlazada desde cada producto",
+            "Agotado se marca agotado: nunca aceptes pago de lo que no tienes"
+          ]
+        },
+        {
+          "heading": "Fotos que venden ropa (sin estudio ni modelo profesional)",
+          "paragraphs": [
+            "La foto de ropa más honesta es la prenda colgada con buena luz natural y fondo limpio; la que más convierte es la misma prenda puesta, aunque seas tú o tu hermana la modelo. Publica las dos cuando puedas: la primera muestra el producto, la segunda muestra cómo cae, y esa es la duda que detiene la compra.",
+            "Reglas mínimas: misma luz para todo el catálogo (que no haya unas fotos amarillas y otras azules), un plano general y un detalle de textura, y nada de fotos de la pantalla de otro catálogo con el brillo comiéndose el color. Tu clienta compara con las tiendas del centro: la foto turbia pierde siempre."
+          ]
+        },
+        {
+          "heading": "Pedidos con resumen, no con cadenas de mensajes",
+          "paragraphs": [
+            "Un pedido de ropa por WhatsApp desordenado se ve así: 'hola, quiero la blusa azul', '¿en qué talla?', 'M', '¿te la mando a donde la otra vez?', 'sí', 'serían 250 más 60 de envío, me mandas el depósito?'. Multiplícalo por treinta clientas el mismo día y algo se rompe: una talla equivocada, un envío doble, un pago sin rastrear.",
+            "El catálogo con carrito arregla eso: la clienta arma su pedido —producto, talla, color, cantidad— y a tu chat le llega un resumen listo. Tú confirmas disponibilidad, mandas el total con envío y ya. El chat queda para lo que sí necesita humano: recomendar, resolver dudas, cuidar a la clienta."
+          ]
+        },
+        {
+          "heading": "Cambios y devoluciones: la política que te ahorra pleitos",
+          "paragraphs": [
+            "En ropa va a haber cambios: la talla no quedó, el color se veía distinto. Decide la política antes del primer pedido y publícala en tu catálogo: cuántos días tiene la clienta, si el cambio es por talla o por defecto, quién paga el reenvío, y qué estado debe tener la prenda. Escrita y visible filtra al que quiere devolver lo usado y protege a la clienta seria.",
+            "La política estándar que funciona en ventas por catálogo: cambio dentro de 3 a 5 días, prenda sin uso y con etiqueta, primer cambio con envío compartido. Con eso casi nadie abusa y casi todas vuelven a comprar."
+          ]
+        },
+        {
+          "heading": "Temporalidades: cómo entra la mercancía y cómo se vende",
+          "paragraphs": [
+            "La ropa vive por temporadas. La práctica que más vende con inventario chico es la 'entrada de mercancía': avisas un martes que el jueves entran 20 piezas nuevas, pides que te digan cuáles apartan, y el jueves publicas el catálogo actualizado con las piezas ya reservadas marcadas. Crea expectativa real sin inventario grande.",
+            "Y el final de temporada es caja, no pérdida: rebaja lo que quedó para volver a comprar la siguiente tanda con el dinero en mano, no con deuda. El catálogo publicado hace el trabajo dos veces: vende lo nuevo y liquida lo viejo en el mismo lugar."
+          ],
+          "links": [
+            { "href": "/que-es-minitiendai/", "label": "Publicar tu catálogo de ropa con pedidos por WhatsApp" },
+            { "href": "/blog/crear-catalogo-productos-que-convierte/", "label": "Cómo armar un catálogo que convierte visitas en ventas" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo empiezo a vender ropa por WhatsApp si no tengo página web?",
+          "answer": "Con un catálogo online ligado a tu WhatsApp: publicas tus prendas con foto, precio, talla y color, y cada pedido llega a tu chat como resumen listo para confirmar. No necesitas página tradicional ni mensualidad; el catálogo es tu tienda y el chat es tu caja."
+        },
+        {
+          "question": "¿Qué fotos necesito para vender ropa en línea?",
+          "answer": "Dos por prenda alcanzan: una foto de la prenda completa con luz natural y fondo limpio, y una puesta en el cuerpo para mostrar cómo cae. Evita fotos de pantalla de otros catálogos y mezclas de luz; la consistencia de fotos es lo que hace que un catálogo pequeño se vea profesional."
+        },
+        {
+          "question": "¿Cómo manejo tallas y colores sin confundirme?",
+          "answer": "Incluye talla y color en el título u opciones de cada producto, publica una guía de medidas en un enlace fijo y marca como agotado lo que ya no tienes. Así las clientas dejan de preguntar y tú dejas de responder una por una."
+        },
+        {
+          "question": "¿Cuánto margen debe tener un negocio de ropa?",
+          "answer": "Como referencia del gremio, apunta a duplicar el costo de la prenda (margen de 50% sobre precio de venta) para cubrir envíos, cambios, rebajas de fin de temporada y las piezas que no se venden. Con margen más apretado, cualquier devolución o temporada lenta se come la ganancia."
+        }
+      ],
+      "answer": "Para vender ropa por WhatsApp: publica un catálogo con talla y color visibles en cada producto, dos fotos por prenda (colgada y puesta), una guía de medidas enlazada, pedidos que lleguen como resumen armado y una política de cambios de 3 a 5 días escrita y visible. El orden del catálogo es lo que separa al negocio que crece del que se ahoga en mensajes.",
+      "sources": [
+        { "href": "https://amvo.org.mx/", "label": "AMVO, Estudio de Venta Online (la moda, categoría fuerte del e-commerce en México)" },
+        { "href": "/que-es-minitiendai/", "label": "MiniTiendAI, catálogos de ropa con pedidos por WhatsApp" }
+      ]
+    },
+    "en": {
+      "slug": "sell-clothes-online-whatsapp",
+      "title": "How to sell clothes on WhatsApp and online: sizes, photos, and orders without chaos",
+      "description": "A guide to selling clothing on WhatsApp with an online catalog: sizes and colors, photos that sell, orders with automatic summaries, returns, and seasonal stock — without drowning in messages.",
+      "summary": "Selling clothes on WhatsApp is one of the fastest small businesses to start: your customer is already in the chat. The problem isn't demand, it's disorder — 'do you have the blouse in M?' twenty times a day, photos arriving in pieces, orders getting lost. This guide fixes all of it: a catalog with sizes, photos that convert, structured orders, and a clear exchange policy.",
+      "cta": "Create my clothing store",
+      "sections": [
+        {
+          "heading": "Why clothing works so well on WhatsApp",
+          "paragraphs": [
+            "Clothes are a visual, conversational purchase. The customer wants to see the piece, ask whether the size runs true, and have someone confirm shipping the same day. In a big store that takes a form; on WhatsApp it takes three messages. That's why clothing catalogs are among the highest-order businesses: the channel already exists — only the order is missing.",
+            "The other reason is repeat purchase: a customer who bought once and was treated well comes back every season and brings friends. A well-run clothing business grows almost by itself, contact by contact."
+          ]
+        },
+        {
+          "heading": "Sizes and colors: where half the sales die",
+          "paragraphs": [
+            "The classic mistake is posting 'blue blouse $250' and having every customer ask if there's a medium. Every question is a sale waiting for your reply. The catalog has to answer on its own: size and color in the product title or in visible options, and when something sells out, marked as sold out instead of still taking orders.",
+            "If you carry S, M, and L, publish a size chart once — a fixed link in your catalog — and reference it from every product. Answering 'how do I know my size?' before it's asked is one fewer return later."
+          ],
+          "bullets": [
+            "Full title: 'Long-sleeve blouse — size M — navy'",
+            "Visible variants: color and size as options, not surprises",
+            "A fixed, linked size chart on every product",
+            "Sold out means sold out: never take payment for what you don't have"
+          ]
+        },
+        {
+          "heading": "Photos that sell clothes (no studio, no pro model)",
+          "paragraphs": [
+            "The most honest clothing photo is the piece on a hanger in good natural light against a clean background; the one that converts best is the same piece worn, even if you or your sister are the model. Publish both when you can: the first shows the product, the second shows how it falls — and that's the doubt that stalls the purchase.",
+            "Minimum rules: same lighting across the whole catalog (no half-yellow, half-blue photos), one full shot and one texture detail, and never screenshots of someone else's catalog with brightness eating the color. Your customer compares with downtown shops: a murky photo loses every time."
+          ]
+        },
+        {
+          "heading": "Orders with summaries, not message chains",
+          "paragraphs": [
+            "A disorganized clothing order on WhatsApp looks like this: 'hi, I want the blue blouse', 'what size?', 'M', 'ship it where you did last time?', 'yes', 'that's 250 plus 60 shipping, can you send the deposit?'. Multiply by thirty customers in one day and something breaks: a wrong size, a double shipment, an untracked payment.",
+            "A catalog with a cart fixes that: the customer builds the order — product, size, color, quantity — and a ready summary lands in your chat. You confirm availability, send the total with shipping, done. The chat stays for what genuinely needs a human: recommending, solving doubts, taking care of the customer."
+          ]
+        },
+        {
+          "heading": "Exchanges and returns: the policy that saves fights",
+          "paragraphs": [
+            "In clothing there will be exchanges: the size didn't fit, the color looked different. Decide the policy before the first order and publish it in your catalog: how many days the customer has, whether exchanges cover sizing or defects, who pays reshipping, and what condition the piece must be in. Written and visible, it filters people trying to return worn items and protects serious customers.",
+            "A standard policy that works for catalog sales: exchange within 3 to 5 days, piece unworn with tags, first exchange with split shipping. With that, almost nobody abuses it and almost everyone buys again."
+          ]
+        },
+        {
+          "heading": "Seasons: how stock arrives and how it sells",
+          "paragraphs": [
+            "Clothing runs in seasons. The practice that sells best on small inventory is the 'drop': announce on Tuesday that 20 new pieces arrive Thursday, take reservations in advance, and publish the updated catalog Thursday with reserved pieces marked. It creates real expectation without big stock.",
+            "And season's end is cash, not loss: discount what's left so you can buy the next batch with money in hand, not debt. The published catalog does double duty: selling the new and clearing the old in the same place."
+          ],
+          "links": [
+            { "href": "/en/what-is-minitiendai/", "label": "Publish your clothing catalog with WhatsApp orders" },
+            { "href": "/en/blog/build-product-catalog-that-converts/", "label": "How to build a catalog that turns visits into sales" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How do I start selling clothes on WhatsApp without a website?",
+          "answer": "With an online catalog linked to your WhatsApp: you publish pieces with photo, price, size, and color, and each order reaches your chat as a ready-to-confirm summary. You don't need a traditional website or a subscription; the catalog is your store and the chat is your register."
+        },
+        {
+          "question": "What photos do I need to sell clothes online?",
+          "answer": "Two per piece are enough: a full photo in natural light against a clean background, and one worn on a body to show the fit. Avoid screenshots of other catalogs and mixed lighting; consistency is what makes a small catalog look professional."
+        },
+        {
+          "question": "How do I handle sizes and colors without getting confused?",
+          "answer": "Put size and color in each product's title or options, publish a size chart at a fixed link, and mark sold-out items as sold out. Customers stop asking one by one, and you stop answering one by one."
+        },
+        {
+          "question": "How much margin should a clothing business have?",
+          "answer": "As a trade rule of thumb, aim to at least double the cost of the piece (a 50% margin on the sale price) to cover shipping, exchanges, end-of-season markdowns, and the pieces that never sell. With a thinner margin, any return or slow season eats the profit."
+        }
+      ],
+      "answer": "To sell clothes on WhatsApp: publish a catalog with size and color visible on every product, two photos per piece (hangered and worn), a linked size chart, orders that arrive as pre-built summaries, and a written 3-to-5-day exchange policy. Catalog order is what separates the business that grows from the one drowning in messages.",
+      "sources": [
+        { "href": "https://amvo.org.mx/", "label": "AMVO, Estudio de Venta Online (fashion among Mexico's strongest e-commerce categories)" },
+        { "href": "/en/what-is-minitiendai/", "label": "MiniTiendAI, clothing catalogs with WhatsApp orders" }
+      ]
+    },
+    "pt": {
+      "slug": "vender-roupas-pelo-whatsapp",
+      "title": "Como vender roupas pelo WhatsApp: tamanhos, fotos e pedidos sem caos",
+      "description": "Guia para vender roupas pelo WhatsApp com um catálogo online: tamanhos e cores, fotos que vendem, pedidos com resumo pronto, trocas e devoluções, sem se afogar em mensagens.",
+      "summary": "Vender roupas pelo WhatsApp é uma das formas mais rápidas de começar um negócio no Brasil: a cliente já está no chat. O problema não é a demanda, é a bagunça: 'tem a blusa no M?' vinte vezes por dia, fotos chegando em pedaços e pedidos que se perdem. Este guia organiza tudo: catálogo com tamanhos, fotos que convertem, pedidos estruturados e uma política de trocas clara.",
+      "cta": "Criar minha loja de roupas",
+      "sections": [
+        {
+          "heading": "Por que roupa funciona tão bem no WhatsApp?",
+          "paragraphs": [
+            "Roupa é compra visual e de conversa. A cliente quer ver a peça, perguntar se o tamanho veste bem e receber a confirmação do envio no mesmo dia. Numa loja grande isso vira formulário; no WhatsApp são três mensagens. Por isso catálogos de roupa estão entre os negócios que mais recebem pedidos: o canal já existe, só falta a organização.",
+            "O outro motivo é a recompra: quem comprou uma vez e foi bem atendida volta toda temporada e indica. Um negócio de roupa bem conduzido cresce quase sozinho, contato a contato."
+          ]
+        },
+        {
+          "heading": "Tamanhos e cores: onde metade das vendas se perde",
+          "paragraphs": [
+            "O erro clássico é publicar 'blusa azul R$ 90' e cada cliente perguntar se tem no M. Cada pergunta é uma venda esperando você responder. O catálogo precisa responder sozinho: tamanho e cor no título ou em opções visíveis, e o que esgotou marcado como esgotado, em vez de continuar recebendo pedido.",
+            "Se você trabalha com P, M e G, publique a tabela de medidas uma única vez — um link fixo no catálogo — e cite em cada produto. A pergunta 'como sei meu tamanho?' respondida antes de ser feita é uma devolução a menos depois."
+          ],
+          "bullets": [
+            "Título completo: 'Blusa manga longa — tamanho M — azul marinho'",
+            "Variantes visíveis: cor e tamanho como opções, não como surpresa",
+            "Tabela de medidas fixa e linkada em cada produto",
+            "Esgotado é esgotado: nunca receba pagamento do que você não tem"
+          ]
+        },
+        {
+          "heading": "Fotos que vendem roupa (sem estúdio nem modelo profissional)",
+          "paragraphs": [
+            "A foto mais honesta é a peça no cabide com boa luz natural e fundo limpo; a que mais converte é a mesma peça no corpo, mesmo que a modelo seja você ou sua irmã. Publique as duas quando puder: a primeira mostra o produto, a segunda mostra o caimento — e é essa dúvida que trava a compra.",
+            "Regras mínimas: a mesma luz em todo o catálogo (nada de umas fotos amareladas e outras azuladas), um plano geral e um detalhe de textura, e nada de foto de tela de outro catálogo com o brilho comendo a cor. Sua cliente compara com as lojas do centro: foto tremida e escura perde sempre."
+          ]
+        },
+        {
+          "heading": "Pedidos com resumo, não com correntes de mensagens",
+          "paragraphs": [
+            "Um pedido de roupa desorganizado no WhatsApp é assim: 'oi, quero a blusa azul', 'qual tamanho?', 'M', 'manda no mesmo endereço da outra vez?', 'sim', 'fica 90 mais 15 de frete, pode fazer o PIX?'. Multiplique por trinta clientes no mesmo dia e algo quebra: tamanho errado, frete dobrado, pagamento sem registro.",
+            "O catálogo com carrinho resolve: a cliente monta o pedido — produto, tamanho, cor, quantidade — e chega no seu chat um resumo pronto. Você confirma disponibilidade, manda o total com frete e pronto. O chat fica para o que precisa mesmo de gente: indicar, tirar dúvida, cuidar da cliente."
+          ]
+        },
+        {
+          "heading": "Trocas e devoluções: a política que evita briga",
+          "paragraphs": [
+            "Em roupa vai haver troca: o tamanho não serviu, a cor parecia outra. Defina a política antes do primeiro pedido e publique no catálogo: quantos dias a cliente tem, se a troca vale para tamanho ou defeito, quem paga o reenvio e em que estado a peça deve voltar. Escrita e visível, ela filtra quem quer devolver roupa usada e protege a cliente séria.",
+            "A política padrão que funciona em venda por catálogo: troca em 3 a 7 dias, peça sem uso e com etiqueta, primeira troca com frete dividido. Assim quase ninguém abusa e quase todas voltam a comprar."
+          ]
+        },
+        {
+          "heading": "Coleções: como a mercadoria entra e como vende",
+          "paragraphs": [
+            "Roupa vive de coleção. A prática que mais vende com estoque pequeno é a 'entrada de peças': avise na terça que chegam 20 peças na quinta, aceite encomenda com sinal, e publique o catálogo atualizado na quinta com as peças reservadas marcadas. Cria expectativa real sem estoque grande.",
+            "E o fim da coleção é caixa, não prejuízo: dê desconto no que sobrou para comprar a próxima remessa com dinheiro no bolso, não com dívida. O catálogo publicado trabalha duas vezes: vende o novo e liquida o antigo no mesmo lugar."
+          ],
+          "links": [
+            { "href": "/pt/o-que-e-minitiendai/", "label": "Publicar seu catálogo de roupas com pedidos pelo WhatsApp" },
+            { "href": "/pt/blog/criar-catalogo-produtos-que-converte/", "label": "Como criar um catálogo que transforma visitas em vendas" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Como começar a vender roupas pelo WhatsApp sem site?",
+          "answer": "Com um catálogo online ligado ao seu WhatsApp: você publica as peças com foto, preço, tamanho e cor, e cada pedido chega no seu chat como resumo pronto para confirmar. Não precisa de site tradicional nem mensalidade; o catálogo é a sua loja e o chat é o seu caixa."
+        },
+        {
+          "question": "Que fotos preciso para vender roupas na internet?",
+          "answer": "Duas por peça bastam: uma foto da peça inteira com luz natural e fundo limpo, e uma no corpo para mostrar o caimento. Evite foto de tela de outros catálogos e mistura de luzes; a consistência é o que faz um catálogo pequeno parecer profissional."
+        },
+        {
+          "question": "Como lidar com tamanhos e cores sem me confundir?",
+          "answer": "Coloque tamanho e cor no título ou nas opções de cada produto, publique uma tabela de medidas num link fixo e marque como esgotado o que acabou. As clientes param de perguntar uma a uma e você para de responder uma a uma."
+        },
+        {
+          "question": "Quanto de margem um negócio de roupa deve ter?",
+          "answer": "Como referência do ramo, procure pelo menos dobrar o custo da peça (margem de 50% sobre o preço de venda) para cobrir fretes, trocas, quebras de preço no fim da coleção e as peças que não saem. Com margem menor, qualquer devolução ou temporada fraca come o lucro."
+        }
+      ],
+      "answer": "Para vender roupas pelo WhatsApp: publique um catálogo com tamanho e cor visíveis em cada produto, duas fotos por peça (no cabide e no corpo), tabela de medidas linkada, pedidos que cheguem como resumo pronto e uma política de trocas de 3 a 7 dias escrita e visível. A organização do catálogo é o que separa o negócio que cresce do que se afoga em mensagens.",
+      "sources": [
+        { "href": "https://www.sebrae.com.br/", "label": "Sebrae, referência para pequenos negócios de moda no Brasil" },
+        { "href": "/pt/o-que-e-minitiendai/", "label": "MiniTiendAI, catálogos de roupa com pedidos pelo WhatsApp" }
+      ]
+    }
+  }
+}

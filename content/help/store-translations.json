@@ -1,0 +1,29 @@
+{
+  "id": "store-translations",
+  "category": "studio",
+  "updatedAt": "2026-08-31",
+  "destination": "store",
+  "translations": {
+    "es": {
+      "title": "Generar y revisar traducciones de la tienda",
+      "summary": "Crea traducciones desde Store Studio y revísalas antes de habilitar otro idioma.",
+      "body": ["La traducción automática puede equivocarse con nombres, medidas o contexto comercial. Solo se publica el contenido de idiomas que hayas generado y habilitado en la tienda."],
+      "steps": ["Completa primero el idioma fuente de la tienda.", "Abre la herramienta de idiomas en Store Studio.", "Genera la traducción del idioma destino.", "Revisa tienda, categorías y productos antes de guardar y habilitarla."],
+      "keywords": ["traducciones", "idiomas", "español", "inglés", "portugués", "Store Studio"]
+    },
+    "en": {
+      "title": "Generate and review store translations",
+      "summary": "Create translations from Store Studio and review them before enabling another language.",
+      "body": ["Automatic translation can make mistakes with names, measurements, or business context. Only content for languages you generate and enable is published."],
+      "steps": ["Complete the store's source language first.", "Open the language tool in Store Studio.", "Generate the target-language translation.", "Review the store, categories, and products before saving and enabling it."],
+      "keywords": ["translations", "languages", "Spanish", "English", "Portuguese", "Store Studio"]
+    },
+    "pt": {
+      "title": "Gere e revise traduções da loja",
+      "summary": "Crie traduções no Store Studio e revise-as antes de ativar outro idioma.",
+      "body": ["A tradução automática pode errar nomes, medidas ou contexto comercial. Apenas o conteúdo dos idiomas que você gerar e ativar será publicado."],
+      "steps": ["Complete primeiro o idioma de origem da loja.", "Abra a ferramenta de idiomas no Store Studio.", "Gere a tradução do idioma de destino.", "Revise loja, categorias e produtos antes de salvar e ativar."],
+      "keywords": ["traduções", "idiomas", "espanhol", "inglês", "português", "Store Studio"]
+    }
+  }
+}

@@ -1,0 +1,1096 @@
+/* Dashboard — Layout (body, sidebar, top bar, user info, language switcher) */
+
+body {
+  background-color: var(--bg-body);
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 49, 49, 0.06), transparent 28%),
+    radial-gradient(circle at 88% 8%, rgba(255, 159, 67, 0.05), transparent 28%),
+    radial-gradient(circle at 92% 60%, rgba(99, 102, 241, 0.05), transparent 28%),
+    radial-gradient(circle at 8% 92%, rgba(6, 182, 212, 0.04), transparent 28%);
+}
+
+
+/* =========================================
+   Layout Structure
+   ========================================= */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: var(--z-content);
+}
+
+.content-wrapper {
+  padding: var(--space-10);
+  flex: 1;
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* =========================================
+   Sidebar Styling (Glassmorphism)
+   ========================================= */
+.sidebar {
+  width: var(--sidebar-width);
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100vh;
+  z-index: var(--z-sidebar);
+  left: 0;
+  top: 0;
+  box-shadow: var(--shadow-lg), 1px 0 0 rgba(255, 255, 255, 0.6);
+  transition: transform 200ms var(--easing), width 200ms var(--easing);
+}
+
+.sidebar-header {
+  height: var(--header-height);
+  padding: 0 var(--space-5) 0 var(--space-8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-header .logo {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.sidebar-rail-toggle {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.sidebar-rail-toggle:focus-visible {
+  outline: 3px solid var(--primary-light);
+  outline-offset: 2px;
+}
+
+.close-sidebar,
+.menu-toggle {
+  display: none;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.close-sidebar:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .sidebar-rail-toggle:hover {
+    color: var(--primary-color);
+    background: var(--primary-bg-subtle);
+    border-color: rgba(255, 49, 49, 0.2);
+  }
+}
+
+.logo-red {
+  color: var(--primary-color);
+  -webkit-text-fill-color: var(--primary-color);
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: var(--space-5) var(--space-4);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+
+.workflow-nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-group-label {
+  align-items: center;
+  color: var(--text-tertiary);
+  display: flex;
+  font-size: 0.65rem;
+  font-weight: 800;
+  gap: var(--space-3);
+  letter-spacing: 0.14em;
+  margin: var(--space-5) var(--space-4) var(--space-2);
+  text-transform: uppercase;
+}
+
+.nav-group-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--border-color), transparent);
+}
+
+.nav-group-label:first-child {
+  margin-top: 0;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  /* Keep primary navigation at the 44px minimum touch target. */
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  margin-bottom: 1px;
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  transition: var(--transition-base);
+  position: relative;
+}
+
+.nav-link i {
+  font-size: var(--text-lg);
+  width: 24px;
+  flex: 0 0 24px;
+  text-align: center;
+  color: var(--text-tertiary);
+  transition: color 180ms ease;
+}
+
+@media (hover: hover) {
+  .nav-link:hover {
+    background: var(--primary-bg-subtle);
+    color: var(--primary-color);
+  }
+
+  .nav-link:hover i {
+    color: var(--primary-color);
+  }
+}
+
+.nav-link.active {
+  background: color-mix(in srgb, var(--primary-color) 10%, transparent);
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.nav-link.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 58%;
+  border-radius: 0 3px 3px 0;
+  background: var(--primary-gradient);
+}
+
+/* Business-only sections read as unavailable while no business is selected,
+   so the empty states they open are explained by the nav itself. */
+body[data-has-store="false"] .sidebar .nav-link[data-store-required="true"]:not(.active) {
+  opacity: 0.55;
+}
+
+body[data-has-store="false"] .sidebar .nav-link[data-store-required="true"]:not(.active):hover,
+body[data-has-store="false"] .sidebar .nav-link[data-store-required="true"]:not(.active):focus-visible {
+  opacity: 1;
+}
+
+.nav-link.active i {
+  color: var(--primary-color);
+}
+
+.nav-link .badge {
+  background: color-mix(in srgb, var(--primary-color) 12%, transparent);
+  color: var(--primary-color);
+  font-size: var(--text-2xs);
+  font-weight: 800;
+  min-width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  border-radius: var(--radius-full);
+  margin-left: auto;
+}
+
+/* =========================================
+   Sidebar Footer
+   ========================================= */
+.sidebar-footer {
+  padding: var(--space-3);
+  padding-bottom: max(var(--space-3), env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-glass);
+  display: grid;
+  gap: var(--space-2);
+}
+
+.sidebar-footer-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.sidebar-footer-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-height: 42px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition-base);
+}
+
+.sidebar-footer-btn i {
+  font-size: var(--text-sm);
+  flex: 0 0 auto;
+}
+
+.sidebar-footer-btn span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (hover: hover) {
+  .sidebar-footer-btn:hover {
+    color: var(--primary-color);
+    border-color: rgba(255, 49, 49, 0.35);
+    background: var(--primary-bg-subtle);
+  }
+
+  .sidebar-footer-logout:hover {
+    color: var(--error-color);
+    border-color: color-mix(in srgb, var(--error-color) 35%, transparent);
+    background: color-mix(in srgb, var(--error-color) 8%, transparent);
+  }
+}
+
+.sidebar-footer-btn:focus-visible {
+  outline: 3px solid var(--primary-light);
+  outline-offset: 2px;
+}
+
+/* =========================================
+   Sidebar Rail (collapsed) — icon column
+   ========================================= */
+body[data-sidebar-state="collapsed"] .sidebar {
+  width: var(--sidebar-rail-width);
+}
+
+body[data-sidebar-state="collapsed"] .main-content {
+  margin-left: var(--sidebar-rail-width);
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-header {
+  padding: 0 var(--space-2);
+  justify-content: center;
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-header .logo,
+body[data-sidebar-state="collapsed"] .nav-group-label {
+  display: none;
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-nav {
+  padding: var(--space-4) var(--space-2);
+}
+
+body[data-sidebar-state="collapsed"] .nav-link {
+  width: 48px;
+  min-height: 48px;
+  justify-content: center;
+  gap: 0;
+  padding: 0;
+  margin: 0 auto 4px;
+}
+
+body[data-sidebar-state="collapsed"] .nav-link span:not(.badge) {
+  display: none;
+}
+
+body[data-sidebar-state="collapsed"] .nav-link.active::before {
+  height: 55%;
+}
+
+body[data-sidebar-state="collapsed"] .nav-link .badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-footer {
+  padding: var(--space-2);
+  padding-bottom: max(var(--space-2), env(safe-area-inset-bottom, 0px));
+}
+
+/* The 72px rail cannot fit three 48px targets: stacked buttons grew the
+   footer to ~185px and starved the navigation below its usable height. The
+   rail keeps the essential logout; help and tutorial stay one click away in
+   the expanded sidebar and in the Soporte section. */
+body[data-sidebar-state="collapsed"] .sidebar-footer-row {
+  display: none;
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-footer-btn {
+  width: 48px;
+  min-height: 48px;
+  padding: 0;
+  margin: 0 auto;
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-footer-btn span {
+  display: none;
+}
+
+body[data-sidebar-state="collapsed"] .sidebar-rail-toggle i {
+  transform: rotate(180deg);
+}
+
+/* =========================================
+   Top Bar Styling
+   ========================================= */
+.top-bar {
+  height: var(--header-height);
+  background: var(--bg-glass);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-10);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sidebar);
+  transition: box-shadow 180ms ease;
+}
+
+.top-bar.scrolled {
+  box-shadow: var(--shadow-md);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.top-bar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-width: 0;
+  width: 100%;
+}
+
+.top-bar h2 {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  background: var(--bg-surface);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+/* User Info & Switcher */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-surface);
+  border-left: 1px solid var(--border-color);
+  padding-left: var(--space-6);
+  transition: var(--transition-base);
+}
+
+/* Language Switcher in Dashboard */
+.language-switcher {
+  display: flex;
+  gap: var(--space-1);
+  background: rgba(248, 250, 252, 0.9);
+  border-radius: var(--radius-md);
+  padding: var(--space-1);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: var(--transition-base);
+  font-family: inherit;
+  min-height: var(--control-min-size);
+  min-width: var(--control-min-size);
+}
+
+@media (hover: hover) {
+  .lang-btn:hover {
+    background: var(--primary-bg-subtle);
+    color: var(--primary-color);
+  }
+}
+
+.lang-btn.active {
+  background: var(--primary-gradient);
+  color: white;
+  box-shadow: var(--primary-shadow-sm);
+}
+
+.lang-btn i {
+  font-size: var(--text-sm);
+}
+
+/* =========================================
+   Content Sections with Animation
+   ========================================= */
+.content-section {
+  display: none;
+}
+
+.content-section.active {
+  display: block;
+}
+
+.content-section.active.is-entering {
+  animation: dashboardSectionEnter 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes dashboardSectionEnter {
+  0% {
+    opacity: 0.6;
+    transform: translateY(6px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   Buttons & Interactions - Juicy!
+   ========================================= */
+/* Button base styles — canonical source: css/components/buttons.css */
+
+/* Forms & Inputs — canonical source: css/components/forms.css */
+
+/* =========================================
+   Accessibility — Focus states for interactive elements
+   ========================================= */
+.nav-link:focus-visible,
+.stat-card:focus-visible,
+.product-card:focus-visible,
+.order-card:focus-visible,
+.menu-toggle:focus-visible,
+.dark-mode-toggle:focus-visible,
+.lang-btn:focus-visible,
+.business-switcher-btn:focus-visible {
+  outline: 3px solid var(--primary-light);
+  outline-offset: 2px;
+}
+
+/* =========================================
+   Section Headers (Orders, etc)
+   ========================================= */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-10);
+  background: var(--bg-surface);
+  padding: var(--space-6) var(--space-8);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+}
+
+.section-header h2 {
+  font-size: var(--text-2xl);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.section-header h2 i {
+  color: var(--primary-color);
+  background: color-mix(in oklch, var(--primary-color) 10%, transparent);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-lg);
+}
+
+.section-header-actions {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* =========================================
+   Recent Activity
+   ========================================= */
+.recent-activity {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.recent-activity h3 {
+  margin-bottom: var(--space-6);
+  font-size: var(--text-xl);
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--bg-body);
+  border-left: 4px solid var(--primary-color);
+}
+
+.activity-item i {
+  color: var(--primary-color);
+  margin-top: var(--space-1);
+}
+
+/* =========================================
+   Store Creation Info & Quick Actions
+   ========================================= */
+.store-creation-info {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  margin-bottom: var(--space-10);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.store-creation-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: color-mix(in oklch, var(--info-color) 8%, white);
+  color: var(--info-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xl);
+}
+
+.quick-actions {
+  background: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10);
+  margin-bottom: var(--space-10);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.quick-actions h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-6);
+}
+
+.action-buttons {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+/* Generic input reset */
+input,
+button,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* =========================================
+   Dark Mode Toggle (P0 — base styles were missing)
+   ========================================= */
+.dark-mode-toggle {
+  width: var(--control-min-size);
+  height: var(--control-min-size);
+  min-width: var(--control-min-size);
+  min-height: var(--control-min-size);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-base);
+  font-size: var(--text-lg);
+}
+
+@media (hover: hover) {
+  .dark-mode-toggle:hover {
+    background: var(--bg-muted);
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+  }
+}
+
+/* =========================================
+   Reduced Motion Preferences
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .content-section.active.is-entering {
+    animation: none;
+  }
+}
+
+/* Non-blocking email verification reminder */
+.email-verification-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+}
+
+.email-verification-banner .verification-banner-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.email-verification-banner .verification-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.email-verification-banner .verification-banner-copy strong {
+  color: var(--text-primary);
+}
+
+.email-verification-banner .verification-banner-actions {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+/* Locked-section empty states */
+.store-required-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  padding: var(--space-7) var(--space-5);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  text-align: center;
+}
+
+.store-required-empty-state .store-required-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--primary-gradient-soft);
+  color: var(--primary-color);
+  font-size: 1.35rem;
+}
+
+.store-required-empty-state p {
+  max-width: 42ch;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+/* Overview first-run publish progress */
+.overview-publish-progress {
+  margin: var(--space-4) 0 var(--space-6);
+  padding: var(--space-5);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+}
+
+.overview-publish-progress .publish-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.overview-publish-progress .publish-progress-header h3 {
+  margin: 0;
+  font-size: var(--text-base);
+}
+
+.overview-publish-progress .publish-progress-percent {
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.overview-publish-progress .publish-progress-bar {
+  height: 8px;
+  margin: var(--space-3) 0;
+  border-radius: var(--radius-full);
+  background: var(--bg-muted);
+  overflow: hidden;
+}
+
+.overview-publish-progress .publish-progress-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--primary-gradient);
+  transition: width 240ms ease;
+}
+
+.overview-publish-progress .publish-progress-checks {
+  margin: 0 0 var(--space-4);
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.overview-publish-progress .publish-progress-checks .done {
+  color: var(--success-color, #16a34a);
+}
+
+.overview-publish-progress .publish-progress-checks .pending {
+  color: var(--text-secondary);
+}
+
+/* Primeros pasos — onboarding checklist (dashboard-init.js) */
+.onboarding-checklist-root {
+  margin: 0 0 var(--space-5);
+  padding: var(--space-5);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+}
+
+.onboarding-checklist-root[hidden] {
+  display: none;
+}
+
+.onboarding-checklist-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-base);
+}
+
+.onboarding-checklist-subtitle {
+  margin: 0 0 var(--space-3);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.onboarding-checklist-progress {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-full);
+  background: var(--bg-muted);
+  color: var(--primary-color);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.onboarding-checklist-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.onboarding-checklist-step {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.onboarding-checklist-step > i {
+  flex: none;
+  width: 1.25em;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.onboarding-checklist-step.done > i {
+  color: var(--success-color, #16a34a);
+}
+
+.onboarding-checklist-step.done .onboarding-checklist-label {
+  color: var(--text-secondary);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
+
+.onboarding-checklist-label {
+  flex: 1 1 14rem;
+  min-width: 0;
+}
+
+.onboarding-checklist-step .btn {
+  flex: none;
+}
+
+/* Publish celebration (dashboard-init.js) — one dialog on publish success */
+.publish-celebration-content {
+  max-width: 420px;
+}
+
+.publish-celebration-body {
+  text-align: center;
+}
+
+.publish-celebration-store {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.publish-celebration-copynote {
+  margin: 0 0 var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.publish-celebration-qr {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto var(--space-2);
+}
+
+.publish-celebration-qr[hidden] {
+  display: none;
+}
+
+.publish-celebration-qr canvas {
+  max-width: 100%;
+  border-radius: var(--radius);
+}
+
+.publish-celebration-qr-caption {
+  margin: 0 0 var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--text-xs);
+}
+
+.publish-celebration-qr-caption[hidden] {
+  display: none;
+}
+
+.publish-celebration-actions {
+  display: grid;
+  /* Four actions (view / QR / share image / WhatsApp) fold into a 2×2 grid
+     instead of squeezing into one row of four micro-buttons. */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+/* .btn's display:inline-flex overrides the UA [hidden] rule, so the honest-UX
+   "hide when the QR library failed" toggles never actually hid the buttons.
+   Restore the attribute's meaning inside the celebration grid. */
+.publish-celebration-actions [hidden] {
+  display: none;
+}
+
+.publish-celebration-whatsapp {
+  background: var(--whatsapp-color, #25d366);
+  border-color: var(--whatsapp-color, #25d366);
+  color: #fff;
+}
+
+@media (max-width: 420px) {
+  .onboarding-checklist-root {
+    padding: var(--space-4);
+  }
+
+  /* Icon + label share the first line; the action button gets its own
+     full-width line beneath, aligned with the label. */
+  .onboarding-checklist-step {
+    align-items: flex-start;
+  }
+
+  .onboarding-checklist-label {
+    flex: 1 1 calc(100% - 1.25em - var(--space-3));
+  }
+
+  .onboarding-checklist-step .btn {
+    flex: 1 1 100%;
+    margin-left: calc(1.25em + var(--space-3));
+  }
+
+  .publish-celebration-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .publish-celebration-content {
+    max-width: 100%;
+  }
+
+  .pending-attention-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* "Pedidos por atender": the overview's first card while money is waiting
+   (2026-11 growth sprint). */
+.pending-orders-attention {
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.08), rgba(255, 255, 255, 0.6));
+  border-radius: var(--radius-lg, 16px);
+  padding: var(--space-4) var(--space-5);
+  margin-bottom: var(--space-5);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.pending-attention-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: #be123c;
+}
+
+.pending-attention-head h3 {
+  margin: 0;
+  font-size: var(--text-lg, 1.1rem);
+  flex: 1 1 auto;
+}
+
+.pending-attention-count {
+  background: #be123c;
+  color: #fff;
+  min-width: 26px;
+  height: 26px;
+  line-height: 26px;
+  border-radius: 999px;
+  text-align: center;
+  font-weight: 700;
+  padding: 0 6px;
+}
+
+.pending-attention-detail {
+  margin: 0;
+  color: var(--text-secondary, #4a5568);
+}
+
+.pending-attention-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-2);
+  align-items: center;
+}
+
+[data-theme='dark'] .pending-orders-attention {
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.14), rgba(15, 23, 42, 0.4));
+}

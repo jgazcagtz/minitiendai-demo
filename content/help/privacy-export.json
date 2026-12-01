@@ -1,0 +1,29 @@
+{
+  "id": "privacy-export",
+  "category": "privacy",
+  "updatedAt": "2026-08-31",
+  "destination": "support",
+  "translations": {
+    "es": {
+      "title": "Proteger datos y exportar tu cuenta",
+      "summary": "Limita el acceso a datos personales y usa la exportación de cuenta para obtener una copia estructurada.",
+      "body": ["Los pedidos pueden contener datos de contacto y entrega. Úsalos solo para la operación autorizada, no los pegues en herramientas de IA y elimina copias locales cuando ya no sean necesarias."],
+      "steps": ["Abre Soporte y localiza la opción de exportar datos de la cuenta.", "Solicita la exportación mientras tu sesión está activa.", "Guarda el archivo en una ubicación privada y protegida.", "Revisa Privacidad para conocer el tratamiento y los canales de solicitud."],
+      "keywords": ["privacidad", "exportar cuenta", "datos personales", "descargar datos", "protección de datos"]
+    },
+    "en": {
+      "title": "Protect data and export your account",
+      "summary": "Limit access to personal data and use account export to obtain a structured copy.",
+      "body": ["Orders can contain contact and delivery data. Use it only for authorized operations, do not paste it into AI tools, and delete local copies when no longer needed."],
+      "steps": ["Open Support and find the account data export option.", "Request the export while your session is active.", "Store the file in a private, protected location.", "Review Privacy for processing details and request channels."],
+      "keywords": ["privacy", "account export", "personal data", "download data", "data protection"]
+    },
+    "pt": {
+      "title": "Proteja dados e exporte sua conta",
+      "summary": "Limite o acesso a dados pessoais e use a exportação da conta para obter uma cópia estruturada.",
+      "body": ["Pedidos podem conter dados de contato e entrega. Use-os apenas na operação autorizada, não os cole em ferramentas de IA e exclua cópias locais quando não forem mais necessárias."],
+      "steps": ["Abra Suporte e localize a opção de exportar dados da conta.", "Solicite a exportação enquanto a sessão estiver ativa.", "Guarde o arquivo em um local privado e protegido.", "Revise Privacidade para conhecer o tratamento e os canais de solicitação."],
+      "keywords": ["privacidade", "exportar conta", "dados pessoais", "baixar dados", "proteção de dados"]
+    }
+  }
+}

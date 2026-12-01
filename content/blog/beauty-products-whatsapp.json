@@ -1,0 +1,264 @@
+{
+  "id": "beauty-products-whatsapp",
+  "publishedAt": "2026-10-05",
+  "updatedAt": "2026-10-05",
+  "reviewedAt": "2026-10-05",
+  "category": "store-creation",
+  "author": { "name": "MiniTiendAI", "url": "/kb.html" },
+  "relatedIds": ["what-to-sell-whatsapp", "clothing-store-online"],
+  "starter": { "topic": "create-store", "templateId": "beauty-store", "method": "ai", "storeType": "store" },
+  "translations": {
+    "es": {
+      "slug": "vender-maquillaje-por-whatsapp",
+      "title": "Vender maquillaje y cosméticos por WhatsApp: catálogo, tonos y pedidos sin caos",
+      "description": "Cómo vender maquillaje por WhatsApp con catálogo online: tonos y variantes, fotos de prueba real, kits por ocasión, pedidos con resumen y el detalle de la piel sensible.",
+      "summary": "Vender maquillaje por WhatsApp hereda la mejor costumbre del catálogo tradicional de toda la vida —la recomendación personal— y le quita lo peor: perseguir a la clienta con una carpeta de revista. Esta guía ordena el negocio: tonos visibles, fotos de prueba en piel real, kits que suben el ticket, pedidos que llegan armados y recomendaciones que sí cuidan la piel de quien confía en ti.",
+      "cta": "Crear mi catálogo de belleza",
+      "sections": [
+        {
+          "heading": "Del catálogo de revista al catálogo con enlace",
+          "paragraphs": [
+            "Muchas vendedoras de maquillaje empezaron con catálogo impreso de marca: carpeta en mano, pedido anotado en cuaderno, cobro a quince días. El problema nunca fue el producto, fue el proceso: la clienta veía el tono en papel couché y el labial llegaba distinto. Un catálogo online arregla exactamente eso: foto del tono aplicado, número de tono visible, y pedido que llega a tu chat ya escrito.",
+            "La recomendación personal sigue siendo tu activo: la diferencia ahora es que la clienta puede volver a comprar el mismo tono sola, con el enlace guardado, sin esperar la próxima visita."
+          ]
+        },
+        {
+          "heading": "Tonos y variantes: el catálogo que muestra, no el que describe",
+          "paragraphs": [
+            "En maquillaje nadie compra 'base de maquillaje': compra 'base tono canela, para piel mixta, cobertura media'. Si tu catálogo solo dice 'base $180', cada venta depende de que la clienta pregunte y tú contestes bien. Publica el tono como variante visible, con su nombre y número, y en la descripción el subtono (frío, neutro, cálido) y para qué tipo de piel queda.",
+            "Lo mismo aplica a labiales (mate, líquido, en barra), sombras (paleta con número) y hasta a los cuidados de piel (¿para piel grasa o seca?). El catálogo que contesta solo te devuelve el chat para lo que sí vende: aconsejar."
+          ],
+          "bullets": [
+            "Tono con nombre y número visible, no 'varios colores'",
+            "Subtono y tipo de piel en la descripción de bases",
+            "Acabado explícito: mate, satinado, glossy",
+            "Agotado marcado: el tono estrella agotado se repone, no se oculta"
+          ]
+        },
+        {
+          "heading": "Fotos que venden: la prueba en piel real",
+          "paragraphs": [
+            "La foto del producto cerrado no vende maquillaje; vende el empaque. Lo que convierte es la prueba: el labial aplicado en el brazo o en los labios, la base en dos tonos lado a lado sobre la piel, la paleta abierta con los pigmentos en swatch. Una foto de swatches tomada con tu teléfono con luz de día honesta vale más que diez renders de marca.",
+            "Cuidado con los filtros: si aclaras la foto, el tono llega 'distinto a como se veía' y la devolución es tuya. Luz natural, sin filtro, y si puedes, la misma mano de luz para todo el catálogo."
+          ]
+        },
+        {
+          "heading": "Kits y ocasiones: cómo sube el ticket sin empujar",
+          "paragraphs": [
+            "El pedido suelto de un labial es de ticket chico, pero la compra de maquillaje es naturalmente por conjunto: el kit de novia, el kit de oficina, el kit 'regalo para cuñada que no sabes qué regalar'. Arma kits con nombre y precio cerrado en tu catálogo —'Kit día a día: base, máscara, labial nude'— y déjalos visibles junto a los productos sueltos.",
+            "El kit además ordena tu propia venta: compras los componentes con el margen del conjunto ya calculado, y la clienta que entra por el kit descubre los productos uno por uno en su siguiente pedido."
+          ]
+        },
+        {
+          "heading": "Pedidos por WhatsApp: el resumen que evita el tono equivocado",
+          "paragraphs": [
+            "El error más caro en este negocio es el tono equivocado: cuesta una devolución y la desconfianza. Con el catálogo con carrito, la clienta elige el producto y el tono exacto —el que ya compró y le quedó—, y a tu chat llega el pedido con todo escrito. Sin '¿cuál era el que te compré la otra vez?' en ambos sentidos.",
+            "Para clientas nuevas de base, ofrece la muestra o el mini tono antes del tamaño completo cuando tu margen lo permita. Vender la primera base con acierto vale más que venderla rápido."
+          ]
+        },
+        {
+          "heading": "Recomendar con responsabilidad",
+          "paragraphs": [
+            "Quien te compra maquillaje te está confiando su piel. Recomendar bien es también proteger tu negocio: no asegures 'hipoalergénico garantizado' si no lo dice el fabricante, no recomiendes productos con activos fuertes para pieles con acné activo sin conocimiento, y si una clienta te cuenta reacción, primera respuesta es suspender el producto y sugerir dermatólogo, no defender la marca.",
+            "Esa honestidad es lo que convierte a una vendedora de catálogo en la asesora de belleza de su cuadra. Y la asesora recompra cada mes; la vendedora, hasta que la clienta encuentra otra."
+          ],
+          "links": [
+            { "href": "/que-es-minitiendai/", "label": "Publicar tu catálogo de belleza con pedidos por WhatsApp" },
+            { "href": "/blog/que-vender-por-whatsapp/", "label": "Qué vender por WhatsApp: 25 ideas de negocio" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Necesito ser maquillista profesional para vender maquillaje?",
+          "answer": "No, pero necesitas conocer lo que vendes: para qué tipo de piel queda cada base, cómo se aplica cada acabado y qué combina con qué. La clienta de catálogo compra tu recomendación tanto como el producto. Si vas a dar consejos de cuidado de piel con activos (retinol, ácidos), ahí sí conviene formarse o remitir a un especialista."
+        },
+        {
+          "question": "¿Cómo muestro los tonos si vendo por WhatsApp?",
+          "answer": "Con fotos de prueba en piel real: swatches del labial en el brazo, la base aplicada, la paleta abierta, tomados con luz natural y sin filtro. Publica cada tono con su nombre y número como variante visible en el catálogo, y evita las fotos del catálogo impreso donde el color nunca coincide."
+        },
+        {
+          "question": "¿Cómo evito que me devuelvan el tono equivocado?",
+          "answer": "Dejando que la clienta elija el tono exacto en el catálogo, con el número visible, en lugar de describirlo por mensaje. Para bases de clientas nuevas, ofrece una muestra del mini tono antes del tamaño completo: vender la primera base con acierto vale más que venderla rápido."
+        },
+        {
+          "question": "¿Qué gana más: productos sueltos o kits?",
+          "answer": "Los kits suben el ticket y ordenan tu compra de inventario; los sueltos sostienen la recompra. Publica ambos: kits con nombre y precio cerrado para ocasiones (regalo, novias, oficina) y productos individuales para la clienta que repite su labial de siempre."
+        }
+      ],
+      "answer": "Para vender maquillaje por WhatsApp: publica un catálogo con cada tono como variante visible (nombre y número, subtono y tipo de piel en la descripción), fotos de prueba en piel real sin filtro, kits con precio cerrado para ocasiones, y pedidos que lleguen armados con tono exacto para evitar devoluciones. Recomienda con honestidad sobre pieles sensibles: la confianza es el negocio.",
+      "sources": [
+        { "href": "https://amvo.org.mx/", "label": "AMVO, Estudio de Venta Online (belleza entre las categorías destacadas del canal digital)" },
+        { "href": "/que-es-minitiendai/", "label": "MiniTiendAI, catálogos de belleza con pedidos por WhatsApp" }
+      ]
+    },
+    "en": {
+      "slug": "sell-makeup-online-whatsapp",
+      "title": "Selling makeup and cosmetics on WhatsApp: catalogs, shades, and orders without chaos",
+      "description": "How to sell makeup on WhatsApp with an online catalog: shades and variants, real-swatch photos, kits by occasion, orders with summaries, and honest advice for sensitive skin.",
+      "summary": "Selling makeup on WhatsApp inherits the best part of the traditional door-to-door catalog — personal recommendation — and removes the worst: chasing customers with a paper brochure. This guide organizes the business: visible shades, real-skin photos, kits that lift the ticket, orders that arrive pre-built, and recommendations that respect the skin of whoever trusts you.",
+      "cta": "Create my beauty catalog",
+      "sections": [
+        {
+          "heading": "From paper catalog to catalog with a link",
+          "paragraphs": [
+            "Many makeup sellers started with a brand's printed catalog: brochure in hand, order in a notebook, payment two weeks later. The problem was never the product; it was the process: the customer saw the shade on coated paper and the lipstick arrived looking different. An online catalog fixes exactly that: a photo of the shade applied, the shade number visible, and an order that reaches your chat already written.",
+            "Your personal recommendation is still the asset — the difference now is that the customer can rebuy the same shade alone, link saved, without waiting for your next visit."
+          ]
+        },
+        {
+          "heading": "Shades and variants: the catalog that shows, not describes",
+          "paragraphs": [
+            "In makeup nobody buys 'foundation': they buy 'foundation in caramel, for combination skin, medium coverage'. If your catalog only says 'foundation $180', every sale depends on the customer asking and you answering well. Publish the shade as a visible variant with its name and number, and in the description the undertone (cool, neutral, warm) and which skin type it suits.",
+            "The same goes for lipsticks (matte, liquid, bullet), palettes (with their number), and skincare (oily or dry skin?). A catalog that answers by itself returns your chat to what actually sells: advising."
+          ],
+          "bullets": [
+            "Shade with name and number visible, not 'assorted colors'",
+            "Undertone and skin type in foundation descriptions",
+            "Finish stated explicitly: matte, satin, glossy",
+            "Sold out marked: a star shade out of stock gets restocked, not hidden"
+          ]
+        },
+        {
+          "heading": "Photos that sell: the real-skin swatch",
+          "paragraphs": [
+            "A photo of the closed product doesn't sell makeup; it sells packaging. What converts is the test: the lipstick swatched on an arm or lips, the foundation in two shades side by side on skin, the palette open with pigment swatches. One honest daylight phone photo of swatches beats ten brand renders.",
+            "Careful with filters: if you brighten the photo, the shade 'doesn't look like the picture' and the return is yours. Natural light, no filter, and the same lighting hand across the whole catalog."
+          ]
+        },
+        {
+          "heading": "Kits and occasions: raising the ticket without pushing",
+          "paragraphs": [
+            "A lone lipstick order is a small ticket, but makeup buying naturally comes in sets: the bride kit, the office kit, the 'gift for my sister-in-law' kit. Build named kits with a fixed price in your catalog —'Everyday kit: foundation, mascara, nude lipstick'— and display them next to single products.",
+            "Kits also organize your own purchasing: you buy the components with the bundle margin already calculated, and the customer who came for the kit discovers the products one by one on her next order."
+          ]
+        },
+        {
+          "heading": "WhatsApp orders: the summary that prevents the wrong shade",
+          "paragraphs": [
+            "The most expensive mistake in this business is the wrong shade: it costs a return and trust. With a cart catalog, the customer picks the product and the exact shade — the one she bought and loved — and the order lands in your chat fully written. No 'which one did I buy last time?' in either direction.",
+            "For new foundation customers, offer a sample or mini size before the full one when your margin allows. Selling the first foundation right beats selling it fast."
+          ]
+        },
+        {
+          "heading": "Recommending responsibly",
+          "paragraphs": [
+            "A customer who buys makeup from you is trusting you with her skin. Recommending well also protects your business: don't claim 'guaranteed hypoallergenic' unless the manufacturer says so, don't push strong actives onto active acne without knowledge, and if a customer reports a reaction, the first answer is to stop the product and suggest a dermatologist — not to defend the brand.",
+            "That honesty is what turns a catalog seller into the block's beauty advisor. And the advisor gets the monthly repurchase; the seller, until the customer finds another one."
+          ],
+          "links": [
+            { "href": "/en/what-is-minitiendai/", "label": "Publish your beauty catalog with WhatsApp orders" },
+            { "href": "/en/blog/what-to-sell-on-whatsapp/", "label": "What to sell on WhatsApp: 25 business ideas" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Do I need to be a professional makeup artist to sell makeup?",
+          "answer": "No, but you need to know what you sell: which skin type each foundation suits, how each finish applies, what pairs with what. A catalog customer buys your recommendation as much as the product. If you're going to advise on skincare with actives (retinol, acids), then formal training or referring to a specialist is the right move."
+        },
+        {
+          "question": "How do I show shades if I sell on WhatsApp?",
+          "answer": "With real-skin test photos: lipstick swatches on an arm, foundation applied, the palette open — taken in natural light with no filter. Publish each shade with its name and number as a visible variant, and avoid photos of the printed brochure where the color never matches."
+        },
+        {
+          "question": "How do I avoid wrong-shade returns?",
+          "answer": "Let the customer pick the exact shade in the catalog, number visible, instead of describing it over messages. For new foundation customers, offer a sample or mini size before the full product: selling the first foundation right beats selling it fast."
+        },
+        {
+          "question": "What earns more: single products or kits?",
+          "answer": "Kits raise the ticket and organize your inventory buying; singles sustain repurchase. Publish both: named kits with fixed prices for occasions (gifting, brides, office) and individual products for the customer reordering her usual lipstick."
+        }
+      ],
+      "answer": "To sell makeup on WhatsApp: publish a catalog with each shade as a visible variant (name and number, undertone and skin type in the description), real-skin swatch photos without filters, fixed-price kits for occasions, and orders that arrive pre-built with the exact shade to prevent returns. Advise honestly on sensitive skin: trust is the business.",
+      "sources": [
+        { "href": "https://amvo.org.mx/", "label": "AMVO, Estudio de Venta Online (beauty among the standout digital categories)" },
+        { "href": "/en/what-is-minitiendai/", "label": "MiniTiendAI, beauty catalogs with WhatsApp orders" }
+      ]
+    },
+    "pt": {
+      "slug": "vender-cosmeticos-pelo-whatsapp",
+      "title": "Vender cosméticos pelo WhatsApp: catálogo, tons e pedidos sem caos",
+      "description": "Como vender maquiagem pelo WhatsApp com catálogo online: tons e variantes, fotos de teste na pele, kits por ocasião, pedidos com resumo e recomendação responsável para pele sensível.",
+      "summary": "Vender cosméticos pelo WhatsApp herda o melhor do catálogo de porta em porta — a recomendação pessoal — e elimina o pior: perseguir a cliente com uma revista impressa. No Brasil, a venda direta de beleza é uma das portas de entrada mais comuns do próprio negócio, e o WhatsApp transformou a revendedora em consultora. Este guia organiza o negócio: tons visíveis, fotos de teste reais, kits que sobem o ticket, pedidos que chegam prontos e indicações que respeitam a pele de quem confia em você.",
+      "cta": "Criar meu catálogo de beleza",
+      "sections": [
+        {
+          "heading": "Do catálogo impresso ao catálogo com link",
+          "paragraphs": [
+            "Muitas revendedoras começaram com catálogo impresso de marca: revista na mão, pedido anotado no caderno, cobrança em quinze dias. O problema nunca foi o produto, foi o processo: a cliente via o tom no papel couché e o batom chegava diferente. Um catálogo online resolve exatamente isso: foto do tom aplicado, número do tom visível e pedido que chega no seu chat já escrito.",
+            "A recomendação pessoal continua sendo o seu ativo — a diferença é que agora a cliente consegue recomprar o mesmo tom sozinha, com o link salvo, sem esperar a sua próxima visita."
+          ]
+        },
+        {
+          "heading": "Tons e variantes: o catálogo que mostra, não o que descreve",
+          "paragraphs": [
+            "Em maquiagem ninguém compra 'base': compra 'base tom canela, para pele mista, cobertura média'. Se o seu catálogo só diz 'base R$ 60', cada venda depende de a cliente perguntar e você responder bem. Publique o tom como variante visível, com nome e número, e na descrição o subtom (frio, neutro, quente) e para qual tipo de pele funciona.",
+            "Vale para batom (mate, líquido, em bastão), paletas (com número) e até skincare (pele oleosa ou seca?). O catálogo que responde sozinho devolve o seu chat para o que realmente vende: aconselhar."
+          ],
+          "bullets": [
+            "Tom com nome e número visível, não 'várias cores'",
+            "Subtom e tipo de pele na descrição das bases",
+            "Acabado explícito: matte, acetinado, gloss",
+            "Esgotado marcado: o tom campeão esgotado se repõe, não se esconde"
+          ]
+        },
+        {
+          "heading": "Fotos que vendem: o teste na pele real",
+          "paragraphs": [
+            "A foto do produto fechado não vende maquiagem; vende a embalagem. O que converte é a prova: o batom aplicado no braço ou nos lábios, a base em dois tons lado a lado na pele, a paleta aberta com os pigmentos testados. Uma foto de swatches feita com o celular em luz natural honesta vale mais que dez renders da marca.",
+            "Cuidado com filtros: se você clareia a foto, o tom chega 'diferente da foto' e a devolução é sua. Luz natural, sem filtro, e a mesma mão de luz para o catálogo inteiro."
+          ]
+        },
+        {
+          "heading": "Kits e ocasiões: como subir o ticket sem empurrar",
+          "paragraphs": [
+            "O pedido solto de um batom é ticket pequeno, mas a compra de maquiagem é naturalmente em conjunto: o kit de noiva, o kit de escritório, o kit 'presente para a cunhada'. Monte kits com nome e preço fechado no catálogo —'Kit dia a dia: base, máscara, batom nude'— e deixe-os visíveis ao lado dos produtos avulsos.",
+            "O kit também organiza a sua compra: você compra os componentes com a margem do conjunto já calculada, e a cliente que entrou pelo kit descobre os produtos um a um no pedido seguinte."
+          ]
+        },
+        {
+          "heading": "Pedidos pelo WhatsApp: o resumo que evita o tom errado",
+          "paragraphs": [
+            "O erro mais caro nesse negócio é o tom errado: custa uma devolução e a confiança. Com o catálogo com carrinho, a cliente escolhe o produto e o tom exato — aquele que já comprou e amou — e o pedido chega no seu chat tudo escrito. Sem 'qual era o que eu comprei da outra vez?' nos dois sentidos.",
+            "Para clientes novas de base, ofereça a amostra ou o mini tom antes do tamanho grande quando a margem permitir. Vender a primeira base certo vale mais que vendê-la rápido."
+          ]
+        },
+        {
+          "heading": "Recomendar com responsabilidade",
+          "paragraphs": [
+            "Quem compra maquiagem de você está confiando a pele a você. Recomendar bem também protege o negócio: não afirme 'hipoalergênico garantizado' se o fabricante não diz, não indique produtos com ativos fortes para pele com acne ativa sem conhecimento e, se uma cliente relatar reação, a primeira resposta é suspender o produto e sugerir dermatologista — não defender a marca.",
+            "Essa honestidade é o que transforma uma revendedora na consultora de beleza da rua. E a consultora recompra todo mês; a revendedora, até a cliente achar outra."
+          ],
+          "links": [
+            { "href": "/pt/o-que-e-minitiendai/", "label": "Publicar seu catálogo de beleza com pedidos pelo WhatsApp" },
+            { "href": "/pt/blog/o-que-vender-pelo-whatsapp/", "label": "O que vender pelo WhatsApp: 25 ideias de negócio" }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Preciso ser maquiadora profissional para vender maquiagem?",
+          "answer": "Não, mas precisa conhecer o que vende: para qual tipo de pele fica cada base, como se aplica cada acabado, o que combina com o quê. A cliente de catálogo compra a sua recomendação tanto quanto o produto. Se for aconselhar sobre skincare com ativos (retinol, ácidos), aí sim vale se capacitar ou encaminhar a um especialista."
+        },
+        {
+          "question": "Como mostrar os tons vendendo pelo WhatsApp?",
+          "answer": "Com fotos de teste na pele real: batom swatch no braço, base aplicada, paleta aberta, feitas com luz natural e sem filtro. Publique cada tom com nome e número como variante visível no catálogo e evite fotos do catálogo impresso, em que a cor nunca bate."
+        },
+        {
+          "question": "Como evitar devolução de tom errado?",
+          "answer": "Deixando a cliente escolher o tom exato no catálogo, com o número visível, em vez de descrever por mensagem. Para clientes novas de base, ofereça amostra ou mini tamanho antes do produto cheio: vender a primeira base certo vale mais que vendê-la rápido."
+        },
+        {
+          "question": "O que rende mais: produtos avulsos ou kits?",
+          "answer": "Kits sobem o ticket e organizam a sua compra de estoque; os avulsos sustentam a recompra. Publique os dois: kits com nome e preço fechado para ocasiões (presente, noivas, escritório) e produtos individuais para a cliente que repete o batom de sempre."
+        }
+      ],
+      "answer": "Para vender cosméticos pelo WhatsApp: publique um catálogo com cada tom como variante visível (nome e número, subtom e tipo de pele na descrição), fotos de teste na pele real sem filtro, kits com preço fechado para ocasiões e pedidos que cheguem prontos com o tom exato para evitar devoluções. Recomende com honestidade sobre pele sensível: a confiança é o negócio.",
+      "sources": [
+        { "href": "https://www.sebrae.com.br/", "label": "Sebrae, venda direta e pequenos negócios de beleza no Brasil" },
+        { "href": "/pt/o-que-e-minitiendai/", "label": "MiniTiendAI, catálogos de beleza com pedidos pelo WhatsApp" }
+      ]
+    }
+  }
+}

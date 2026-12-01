@@ -1,0 +1,115 @@
+  <!-- Import Modal -->
+  <div id="import-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="import-modal-title" inert>
+    <div class="modal-content import-modal-content">
+      <button type="button" class="close-modal" aria-label="Cerrar" id="close-import-modal">&times;</button>
+
+      <div class="import-header">
+        <div class="import-icon">
+          <i class="fas fa-file-import"></i>
+        </div>
+        <div class="import-title">
+          <h2 id="import-modal-title">Importar Productos</h2>
+          <p>Sube tus productos masivamente usando Excel o CSV</p>
+        </div>
+      </div>
+
+      <div class="import-progress-container">
+        <div class="import-progress-bar">
+          <div class="progress-fill" id="import-progress-bar" style="width: 20%"></div>
+        </div>
+        <div class="import-progress-text" id="import-progress-text">Paso 1 de 5</div>
+      </div>
+
+      <div class="import-step active" data-step="1">
+        <div class="step-content centered">
+          <div class="instruction-cards">
+            <div class="instruction-card">
+              <i class="fas fa-download"></i>
+              <h3>Descarga la Plantilla</h3>
+              <p>Obtén el formato correcto para tus productos.</p>
+            </div>
+            <div class="instruction-card">
+              <i class="fas fa-edit"></i>
+              <h3>Llena los Datos</h3>
+              <p>Agrega nombres, precios y categorías.</p>
+            </div>
+            <div class="instruction-card">
+              <i class="fas fa-upload"></i>
+              <h3>Sube el Archivo</h3>
+              <p>Arrastra tu archivo lleno aquí.</p>
+            </div>
+          </div>
+          <button class="btn btn-outline" id="download-template-btn">
+            <i class="fas fa-file-download"></i> Descargar Plantilla
+          </button>
+        </div>
+      </div>
+
+      <div class="import-step" data-step="2">
+        <div class="step-content">
+          <div class="upload-area" id="import-drop-zone">
+            <div class="upload-icon">
+              <i class="fas fa-cloud-upload-alt"></i>
+            </div>
+            <h3>Arrastra tu archivo aquí</h3>
+            <p>o haz clic para seleccionar</p>
+            <input type="file" id="import-file-input" accept=".csv, .xlsx, .xls" hidden>
+            <button class="btn btn-secondary" data-action="pickImportFile">
+              Seleccionar Archivo
+            </button>
+            <p class="file-types">Formatos: CSV, Excel (.xlsx, .xls)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="import-step" data-step="3">
+        <div class="step-content">
+          <div id="import-preview-container" class="preview-container">
+            <!-- Preview content injected by JS -->
+          </div>
+        </div>
+      </div>
+
+      <div class="import-step" data-step="4">
+        <div class="step-content">
+          <div id="import-validation-container" class="validation-container">
+            <!-- Validation results injected by JS -->
+          </div>
+          <div class="validation-summary">
+            <div class="summary-item">
+              <span class="label">Productos a importar:</span>
+              <span class="value" id="confirm-products-count">0</span>
+            </div>
+            <div class="summary-item">
+              <span class="label">Nuevas categorías:</span>
+              <span class="value" id="confirm-categories-count">0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="import-step" data-step="5">
+        <div class="step-content centered">
+          <div class="processing-icon">
+            <i class="fas fa-check-circle text-success" style="font-size: 4rem; margin-bottom: 20px;"></i>
+          </div>
+          <h3>¡Importación Completada!</h3>
+          <p>Tus productos han sido agregados exitosamente a la tienda.</p>
+        </div>
+      </div>
+
+      <div class="import-actions">
+        <button class="btn btn-outline import-prev-step" disabled>Atrás</button>
+        <button class="btn btn-primary import-next-step">Siguiente</button>
+        <button class="btn btn-success" id="confirm-import-btn" style="display: none;">Confirmar Importación</button>
+        <button class="btn btn-primary" id="finish-import-btn" style="display: none;"
+          data-action="closeImportModal">Finalizar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="import-loading" class="loading-overlay" style="display: none;">
+    <div class="spinner"></div>
+    <p>Procesando archivo...</p>
+  </div>

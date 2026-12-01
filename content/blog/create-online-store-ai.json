@@ -1,0 +1,404 @@
+{
+  "id": "create-online-store-ai",
+  "publishedAt": "2026-09-26",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "store-creation",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "first-online-sales",
+    "product-catalog-conversion"
+  ],
+  "starter": {
+    "topic": "create-store",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "crear-tienda-online-con-ia",
+      "title": "Cómo crear una tienda online con IA paso a paso (2026)",
+      "description": "Guía práctica para crear una tienda online con inteligencia artificial: qué hace bien la IA, qué debes revisar tú y cómo publicar y recibir pedidos por WhatsApp.",
+      "summary": "La IA acelera la parte mecánica de abrir una tienda: propone catálogo, categorías y textos iniciales. La decisión comercial, los precios reales y la operación siguen siendo tuyos, y por eso conviene revisar y corregir la base generada antes de publicar.",
+      "cta": "Crear mi tienda con IA",
+      "sections": [
+        {
+          "heading": "¿Qué significa crear una tienda online con IA?",
+          "paragraphs": [
+            "Crear una tienda online con inteligencia artificial consiste en describir tu negocio con palabras y recibir como respuesta una base de tienda ya armada: productos de ejemplo, categorías, descripciones y estructura de catálogo. En lugar de empezar con una página en blanco, empiezas con un borrador editable que puedes corregir, completar y publicar.",
+            "La diferencia con un plantilla genérica es el punto de partida: la IA adapta nombres de productos, categorías y textos al tipo de negocio que describes. Una tienda online con IA no administra tu inventario ni confirma pagos por sí sola; es una herramienta de arranque que te ahorra horas de configuración inicial."
+          ]
+        },
+        {
+          "heading": "Qué puede hacer la IA y qué sigue siendo tu trabajo",
+          "paragraphs": [
+            "La IA resuelve bien la parte mecánica: generar la estructura del catálogo, proponer categorías coherentes, redactar descripciones iniciales y dejar el carrito funcionando. Eso es lo que suele tomar más tiempo a un negocio que nunca tuvo página web.",
+            "Tu trabajo sigue siendo el comercial: poner precios reales, subir fotos de tus productos, definir a dónde entregas, en qué horario respondes y cómo cobras. También debes revisar que los textos generados digan la verdad sobre tu negocio. Una base creada con IA es un punto de partida para revisar, no un producto terminado."
+          ],
+          "bullets": [
+            "La IA propone: catálogo, categorías, textos y estructura",
+            "Tú defines: precios, fotos, existencias, entregas y pagos",
+            "Siempre revisa: la descripción generada debe coincidir con tu operación real"
+          ]
+        },
+        {
+          "heading": "Paso 1: describe tu negocio con detalle",
+          "paragraphs": [
+            "El resultado de la IA depende de lo que le pides. En lugar de escribir solo boutique, describe qué vendes, en qué ciudad trabajas y quién es tu cliente. Por ejemplo: tienda de ropa para mujer en Guadalajara, tallas de la 26 a la 32, entregas en zona metropolitana. Cuanta más contexto des, más útil será la base generada.",
+            "Incluye también lo que no vendes si es relevante: si tu restaurante no hace entregas a domicilio, o si tu ferretería solo vende en mostrador, dilo en la descripción para que la tienda refleje tu operación."
+          ]
+        },
+        {
+          "heading": "Paso 2: revisa y corrige la base generada",
+          "paragraphs": [
+            "Cuando la IA entrega el borrador, revísalo como si lo hubiera escrito otra persona, porque en parte es así. Sustituye los productos de ejemplo por tu lista real, corrige precios, ajusta existencias y reescribe cualquier descripción que suene genérica o prometa algo que no cumples.",
+            "Este paso es el que separa una tienda creíble de una tienda obviamente automática. Los clientes detectan precios de ejemplo o productos inexistentes, y una sola experiencia así daña la confianza. Dedica un rato a dejar el catálogo exacto antes de compartir el enlace con nadie."
+          ]
+        },
+        {
+          "heading": "Paso 3: ordena el catálogo y prueba el carrito",
+          "paragraphs": [
+            "Agrupa los productos como compra tu cliente, no como guardas tu inventario. Una boutique puede separar vestidos, blusas, accesorios y ofertas; una tienda de abarrotes, despensa, bebidas y limpieza. Prueba el carrito desde un teléfono: agrega productos, cambia cantidades, elimina artículos y verifica que el resumen del pedido sea claro.",
+            "Si algo se ve apretado o confuso en la pantalla del celular, corrígelo antes de publicar: la mayoría de tus clientes va a llegar desde WhatsApp, es decir, desde el teléfono."
+          ]
+        },
+        {
+          "heading": "Paso 4: conecta WhatsApp y decide cómo cobrar",
+          "paragraphs": [
+            "Configura tu número de WhatsApp con código de país y prueba el botón de pedido: el mensaje debe incluir productos, cantidades, precios mostrados y notas del cliente. Aclara en la tienda que el pedido se confirma en la conversación, cuando revisas disponibilidad y calculas la entrega.",
+            "Para cobrar, empieza simple: transferencia, efectivo al entregar o un enlace de pago del proveedor que ya uses. En MiniTiendAI los pedidos por WhatsApp no tienen comisión de la plataforma, y los pagos integrados opcionales (con 1% por pago confirmado más la tarifa del proveedor) están en piloto en México con cuentas verificadas."
+          ],
+          "bullets": [
+            "Número de WhatsApp probado con código de país",
+            "Aviso visible de confirmación manual del pedido",
+            "Métodos de pago acordados antes de publicar"
+          ]
+        },
+        {
+          "heading": "Paso 5: publica, comparte y mejora",
+          "paragraphs": [
+            "Publica la tienda y comparte el enlace donde ya tienes clientes: biografía de Instagram, estado de WhatsApp, grupos del barrio, etiquetas de paquetería. Fíjate qué productos reciben preguntas, cuáles se agregan juntos en el carrito y qué dudas se repiten; corrige descripciones con esa información.",
+            "Una tienda con IA no es un proyecto de una tarde que se abandona: es una base que mejora cada semana con cambios pequeños. Puedes verla junto a otras tiendas publicadas en el directorio público para comparar cómo presentan su catálogo otros negocios."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-create-first-store",
+              "label": "Ver los pasos en el centro de ayuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=es",
+              "label": "Probar la demostración de tienda"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Ver tiendas reales publicadas"
+            },
+            {
+              "href": "/blog/buen-fin-2026-guia-pequenas-empresas/",
+              "label": "Si publicas antes de noviembre, el Buen Fin es tu primera temporada alta"
+            }
+          ]
+        },
+        {
+          "heading": "Errores comunes al crear una tienda con IA",
+          "paragraphs": [
+            "El primer error es publicar sin revisar: precios de ejemplo, productos que no existes o descripciones que no coinciden con tu negocio. El segundo es pedirle a la IA que haga todo y no definir entregas ni pagos; el cliente agrega al carrito y no sabe qué sigue. El tercero es abandonar el catálogo después de una semana."
+          ],
+          "bullets": [
+            "Publicar la base sin corregir precios ni existencias",
+            "No indicar zona de entrega ni horario de respuesta",
+            "Dejar descripciones genéricas que prometen de más",
+            "No probar el pedido desde otro teléfono antes de compartir"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Es gratis crear una tienda online con IA en MiniTiendAI?",
+          "answer": "Puedes crear y publicar sin pagar mensualidad: cada cuenta gratuita admite hasta dos negocios activos, y los pedidos que llegan por WhatsApp no tienen comisión de MiniTiendAI. Los servicios opcionales, como dominio propio o pagos integrados, tienen costo propio y los integrados están en piloto en México."
+        },
+        {
+          "question": "¿La IA escribe toda la tienda sola?",
+          "answer": "No. La IA genera una base inicial editable con productos, categorías y textos. Los precios reales, las fotos, las existencias, las zonas de entrega y los métodos de pago los defines tú, y conviene revisar todo el borrador antes de publicarlo."
+        },
+        {
+          "question": "¿Sirve la IA para un menú digital de restaurante?",
+          "answer": "Sí. Describe tu restaurante, tus platillos y tu zona de entrega y recibirás una base de menú digital editable, con categorías y carrito, que también envía el resumen del pedido a tu WhatsApp."
+        },
+        {
+          "question": "¿Puedo cambiar el diseño y los productos después?",
+          "answer": "Sí. La edición del catálogo y del diseño es ilimitada. Puedes actualizar precios, existencias, fotos y textos cuando quieras desde el editor de tu tienda."
+        }
+      ],
+      "answer": "Crear una tienda online con IA es describir tu negocio y recibir una base editable con catálogo, carrito y textos iniciales: la IA ahorra la configuración, y tú pones los precios reales, las fotos y las reglas de entrega antes de publicar.",
+      "sources": [
+        {
+          "href": "/kb.html#help-create-first-store",
+          "label": "Centro de ayuda de MiniTiendAI: crear tu primera tienda"
+        },
+        {
+          "href": "/que-es-minitiendai/",
+          "label": "Qué es MiniTiendAI y cómo funciona"
+        }
+      ]
+    },
+    "en": {
+      "slug": "create-online-store-with-ai",
+      "title": "How to create an online store with AI, step by step (2026)",
+      "description": "A practical guide to creating an online store with artificial intelligence: what AI does well, what you must review yourself, and how to publish and receive orders on WhatsApp.",
+      "summary": "AI speeds up the mechanical part of opening a store: it drafts the catalog, categories, and initial copy. The commercial decisions, real prices, and daily operation remain yours, which is why reviewing and correcting the generated draft before publishing matters.",
+      "cta": "Create my store with AI",
+      "sections": [
+        {
+          "heading": "What does creating an online store with AI mean?",
+          "paragraphs": [
+            "Creating an online store with artificial intelligence means describing your business in plain words and receiving a ready-made store draft in return: sample products, categories, descriptions, and a catalog structure. Instead of starting from a blank page, you start from an editable draft you can correct, complete, and publish.",
+            "The difference from a generic template is the starting point: AI adapts product names, categories, and copy to the type of business you describe. An AI-created store does not manage your inventory or confirm payments on its own; it is a starting tool that saves you hours of initial setup."
+          ]
+        },
+        {
+          "heading": "What AI can do and what remains your job",
+          "paragraphs": [
+            "AI handles the mechanical work well: generating the catalog structure, proposing coherent categories, writing initial descriptions, and getting the cart working. That is usually the slowest part for a business that has never had a website.",
+            "Your work stays commercial: setting real prices, uploading photos of your products, defining delivery areas, response hours, and how you get paid. You also need to check that the generated copy tells the truth about your business. An AI-created base is a starting point to review, not a finished product."
+          ],
+          "bullets": [
+            "AI proposes: catalog, categories, copy, and structure",
+            "You define: prices, photos, stock, deliveries, and payments",
+            "Always review: the generated description must match your real operation"
+          ]
+        },
+        {
+          "heading": "Step 1: describe your business in detail",
+          "paragraphs": [
+            "The quality of the AI draft depends on what you ask for. Instead of writing just boutique, describe what you sell, which city you serve, and who your customer is. For example: women's clothing store in Austin, sizes XS to XL, local delivery only. The more context you give, the more useful the generated base will be.",
+            "Include what you do not sell when it matters: if your restaurant offers no delivery, or your hardware shop is counter-only, say so in the description so the store reflects how you actually operate."
+          ]
+        },
+        {
+          "heading": "Step 2: review and correct the generated draft",
+          "paragraphs": [
+            "When the AI delivers the draft, review it as if someone else had written it, because in part someone did. Replace sample products with your real list, correct prices, adjust stock, and rewrite any description that sounds generic or promises something you cannot deliver.",
+            "This step separates a credible store from an obviously automatic one. Customers notice sample prices or products that do not exist, and a single experience like that damages trust. Spend the time to make the catalog exact before sharing the link with anyone."
+          ]
+        },
+        {
+          "heading": "Step 3: organize the catalog and test the cart",
+          "paragraphs": [
+            "Group products the way your customer shops, not the way you store your inventory. A boutique can split dresses, tops, accessories, and sales; a grocery store can use pantry, drinks, and cleaning supplies. Test the cart on a phone: add products, change quantities, remove items, and check that the order summary is clear.",
+            "If anything looks cramped or confusing on a phone screen, fix it before publishing: most of your customers will arrive from WhatsApp, which means from a phone."
+          ]
+        },
+        {
+          "heading": "Step 4: connect WhatsApp and decide how you charge",
+          "paragraphs": [
+            "Set up your WhatsApp number with the country code and test the order button: the message should include products, quantities, displayed prices, and customer notes. State on the store that the order is confirmed in the conversation, when you check availability and calculate delivery.",
+            "To get paid, start simple: bank transfer, cash on delivery, or a payment link from a provider you already use. On MiniTiendAI, WhatsApp orders carry no platform commission, and optional integrated payments (1% per confirmed payment plus the provider fee) are in a Mexico pilot for verified accounts."
+          ],
+          "bullets": [
+            "WhatsApp number tested with country code",
+            "Visible notice that orders are confirmed manually",
+            "Payment methods agreed before publishing"
+          ]
+        },
+        {
+          "heading": "Step 5: publish, share, and improve",
+          "paragraphs": [
+            "Publish the store and share the link where your customers already are: Instagram bio, WhatsApp status, neighborhood groups. Watch which products get questions, which get added together in the cart, and which doubts repeat; improve descriptions with that information.",
+            "An AI-created store is not a one-afternoon project you abandon: it is a base that improves every week with small changes. You can also browse other published stores in the public directory to compare how other businesses present their catalogs."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-create-first-store",
+              "label": "See the steps in the help center"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=en",
+              "label": "Try the store demonstration"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Browse real published stores"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-guide-small-business/",
+              "label": "Publish before November and the sales season becomes your first peak"
+            }
+          ]
+        },
+        {
+          "heading": "Common mistakes when creating a store with AI",
+          "paragraphs": [
+            "The first mistake is publishing without reviewing: sample prices, products you do not carry, or descriptions that do not match your business. The second is asking AI to do everything and never defining deliveries or payments; the customer adds to the cart and does not know what comes next. The third is abandoning the catalog after a week."
+          ],
+          "bullets": [
+            "Publishing the draft without correcting prices or stock",
+            "Not stating the delivery area or response hours",
+            "Leaving generic descriptions that overpromise",
+            "Not testing the order from another phone before sharing"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is it free to create an online store with AI on MiniTiendAI?",
+          "answer": "You can create and publish without a platform subscription: each free account supports up to two active businesses, and orders arriving through WhatsApp carry no MiniTiendAI commission. Optional services, such as a custom domain or integrated payments, have their own cost, and integrated payments are in a Mexico pilot."
+        },
+        {
+          "question": "Does AI build the whole store by itself?",
+          "answer": "No. AI generates an editable starting base with products, categories, and copy. Real prices, photos, stock, delivery zones, and payment methods are defined by you, and the full draft should be reviewed before publishing."
+        },
+        {
+          "question": "Does AI work for a restaurant digital menu?",
+          "answer": "Yes. Describe your restaurant, your dishes, and your delivery area, and you will receive an editable digital menu base with categories and a cart that also sends the order summary to your WhatsApp."
+        },
+        {
+          "question": "Can I change the design and products later?",
+          "answer": "Yes. Catalog and design editing is unlimited. You can update prices, stock, photos, and copy whenever you want from your store editor."
+        }
+      ],
+      "answer": "Creating an online store with AI means describing your business and receiving an editable base with catalog, cart, and initial copy: AI saves the setup work, and you supply the real prices, the photos, and the delivery rules before publishing.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-create-first-store",
+          "label": "MiniTiendAI help center: create your first store"
+        },
+        {
+          "href": "/en/what-is-minitiendai/",
+          "label": "What MiniTiendAI is and how it works"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "criar-loja-online-com-ia",
+      "title": "Como criar uma loja online com IA passo a passo (2026)",
+      "description": "Guia prático para criar uma loja online com inteligência artificial: o que a IA faz bem, o que você precisa revisar e como publicar e receber pedidos pelo WhatsApp.",
+      "summary": "A IA acelera a parte mecânica de abrir uma loja: ela sugere catálogo, categorias e textos iniciais. As decisões comerciais, os preços reais e a operação do dia a dia continuam sendo seus, e por isso vale revisar e corrigir a base gerada antes de publicar.",
+      "cta": "Criar minha loja com IA",
+      "sections": [
+        {
+          "heading": "O que significa criar uma loja online com IA?",
+          "paragraphs": [
+            "Criar uma loja online com inteligência artificial é descrever seu negócio com palavras e receber como resposta uma base de loja pronta: produtos de exemplo, categorias, descrições e estrutura de catálogo. Em vez de começar de uma página em branco, você começa de um rascunho editável que pode corrigir, completar e publicar.",
+            "A diferença para um modelo genérico é o ponto de partida: a IA adapta nomes de produtos, categorias e textos ao tipo de negócio que você descreve. Uma loja criada com IA não administra seu estoque nem confirma pagamentos sozinha; é uma ferramenta de arranque que economiza horas de configuração inicial."
+          ]
+        },
+        {
+          "heading": "O que a IA faz e o que continua sendo seu trabalho",
+          "paragraphs": [
+            "A IA resolve bem a parte mecânica: gerar a estrutura do catálogo, propor categorias coerentes, redigir descrições iniciais e deixar o carrinho funcionando. Esse costuma ser o trabalho mais demorado para quem nunca teve um site.",
+            "Seu trabalho continua sendo o comercial: definir preços reais, subir fotos dos seus produtos, decidir onde entrega, em qual horário responde e como recebe. Você também precisa conferir se os textos gerados dizem a verdade sobre o seu negócio. Uma base criada com IA é um ponto de partida para revisar, não um produto terminado."
+          ],
+          "bullets": [
+            "A IA propõe: catálogo, categorias, textos e estrutura",
+            "Você define: preços, fotos, estoque, entregas e pagamentos",
+            "Sempre revise: a descrição gerada precisa corresponder à sua operação real"
+          ]
+        },
+        {
+          "heading": "Passo 1: descreva seu negócio com detalhes",
+          "paragraphs": [
+            "O resultado da IA depende do que você pede. Em vez de escrever só loja de roupas, descreva o que vende, em qual cidade atende e quem é seu cliente. Por exemplo: loja de roupa feminina em São Paulo, tamanho do P ao GG, entrega na zona sul. Quanto mais contexto você der, mais útil será a base gerada.",
+            "Inclua também o que você não vende quando fizer diferença: se o seu restaurante não faz entrega, ou se a sua loja de materiais vende só no balcão, diga isso na descrição para que a loja reflita a sua operação."
+          ]
+        },
+        {
+          "heading": "Passo 2: revise e corrija a base gerada",
+          "paragraphs": [
+            "Quando a IA entregar o rascunho, revise como se outra pessoa tivesse escrito, porque em parte foi assim. Substitua os produtos de exemplo pela sua lista real, corrija preços, ajuste o estoque e reescreva qualquer descrição genérica ou que prometa algo que você não cumpre.",
+            "Esse passo separa uma loja confiável de uma loja claramente automática. O cliente percebe preços de exemplo ou produtos que não existem, e uma única experiência assim danifica a confiança. Dedique um tempo para deixar o catálogo exato antes de divulgar o link para qualquer pessoa."
+          ]
+        },
+        {
+          "heading": "Passo 3: organize o catálogo e teste o carrinho",
+          "paragraphs": [
+            "Agrupe os produtos da forma como o cliente compra, e não como você guarda o estoque. Uma loja feminina pode separar vestidos, blusas, acessórios e promoções; um mercadinho pode usar mantimentos, bebidas e limpeza. Teste o carrinho pelo celular: adicione produtos, mude quantidades, remova itens e confira se o resumo do pedido fica claro.",
+            "Se algo aparecer apertado ou confuso na tela do celular, corrija antes de publicar: a maioria dos seus clientes vai chegar pelo WhatsApp, ou seja, pelo celular."
+          ]
+        },
+        {
+          "heading": "Passo 4: conecte o WhatsApp e decida como cobrar",
+          "paragraphs": [
+            "Configure seu número de WhatsApp com código do país e teste o botão de pedido: a mensagem deve incluir produtos, quantidades, preços exibidos e observações do cliente. Avise na loja que o pedido é confirmado na conversa, quando você confere a disponibilidade e calcula a entrega.",
+            "Para receber, comece simples: transferência, dinheiro na entrega ou link de pagamento de um provedor que você já usa. No MiniTiendAI, os pedidos pelo WhatsApp não têm comissão da plataforma, e os pagamentos integrados opcionais (1% por pagamento confirmado mais a tarifa do provedor) estão em piloto no México para contas verificadas."
+          ],
+          "bullets": [
+            "Número de WhatsApp testado com código do país",
+            "Aviso visível de confirmação manual do pedido",
+            "Formas de pagamento combinadas antes de publicar"
+          ]
+        },
+        {
+          "heading": "Passo 5: publique, divulgue e melhore",
+          "paragraphs": [
+            "Publique a loja e divulgue o link onde seus clientes já estão: biografia do Instagram, status do WhatsApp, grupos do bairro. Observe quais produtos geram perguntas, quais são adicionados juntos no carrinho e quais dúvidas se repetem; melhore as descrições com essas informações.",
+            "Uma loja criada com IA não é um projeto de uma tarde que fica para trás: é uma base que melhora toda semana com mudanças pequenas. Você também pode ver outras lojas publicadas no diretório público para comparar como outros negócios apresentam o catálogo."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-create-first-store",
+              "label": "Veja os passos na central de ajuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=pt",
+              "label": "Testar a demonstração de loja"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Ver lojas reais publicadas"
+            },
+            {
+              "href": "/pt/blog/buen-fin-2026-guia-pequenos-negocios/",
+              "label": "Publique antes de novembro e a temporada de descontos vira sua primeira alta"
+            }
+          ]
+        },
+        {
+          "heading": "Erros comuns ao criar uma loja com IA",
+          "paragraphs": [
+            "O primeiro erro é publicar sem revisar: preços de exemplo, produtos que você não tem ou descrições que não combinam com o seu negócio. O segundo é pedir tudo à IA e não definir entrega nem pagamento; o cliente adiciona ao carrinho e não sabe o que vem depois. O terceiro é abandonar o catálogo depois de uma semana."
+          ],
+          "bullets": [
+            "Publicar a base sem corrigir preços nem estoque",
+            "Não informar região de entrega nem horário de resposta",
+            "Deixar descrições genéricas que prometem demais",
+            "Não testar o pedido em outro celular antes de divulgar"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "É grátis criar uma loja online com IA no MiniTiendAI?",
+          "answer": "Você pode criar e publicar sem pagar mensalidade: cada conta gratuita admite até dois negócios ativos, e os pedidos que chegam pelo WhatsApp não têm comissão do MiniTiendAI. Os serviços opcionais, como domínio próprio ou pagamentos integrados, têm custo próprio, e os integrados estão em piloto no México."
+        },
+        {
+          "question": "A IA monta a loja sozinha?",
+          "answer": "Não. A IA gera uma base inicial editável com produtos, categorias e textos. Os preços reais, as fotos, o estoque, as regiões de entrega e as formas de pagamento são definidos por você, e o rascunho inteiro deve ser revisado antes de publicar."
+        },
+        {
+          "question": "A IA serve para um cardápio digital de restaurante?",
+          "answer": "Sim. Descreva seu restaurante, seus pratos e sua região de entrega e você receberá uma base de cardápio digital editável, com categorias e carrinho, que também envia o resumo do pedido para o seu WhatsApp."
+        },
+        {
+          "question": "Posso mudar o design e os produtos depois?",
+          "answer": "Sim. A edição do catálogo e do design é ilimitada. Você pode atualizar preços, estoque, fotos e textos quando quiser pelo editor da sua loja."
+        }
+      ],
+      "answer": "Criar uma loja online com IA é descrever seu negócio e receber uma base editável com catálogo, carrinho e textos iniciais: a IA economiza a configuração, e você coloca os preços reais, as fotos e as regras de entrega antes de publicar.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-create-first-store",
+          "label": "Central de ajuda do MiniTiendAI: criar sua primeira loja"
+        },
+        {
+          "href": "/pt/o-que-e-minitiendai/",
+          "label": "O que é o MiniTiendAI e como funciona"
+        }
+      ]
+    }
+  }
+}

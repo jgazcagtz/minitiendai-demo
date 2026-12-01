@@ -1,0 +1,344 @@
+/* Dashboard — Deploy section, store URL, QR modal */
+
+/* =========================================
+   Deploy Section Styles (Issue 1)
+   ========================================= */
+.deploy-info {
+  margin-top: var(--space-6);
+  max-width: 600px;
+}
+
+.deploy-info .info-card {
+  padding: var(--space-8);
+  text-align: center;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-md);
+  transition: var(--transition-base);
+}
+
+@media (hover: hover) {
+  .deploy-info .info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+  }
+}
+
+.store-url-container {
+  margin: var(--space-6) 0;
+  text-align: left;
+}
+
+.store-url-container label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+  color: var(--text-primary);
+}
+
+.url-display {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.url-display input {
+  flex: 1;
+  background: var(--bg-body);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-family: 'Courier New', monospace;
+  font-size: var(--text-sm);
+}
+
+.url-display .btn {
+  padding: var(--space-3) var(--space-5);
+  white-space: nowrap;
+}
+
+#deploy-btn {
+  width: 100%;
+  padding: var(--space-4);
+  font-size: var(--text-lg);
+  margin-top: var(--space-4);
+}
+
+#deploy-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+  transform: none;
+  box-shadow: none;
+}
+
+.publish-readiness {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  text-align: left;
+  border: 1px solid color-mix(in srgb, #f59e0b 45%, var(--border-color));
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, #f59e0b 8%, var(--bg-surface));
+}
+
+.publish-readiness.is-ready {
+  border-color: color-mix(in srgb, #10b981 45%, var(--border-color));
+  background: color-mix(in srgb, #10b981 8%, var(--bg-surface));
+}
+
+.publish-readiness h4 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: var(--text-base);
+}
+
+.publish-readiness-summary {
+  margin: var(--space-2) 0 var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.publish-readiness-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.publish-readiness-list li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-3);
+}
+
+.publish-readiness-marker {
+  display: inline-grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--warning-color, #f59e0b) 16%, var(--bg-surface));
+  color: var(--warning-dark, #b45309);
+  font-weight: 800;
+}
+
+[data-theme="dark"] .publish-readiness-marker {
+  color: var(--warning-color, #f59e0b);
+}
+
+.publish-readiness-list .is-complete .publish-readiness-marker {
+  background: color-mix(in srgb, var(--success-color, #10b981) 16%, var(--bg-surface));
+  color: var(--success-dark, #047857);
+}
+
+[data-theme="dark"] .publish-readiness-list .is-complete .publish-readiness-marker {
+  color: var(--success-light, #34d399);
+}
+
+.publish-readiness-list strong,
+.publish-readiness-list small {
+  display: block;
+}
+
+.publish-readiness-list strong {
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.publish-readiness-list small {
+  margin-top: 2px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* =========================================
+   Settings Form (P0 — base styles were missing)
+   ========================================= */
+.settings-form {
+  background: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  max-width: 800px;
+}
+
+.settings-form .form-group {
+  margin-bottom: var(--space-6);
+}
+
+.settings-form h3 {
+  color: var(--text-primary);
+  font-size: var(--text-lg);
+  margin: var(--space-8) 0 var(--space-4);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border-color);
+}
+
+.settings-form h3:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: var(--space-2);
+}
+
+.settings-form .btn-primary {
+  margin-top: var(--space-4);
+}
+
+/* =========================================
+   QR Code Modal Styles
+   ========================================= */
+
+/* QR Code Button */
+.qr-code-btn {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  color: white;
+  border: none;
+}
+
+@media (hover: hover) {
+  .qr-code-btn:hover {
+    background: linear-gradient(135deg, #334155 0%, var(--text-light) 100%);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+  }
+}
+
+.qr-code-btn i {
+  font-size: var(--text-lg);
+}
+
+/* QR Modal Content */
+.qr-modal-content {
+  max-width: 480px;
+  text-align: center;
+}
+
+.qr-modal-body {
+  padding: var(--space-8);
+}
+
+.qr-preview-container {
+  background: linear-gradient(135deg, var(--bg-body) 0%, var(--bg-muted) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  margin-bottom: var(--space-6);
+  border: 1px solid color-mix(in oklch, var(--border-color) 80%, transparent);
+}
+
+.qr-code-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin-bottom: var(--space-6);
+  box-shadow: var(--shadow-md);
+}
+
+.qr-code-display canvas {
+  animation: qrFadeIn 0.5s ease-out;
+}
+
+@keyframes qrFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.qr-store-info {
+  text-align: center;
+}
+
+.qr-store-info h3 {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.qr-url {
+  color: var(--text-tertiary);
+  font-size: var(--text-xs);
+  word-break: break-all;
+  background: var(--bg-surface);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  margin: 0;
+  border: 1px solid var(--border-color);
+}
+
+.qr-instructions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-6);
+  background: linear-gradient(135deg, color-mix(in oklch, var(--success-color) 8%, white) 0%, color-mix(in oklch, var(--success-color) 15%, white) 100%);
+  border-radius: var(--radius);
+  border: 1px solid color-mix(in oklch, var(--success-color) 20%, transparent);
+}
+
+.qr-instructions i {
+  color: var(--success-color);
+  font-size: var(--text-xl);
+}
+
+.qr-instructions span {
+  color: var(--success-dark, #166534);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+/* QR Modal Footer */
+.qr-modal-footer {
+  display: flex;
+  gap: var(--space-3);
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: var(--space-6) var(--space-8);
+  background: var(--bg-body);
+  border-top: 1px solid var(--border-color);
+}
+
+.qr-modal-footer .btn {
+  flex: 1;
+  min-width: 120px;
+  max-width: 160px;
+}
+
+/* =========================================
+   Reduced Motion Preferences
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  .qr-code-display canvas {
+    animation: none;
+  }
+}
+
+/* AI-facts confirmation actions inside the readiness checklist. The actions
+   block spans the full row under the check copy with 44px touch targets. */
+.publish-readiness-list li {
+  grid-template-rows: auto auto;
+}
+
+.publish-readiness-review-actions {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2, 8px);
+  margin-top: var(--space-2, 8px);
+}
+
+.publish-readiness-review-actions .btn {
+  min-height: 44px;
+}

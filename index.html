@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es-MX" id="html-lang">
+
+<head>
+  <script src="/js/theme-prepaint.js"></script>
+  <meta name="facebook-domain-verification" content="jxyy0jit57y3y7qlc30vvmmbeoiifx">
+  <script src="/js/locale-prepaint.js"></script>
+  <!-- Analytics is loaded only after explicit cookie consent. It only wires
+       the consent defaults, the dataLayer and the lazy gtag.js injection, so
+       it runs deferred: document order keeps it ahead of growth.js. -->
+  <script defer src="/js/gtag-init.js"></script>
+  <script defer src="/js/growth.js"></script>
+  <script type="module" src="/js/affiliate-config.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="MiniTiendAI">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#c81e1e">
+  <meta name="msapplication-TileColor" content="#c81e1e">
+  <!-- landing-seo:start -->
+  <!-- The single source of truth for landing SEO is api/lib/seo-content.js.
+       scripts/build.mjs renders title, meta, hreflang, OG tags and JSON-LD
+       between these markers for every locale. Do not add a second static
+       copy here; it silently diverges from production. -->
+  <!-- landing-seo:end -->
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI2ZmMzEzMSIvPgo8c3ZnIHg9IjgiIHk9IjgiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+">
+  <link rel="apple-touch-icon"
+    href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiByeD0iMjAiIGZpbGw9IiNmZjMxMzEiLz4KPHN2ZyB4PSI0NSIgeT0iNDUiIHdpZHRoPSI5MCIgaGVpZ2h0PSI5MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFY2QzE1LjEgNiAxNiA2LjkgMTYgOFYxMEMxNy4xIDEwIDE4IDEwLjkgMTggMTJWMTRDMTkuMSAxNCAyMCAxNC45IDIwIDE2VjE4QzIxLjEgMTggMjIgMTguOSAyMiAyMEgyQzIuOSAyMCAyIDE5LjEgMiAxOFYxNkMzIDE2IDQgMTUuMSA0IDE0VjEyQzUgMTIgNiAxMS4xIDYgMTBWOEM3IDggOCA3LjEgOCA2VjRDOSA0IDEwIDMuMSAxMCAySDEyWiIvPgo8L3N2Zz4KPC9zdmc+">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=optional"
+    crossorigin onload="this.onload=null;this.rel='stylesheet'">
+  <!-- Preload the Outfit subsets themselves: the css2 file only names them,
+       so without this the font starts two network hops late and misses the
+       display=optional block window — the fallback renders first and the
+       metrics change becomes a layout shift on the hero title. -->
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJuktqQ4E.woff2">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=optional"
+    rel="stylesheet" crossorigin="anonymous"></noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    crossorigin="anonymous" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    crossorigin="anonymous"></noscript>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/themes.css">
+  <link rel="stylesheet" href="/css/dark-mode.css">
+  <link rel="stylesheet" href="/css/components/buttons.css">
+  <link rel="stylesheet" href="/css/components/forms.css">
+  <link rel="stylesheet" href="/css/components/modals.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/landing/theme.css">
+  <link rel="stylesheet" href="/css/analytics-consent.css">
+  <link rel="stylesheet" href="/css/landing/creation-first.css">
+  <link rel="stylesheet" href="/css/landing/scrollfx.css">
+  <link rel="stylesheet" href="/css/forced-colors.css">
+  <script src="/js/debug.js"></script>
+  <script src="/js/error-handler.js"></script>
+  <script src="/js/darkmode.js"></script>
+  <script src="/js/sw-register.js" defer></script>
+</head>
+
+<body class="landing-page">
+  <a href="#main-content" class="skip-link" data-i18n="skip-link">Saltar al contenido principal</a>
+
+  <div class="landing-shell">
+    <header class="header">
+      <div class="header-main">
+        <a href="/" class="logo landing-logo" aria-label="MiniTiendAI, inicio"
+          data-i18n-href="landing-home-href" data-i18n-aria-label="logo-label">Mini<span
+            class="logo-red">Tiend</span>AI<span class="logo-tm">™</span></a>
+
+        <button class="landing-nav-toggle" id="landing-nav-toggle" type="button" aria-expanded="false"
+          aria-controls="landing-navigation" aria-label="Abrir navegación" data-i18n-aria-label="nav-toggle-label">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+
+        <nav class="landing-nav" id="landing-navigation" aria-label="Navegación principal"
+          data-i18n-aria-label="nav-label">
+          <div class="landing-nav-links">
+            <a href="#demo" data-landing-cta data-cta-name="nav_demos" data-placement="nav" data-i18n="nav-demo">Demo</a>
+            <a href="#how-it-works" data-landing-cta data-cta-name="nav_how_it_works" data-placement="nav" data-i18n="nav-how">Cómo funciona</a>
+            <a href="#free" data-landing-cta data-cta-name="nav_free" data-placement="nav" data-i18n="nav-free">Gratis</a>
+            <a href="#faq" data-landing-cta data-cta-name="nav_faq" data-placement="nav" data-i18n="nav-faq">Preguntas</a>
+          </div>
+          <div class="landing-nav-aside">
+            <div class="language-switcher" aria-label="Idioma" data-i18n-aria-label="language-label">
+              <a class="lang-btn active" href="/" data-lang="es" aria-current="page"
+                title="Ver MiniTiendAI en español" aria-label="Español, idioma actual"
+                data-i18n-title="language-es-title" data-i18n-aria-label="language-es-label">ES</a>
+              <a class="lang-btn" href="/en/" data-lang="en" title="View MiniTiendAI in English"
+                aria-label="English" data-i18n-title="language-en-title"
+                data-i18n-aria-label="language-en-label">EN</a>
+              <a class="lang-btn" href="/pt/" data-lang="pt" title="Ver MiniTiendAI em português"
+                aria-label="Português (Brasil)" data-i18n-title="language-pt-title"
+                data-i18n-aria-label="language-pt-label">PT</a>
+            </div>
+            <button class="btn btn-outline header-login" id="login-btn" type="button" data-landing-cta
+              data-cta-name="login" data-placement="header"
+              aria-label="Ya tengo cuenta" data-i18n-aria-label="header-login">
+              <i class="fas fa-sign-in-alt" aria-hidden="true"></i>
+              <span data-i18n="header-login">Ya tengo cuenta</span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="header-top-right">
+          <button class="dark-mode-toggle" type="button" title="Cambiar tema"
+            aria-label="Cambiar entre modo claro y oscuro" data-i18n-title="dark-mode-title"
+            data-i18n-aria-label="dark-mode-label">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content" id="main-content" tabindex="-1">
+      <section class="hero" data-landing-section="hero" aria-labelledby="landing-title">
+        <div class="hero-content">
+          <p class="hero-badge"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+            <span data-i18n="hero-badge">Una base editable creada a partir de tu negocio</span>
+          </p>
+          <h1 class="hero-title" id="landing-title" data-i18n="hero-title">Crea tu tienda online o menú digital con IA</h1>
+          <p class="hero-description" data-i18n="hero-description">Describe tu negocio y recibe una base editable con
+            productos, categorías y carrito. Personalízala, publica tu enlace y recibe pedidos por WhatsApp.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large ai-assistant-btn" id="ai-create-store-btn" type="button"
+              data-landing-cta data-cta-name="create_with_ai" data-placement="hero" data-outcome="unified"
+              data-post-auth-intent="open-ai-assistant" data-method="ai">
+              <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+              <span data-i18n="hero-ai-button">Crear gratis con IA</span>
+            </button>
+            <a class="btn btn-outline btn-large" id="hero-demo-link" href="#demo" data-landing-cta
+              data-cta-name="view_demo" data-placement="hero" data-outcome="unified">
+              <i class="fas fa-arrow-down" aria-hidden="true"></i>
+              <span data-i18n="hero-demo-button">Explorar las demos</span>
+            </a>
+          </div>
+          <p class="hero-reassurance"><i class="fas fa-check-circle" aria-hidden="true"></i>
+            <span data-i18n="hero-reassurance">Gratis para empezar • Sin tarjeta • WhatsApp gratis • Pagos integrados: 1%</span>
+          </p>
+          <p class="hero-proof-link"><i class="fas fa-store" aria-hidden="true"></i>
+            <a href="/tiendas" data-landing-cta data-cta-name="see_real_stores" data-placement="hero"
+              data-i18n="hero-proof-link">Mira tiendas reales ya publicadas con MiniTiendAI</a>
+          </p>
+          <p class="hero-login-hint"><span data-i18n="hero-login-hint">¿Ya tienes cuenta?</span>
+            <button type="button" class="button-link" id="hero-login-link"
+              data-auth-action="login" data-landing-cta data-cta-name="login" data-placement="hero"
+              data-i18n="hero-login-link">Iniciar sesión</button>
+          </p>
+          <div class="landing-runtime-status" id="landing-runtime-status" role="status" aria-live="polite" hidden>
+            <span data-runtime-message data-i18n="runtime-error">No pudimos cargar el creador. Inténtalo de nuevo.</span>
+            <button type="button" class="button-link" data-runtime-retry data-i18n="runtime-retry">Reintentar</button>
+            <button type="button" class="button-link" data-runtime-reload hidden>Recargar página</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <picture>
+            <source type="image/webp"
+              srcset="/assets/images/landing/boutique-cart-640.webp 640w, /assets/images/landing/boutique-cart-960.webp 960w"
+              sizes="(max-width: 760px) 92vw, 48vw">
+            <img src="/assets/images/landing/boutique-cart-960.jpg"
+              srcset="/assets/images/landing/boutique-cart-640.jpg 640w, /assets/images/landing/boutique-cart-960.jpg 960w"
+              sizes="(max-width: 760px) 92vw, 48vw" width="960" height="640"
+              alt="Carrito real de una tienda creada con MiniTiendAI, con el resumen del pedido listo para enviar"
+              data-i18n-alt="hero-screenshot-alt" fetchpriority="high" decoding="async">
+          </picture>
+          <p class="hero-visual-caption"><span class="proof-dot" aria-hidden="true"></span>
+            <span data-i18n="hero-visual-caption">Demo real: catálogo, carrito y pedido por WhatsApp</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="landing-section demo-proof" id="demo" data-landing-section="demos"
+        data-locale-section="demos" aria-labelledby="demo-title">
+        <div class="section-header">
+          <span class="section-kicker">Producto real, no una promesa</span>
+          <h2 id="demo-title">Prueba los dos formatos antes de empezar</h2>
+          <p>Navega por productos, añade artículos al carrito y revisa cómo llega el pedido a WhatsApp.</p>
+        </div>
+        <div class="proof-tabs" role="tablist" aria-label="Elige una demostración">
+          <button type="button" role="tab" id="proof-tab-boutique" aria-selected="true"
+            aria-controls="proof-panel-boutique" data-proof-tab="boutique">Tienda online</button>
+          <button type="button" role="tab" id="proof-tab-restaurant" aria-selected="false" tabindex="-1"
+            aria-controls="proof-panel-restaurant" data-proof-tab="restaurant">Menú digital</button>
+        </div>
+        <article class="proof-panel" id="proof-panel-boutique" role="tabpanel"
+          aria-labelledby="proof-tab-boutique" data-proof-panel="boutique">
+          <picture>
+            <source type="image/webp"
+              srcset="/assets/images/landing/boutique-demo-640.webp 640w, /assets/images/landing/boutique-demo-960.webp 960w"
+              sizes="(max-width: 760px) 92vw, 58vw">
+            <img src="/assets/images/landing/boutique-demo-960.jpg"
+              srcset="/assets/images/landing/boutique-demo-640.jpg 640w, /assets/images/landing/boutique-demo-960.jpg 960w"
+              sizes="(max-width: 760px) 92vw, 58vw" width="960" height="640"
+              alt="Catálogo de la tienda de demostración Moda Elegante" loading="lazy" decoding="async">
+          </picture>
+          <div class="proof-panel-copy">
+            <p class="proof-type">Tienda online</p>
+            <h3>Moda Elegante</h3>
+            <p>Un catálogo de ropa con categorías, fichas de producto, carrito y resumen de pedido.</p>
+            <a class="btn btn-outline" href="/store.html?demo=boutique&amp;lang=es"
+              data-landing-demo data-demo-id="boutique" data-placement="proof">
+              <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Abrir tienda en vivo
+            </a>
+          </div>
+        </article>
+        <article class="proof-panel" id="proof-panel-restaurant" role="tabpanel"
+          aria-labelledby="proof-tab-restaurant" data-proof-panel="restaurant">
+          <picture>
+            <source type="image/webp"
+              srcset="/assets/images/landing/restaurant-demo-640.webp 640w, /assets/images/landing/restaurant-demo-960.webp 960w"
+              sizes="(max-width: 760px) 92vw, 58vw">
+            <img src="/assets/images/landing/restaurant-demo-960.jpg"
+              srcset="/assets/images/landing/restaurant-demo-640.jpg 640w, /assets/images/landing/restaurant-demo-960.jpg 960w"
+              sizes="(max-width: 760px) 92vw, 58vw" width="960" height="640"
+              alt="Menú digital del restaurante de demostración El Sabor" loading="lazy" decoding="async">
+          </picture>
+          <div class="proof-panel-copy">
+            <p class="proof-type">Menú digital</p>
+            <h3>Restaurante El Sabor</h3>
+            <p>Un menú organizado por categorías con platillos, carrito y solicitud de pedido por WhatsApp.</p>
+            <a class="btn btn-outline" href="/store.html?demo=restaurant&amp;lang=es"
+              data-landing-demo data-demo-id="restaurant" data-placement="proof">
+              <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Abrir menú en vivo
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Public template gallery: static catalog data only, no auth, no store data.
+           Cards and preview frames are built lazily by js/landing-template-gallery.js. -->
+      <section class="landing-section template-gallery" id="templates" data-landing-section="templates"
+        data-locale-section="templateGallery" aria-labelledby="template-gallery-title">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="template-gallery-kicker">Plantillas listas para vender</span>
+          <h2 id="template-gallery-title" data-i18n="template-gallery-title">Elige una plantilla y hazla tuya</h2>
+          <p data-i18n="template-gallery-description">Catálogos de ejemplo con diseño, categorías y productos incluidos. Elige el tuyo y personaliza cada detalle.</p>
+        </div>
+        <div class="template-gallery-grid" id="template-gallery-grid" aria-busy="true"></div>
+      </section>
+
+      <section class="landing-section creation-steps-section" id="how-it-works" data-landing-section="steps"
+        aria-labelledby="creation-steps-title">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="steps-kicker">Crea, personaliza y comparte</span>
+          <h2 id="creation-steps-title" data-i18n="steps-title">Tres pasos para publicar tu negocio</h2>
+          <p data-i18n="steps-description">MiniTiendAI convierte la información de tu negocio en una tienda editable
+            con catálogo, carrito y pedidos por WhatsApp.</p>
+        </div>
+        <div class="creation-steps-grid">
+          <article class="creation-step-card"><span aria-hidden="true">1</span>
+            <h3 data-i18n="steps-describe-title">Describe lo que vendes</h3>
+            <p data-i18n="steps-describe-copy">Cuenta qué productos ofreces, el estilo de tu marca y a quién quieres llegar.</p>
+          </article>
+          <article class="creation-step-card"><span aria-hidden="true">2</span>
+            <h3 data-i18n="steps-customize-title">Personaliza el catálogo</h3>
+            <p data-i18n="steps-customize-copy">Edita productos, categorías, precios, imágenes, colores y composición visual.</p>
+          </article>
+          <article class="creation-step-card"><span aria-hidden="true">3</span>
+            <h3 data-i18n="steps-publish-title">Publica y comparte</h3>
+            <p data-i18n="steps-publish-copy">Activa tu enlace y compártelo para empezar a recibir pedidos por WhatsApp.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="landing-section features" data-landing-section="benefits" data-locale-section="benefits"
+        aria-labelledby="capabilities-title">
+        <div class="section-header">
+          <span class="section-kicker">Lo esencial para vender directo</span>
+          <h2 id="capabilities-title">Cuatro herramientas, un flujo sencillo</h2>
+          <p>Crea el catálogo, adáptalo a tu marca y recibe cada pedido sin intermediarios.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card"><div class="feature-icon"><i class="fas fa-wand-magic-sparkles"></i></div><h3>Base creada con IA</h3><p>Recibe productos, categorías y contenido inicial para revisar y editar.</p></article>
+          <article class="feature-card"><div class="feature-icon"><i class="fas fa-box-open"></i></div><h3>Catálogo editable</h3><p>Cambia productos, precios, imágenes, categorías, colores y diseño cuando lo necesites.</p></article>
+          <article class="feature-card"><div class="feature-icon"><i class="fas fa-cart-shopping"></i></div><h3>Carrito claro</h3><p>El cliente combina productos y revisa cantidades antes de enviar su solicitud.</p></article>
+          <article class="feature-card"><div class="feature-icon feature-icon--whatsapp"><i class="fab fa-whatsapp"></i></div><h3>Pedidos por WhatsApp</h3><p>El resumen se prepara para enviarlo directamente al número de tu negocio.</p></article>
+        </div>
+      </section>
+
+      <section class="landing-section free-offer" id="free" data-landing-section="offer"
+        data-locale-section="offer" aria-labelledby="free-title">
+        <div class="free-offer-copy">
+          <h2 id="free-title">Sin mensualidad de plataforma</h2>
+          <p>Publica gratis. El plan Premium opcional añade funciones por $999 MXN/año.</p>
+        </div>
+        <div class="landing-payment-options">
+          <article class="landing-payment-option"><h3>WhatsApp y enlaces manuales</h3><strong>0% de MiniTiendAI</strong><p>Verifica el abono en tu cuenta. Pueden aplicar tarifas del proveedor.</p></article>
+          <article class="landing-payment-option landing-payment-option--integrated"><h3>Pagos integrados opcionales</h3><strong>1% por pago confirmado</strong><p>Cobra en tu cuenta. Tarifas del proveedor adicionales.</p><ul class="landing-payment-providers" aria-label="Pagos integrados opcionales"><li>Stripe</li><li>Mercado Pago</li><li>PayPal</li></ul></article>
+          <article class="landing-payment-option landing-payment-option--premium"><h3>Premium opcional</h3><strong>$999 MXN/año</strong><p>Todo lo gratuito, y además: tu tienda sin branding en el pie, 5× más cuotas de IA, dominio propio, traducción es/en/pt, resumen semanal y agente de ventas en Telegram y WhatsApp.</p><p class="landing-payment-premium-equivalents">Equivalente aproximado solo informativo: ≈ US$55 · ≈ €51 · ≈ R$290. El cobro se realiza en MXN.</p></article>
+          <p class="landing-payment-availability">Piloto: México, MXN y cuentas verificadas. Pagos sujetos a habilitación y aprobación.<span>Disponibilidad: Configuración → Administrar pagos.</span></p>
+        </div>
+      </section>
+
+      <section class="landing-section landing-faq" id="faq" data-landing-section="faq"
+        data-locale-section="faq" aria-labelledby="faq-title">
+        <div class="section-header">
+          <span class="section-kicker">Preguntas frecuentes</span>
+          <h2 id="faq-title">Lo que necesitas saber antes de empezar</h2>
+          <p>Respuestas claras sobre creación, personalización y pedidos.</p>
+        </div>
+        <div class="landing-faq-list">
+          <details class="landing-faq-item"><summary>¿MiniTiendAI es gratis?</summary><p>Sí. Crear y publicar tu tienda o menú es gratis y no hay mensualidad de plataforma. WhatsApp y los enlaces manuales no generan comisión de MiniTiendAI. Los pagos integrados opcionales tienen una comisión del 1% más las tarifas del proveedor. Puedes tener hasta 2 negocios activos. Existe un plan Premium opcional de $999 MXN/año por negocio que añade funciones como dominio propio, más cuotas de IA y un agente de ventas en Telegram y WhatsApp.</p></details>
+          <details class="landing-faq-item"><summary>¿Cómo crea la IA mi tienda?</summary><p>Describe tus productos, el estilo de tu marca y tu cliente ideal. StoreCraft AI prepara una base editable con catálogo, categorías y contenido para que la revises antes de publicar.</p></details>
+          <details class="landing-faq-item"><summary>¿Cómo recibo los pedidos?</summary><p>El cliente agrega productos al carrito y envía el resumen por WhatsApp. Tú confirmas disponibilidad, entrega y forma de pago directamente con el cliente.</p></details>
+          <details class="landing-faq-item"><summary>¿Puedo crear un menú digital para mi restaurante?</summary><p>Sí. Puedes organizar platillos por categorías, añadir fotos y precios, y recibir solicitudes de pedido por WhatsApp.</p></details>
+          <details class="landing-faq-item"><summary>¿Qué puedo personalizar?</summary><p>Puedes cambiar el nombre, logotipo, colores, tema, composición, productos, categorías, precios, descripciones y textos SEO de tu tienda.</p></details>
+          <details class="landing-faq-item"><summary>¿Qué pasa con mis datos y los de mis clientes?</summary><p>Los datos de tu tienda y pedidos se usan para operar el servicio. La política de privacidad detalla qué datos se recogen y qué proveedores los procesan, como Firebase y Google Analytics. La analítica queda activada por defecto fuera de las regiones que exigen consentimiento previo (EEE, Reino Unido, Suiza y Brasil) y siempre puedes desactivarla desde Preferencias de analítica; en esas regiones se envían a Google señales limitadas de visitas sin cookies hasta que aceptes.</p></details>
+          <details class="landing-faq-item"><summary>¿Hay contrato o permanencia? ¿Puedo cancelar?</summary><p>La plataforma no cobra mensualidad y Premium es un pago anual único por negocio, sin renovación automática: si no lo renuevas, tu tienda vuelve al plan gratuito sin perder su contenido. Puedes archivar tu tienda para retirarla del público, o eliminarla permanentemente desde el panel.</p></details>
+          <details class="landing-faq-item"><summary>¿Cómo obtengo ayuda si me atasco?</summary><p>Cuentas con guías paso a paso en el Centro de ayuda y un canal de WhatsApp para contactar al equipo cuando necesites orientación sobre tu tienda o menú.</p></details>
+          <details class="landing-faq-item"><summary>¿Puedo usar mi propio dominio?</summary><p>Sí. Con el plan Premium opcional ($999 MXN/año) puedes conectar un dominio propio desde el panel. Sin Premium, tu tienda se publica en tu enlace de MiniTiendAI y no cambia cómo recibes pedidos.</p></details>
+        </div>
+      </section>
+
+      <section class="landing-section cta-section" data-landing-section="final-cta"
+        data-locale-section="finalCta" aria-labelledby="final-cta-title">
+        <div class="cta-content">
+          <p class="section-kicker">Tu idea ya puede tener un enlace</p>
+          <h2 id="final-cta-title">Crea una base y hazla tuya</h2>
+          <p>Empieza gratis, edita cada detalle y comparte tu tienda o menú cuando esté listo.</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary btn-large" id="cta-create-store" type="button" data-landing-cta
+              data-cta-name="create_with_ai" data-placement="final" data-outcome="unified"
+              data-post-auth-intent="open-ai-assistant" data-method="ai"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+              Crear gratis con IA</button>
+            <a class="btn btn-outline btn-large" id="cta-demo" href="#demo" data-landing-cta
+              data-cta-name="view_demo" data-placement="final" data-outcome="unified"><i
+                class="fas fa-arrow-down" aria-hidden="true"></i> Explorar las demos</a>
+          </div>
+          <p class="cta-guarantee"><i class="fas fa-check-circle" aria-hidden="true"></i> Sin tarjeta • WhatsApp gratis • Pagos integrados opcionales: 1%</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" data-locale-section="footer">
+      <div class="footer-content">
+        <div class="footer-brand"><a href="/" class="logo" aria-label="MiniTiendAI, inicio">Mini<span class="logo-red">Tiend</span>AI<span class="logo-tm">™</span></a><p>Crea una tienda online o menú digital y recibe pedidos por WhatsApp.</p></div>
+        <nav aria-label="Enlaces del pie de página"><a href="#demo" data-landing-cta data-cta-name="nav_demos" data-placement="footer">Demo</a><a href="#how-it-works" data-landing-cta data-cta-name="nav_how_it_works" data-placement="footer">Cómo funciona</a><a href="/blog/" data-landing-cta data-cta-name="blog" data-placement="footer">Blog</a><a href="/kb.html" data-landing-cta data-cta-name="help" data-placement="footer">Ayuda</a><a href="/tiendas" data-landing-cta data-cta-name="open_directory" data-placement="footer">Tiendas</a><a href="/que-es-minitiendai/" data-landing-cta data-cta-name="brand_page" data-placement="footer">Qué es MiniTiendAI</a></nav>
+        <nav aria-label="Enlaces legales"><a href="/terms.html" data-landing-cta data-cta-name="terms" data-placement="footer">Términos y condiciones</a><a href="/privacy.html" data-landing-cta data-cta-name="privacy" data-placement="footer">Política de privacidad</a><button type="button" class="button-link footer-consent-link" data-analytics-consent-open>Preferencias de analítica</button></nav>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 MiniTiendAI. Todos los derechos reservados.</p><p>Hecho en México</p></div>
+    </footer>
+
+    <aside class="shared-analytics-consent landing-consent" id="landing-consent" aria-labelledby="landing-consent-title" hidden>
+      <div class="landing-consent-copy">
+        <h2 id="landing-consent-title" tabindex="-1" data-i18n="consent-title">Analítica opcional</h2>
+        <button type="button" class="landing-consent-toggle" data-consent-disclosure
+          aria-expanded="false" data-i18n="consent-details">Detalles</button>
+        <div class="landing-consent-disclosure" data-consent-disclosure-panel>
+          <p><span data-i18n="consent-copy">Las cookies de analítica y los eventos adicionales de uso requieren tu consentimiento. Google puede recibir señales limitadas de visitas sin cookies aunque elijas solo necesarias.</span>
+            <a href="/privacy.html" data-i18n="consent-privacy">Consulta la política de privacidad</a>.</p>
+        </div>
+      </div>
+      <div class="landing-consent-actions">
+        <button type="button" class="btn btn-outline" data-analytics-consent="reject" data-i18n="consent-reject">Solo necesarias</button>
+        <button type="button" class="btn btn-primary" data-analytics-consent="accept" data-i18n="consent-accept">Aceptar analítica</button>
+      </div>
+    </aside>
+  </div>
+
+  <aside class="landing-help" id="landing-help" hidden>
+    <div class="landing-help-panel" id="landing-help-panel" role="dialog" aria-labelledby="landing-help-title" hidden>
+      <button type="button" class="landing-help-close" data-help-close aria-label="Cerrar ayuda"
+        data-i18n-aria-label="help-close-label">&times;</button>
+      <h2 id="landing-help-title" data-i18n="help-heading">¿Necesitas ayuda?</h2>
+      <p data-i18n="help-copy">Cuéntanos qué quieres crear y te orientamos por WhatsApp.</p>
+      <a class="btn btn-whatsapp" href="https://wa.me/14242345402?text=Hola%2C%20necesito%20ayuda%20con%20MiniTiendAI"
+        data-widget-channel="landing_help" data-widget-kind="whatsapp"
+        data-i18n-href="help-whatsapp-href" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i><span data-i18n="help-whatsapp">Abrir WhatsApp</span>
+      </a>
+      <button type="button" class="button-link landing-help-dismiss" data-help-dismiss
+        data-i18n="help-dismiss">No mostrar de nuevo</button>
+    </div>
+    <button class="landing-help-toggle" type="button" aria-expanded="false" aria-controls="landing-help-panel"
+      aria-label="Abrir ayuda" data-i18n-aria-label="help-label">
+      <i class="fas fa-comment" aria-hidden="true"></i>
+    </button>
+  </aside>
+
+  <!-- The editable creator opens before authentication; generation requires an account. -->
+  <div id="ai-assistant-modal" class="modal ai-modal hidden" role="dialog" aria-modal="true"
+    aria-labelledby="storecraft-modal-title" aria-hidden="true" inert>
+    <div class="modal-content ai-modal-content">
+      <div class="ai-modal-header">
+        <div class="ai-modal-title"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i><h2 id="storecraft-modal-title">StoreCraft AI</h2></div>
+        <button class="ai-close-modal" type="button" aria-label="Cerrar asistente de IA"
+          data-i18n-aria-label="ai-close-label"><i class="fas fa-times" aria-hidden="true"></i></button>
+      </div>
+      <div class="ai-modal-section" data-section="input">
+        <div class="ai-input-container">
+          <div class="ai-language-selector">
+            <label for="ai-language-toggle"><i class="fas fa-language" aria-hidden="true"></i>
+              <span data-i18n="ai-language-label">Idioma</span></label>
+            <select id="ai-language-toggle" class="ai-language-toggle">
+              <option value="es">Español</option><option value="en">English</option><option value="pt">Português (Brasil)</option>
+            </select>
+          </div>
+          <div class="ai-prompt-container">
+            <label for="ai-prompt-input"><i class="fas fa-edit" aria-hidden="true"></i>
+              <span data-i18n="ai-subtitle">Describe tu tienda o menú y la IA creará una base editable</span></label>
+            <textarea id="ai-prompt-input" class="ai-prompt-input" rows="6"
+              placeholder="Ej.: Una boutique de ropa casual para mujeres jóvenes en Guadalajara, con colores cálidos y precios accesibles."
+              data-i18n-placeholder="ai-prompt-placeholder" maxlength="500"></textarea>
+            <div class="ai-char-counter" id="ai-char-counter">0 / 500</div>
+            <p class="ai-prompt-hint"><i class="fas fa-lightbulb" aria-hidden="true"></i>
+              <span data-i18n="ai-hint">Incluye productos, estilo, ciudad y cliente ideal para obtener un mejor resultado</span></p>
+            <div class="form-group">
+              <label for="ai-whatsapp-input"><i class="fab fa-whatsapp" aria-hidden="true"></i>
+                <span data-i18n="ai-whatsapp-label">Número de WhatsApp (opcional)</span></label>
+              <input type="tel" id="ai-whatsapp-input" class="ai-prompt-input" placeholder="+52 55 1234 5678" data-i18n-placeholder="ai-whatsapp-placeholder">
+              <small><span data-i18n="ai-whatsapp-hint">Tus clientes podrán enviarte el resumen de su pedido por WhatsApp</span></small>
+            </div>
+            <div class="ai-example-prompts" id="ai-example-prompts">
+              <button type="button" class="ai-example-prompt" data-prompt="Una boutique de ropa casual para mujeres jóvenes, con estilo moderno y precios accesibles" data-i18n-data-prompt="ai-example-fashion-prompt"><i class="fas fa-shirt" aria-hidden="true"></i><span data-i18n="ai-example-fashion">Moda femenina</span></button>
+              <button type="button" class="ai-example-prompt" data-prompt="Un restaurante mexicano con menú completo, desde tacos hasta platillos especiales" data-i18n-data-prompt="ai-example-restaurant-prompt"><i class="fas fa-utensils" aria-hidden="true"></i><span data-i18n="ai-example-restaurant">Restaurante</span></button>
+              <button type="button" class="ai-example-prompt" data-prompt="Una tienda de abarrotes con despensa básica: arroz, frijol, aceites, enlatados y productos de limpieza" data-i18n-data-prompt="ai-example-grocery-prompt"><i class="fas fa-basket-shopping" aria-hidden="true"></i><span data-i18n="ai-example-grocery">Abarrotes</span></button>
+              <button type="button" class="ai-example-prompt" data-prompt="Una tienda de productos de belleza: cremas, shampoo, maquillaje y perfumes" data-i18n-data-prompt="ai-example-beauty-prompt"><i class="fas fa-spa" aria-hidden="true"></i><span data-i18n="ai-example-beauty">Belleza</span></button>
+            </div>
+          </div>
+          <div id="ai-creation-status" class="landing-runtime-status" role="status" aria-live="polite" aria-atomic="true" hidden>
+            <span data-runtime-message></span>
+            <button class="btn btn-outline" type="button" data-runtime-retry data-i18n="runtime-retry" hidden>Reintentar</button>
+            <button class="btn btn-outline" type="button" data-runtime-reload hidden>Recargar página</button>
+          </div>
+          <div class="ai-actions"><button id="ai-generate-btn" class="btn btn-primary btn-large" type="button"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i><span data-i18n="ai-generate-btn">Generar tienda</span></button></div>
+        </div>
+      </div>
+      <div class="ai-modal-section hidden" data-section="generating">
+        <div class="ai-generating-container"><div class="ai-generating-animation"><i class="fas fa-wand-magic-sparkles fa-spin"></i></div>
+          <h3 data-i18n="ai-generating-title">Generando tu tienda...</h3>
+          <p class="ai-generating-message" data-i18n="ai-generating-text">StoreCraft AI está creando una base editable a partir de tu descripción</p>
+          <div class="ai-generating-steps"><div class="ai-step active"><i class="fas fa-store"></i><span data-i18n="ai-step-1">Creando la estructura</span></div><div class="ai-step"><i class="fas fa-tags"></i><span data-i18n="ai-step-2">Organizando categorías</span></div><div class="ai-step"><i class="fas fa-box"></i><span data-i18n="ai-step-3">Preparando productos</span></div></div>
+        </div>
+      </div>
+      <div class="ai-modal-section hidden" data-section="preview">
+        <div class="ai-preview-container"><div class="ai-preview-header"><h3 data-i18n="ai-preview-title">¡Tu tienda está lista para revisar!</h3><p data-i18n="ai-preview-text">Revisa la vista previa y edita lo que necesites antes de publicar</p></div>
+          <div id="ai-preview-content" class="ai-preview-content"></div>
+          <div class="ai-preview-actions"><button id="ai-regenerate-btn" class="btn btn-secondary" type="button"><i class="fas fa-redo"></i><span data-i18n="ai-regenerate">Generar de nuevo</span></button><button id="ai-preview-store" class="btn btn-outline" type="button"><i class="fas fa-eye"></i><span data-i18n="ai-preview">Ver tienda</span></button><button id="ai-save-store" class="btn btn-primary" type="button"><i class="fas fa-save"></i><span data-i18n="ai-save">Guardar tienda</span></button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="register-modal" class="modal hidden" role="dialog" aria-modal="true"
+    aria-labelledby="auth-modal-title" aria-describedby="auth-modal-subtitle" aria-hidden="true" inert>
+    <div class="modal-content">
+      <button type="button" class="close-modal" aria-label="Cerrar" data-i18n-aria-label="auth-close-label">&times;</button>
+      <h2 id="auth-modal-title" data-i18n="auth-register-title">Crea tu tienda gratis</h2>
+      <p class="auth-subtitle" id="auth-modal-subtitle" data-i18n="auth-register-subtitle">Empieza con una base editable • Sin tarjeta requerida</p>
+      <form id="register-form" autocomplete="on">
+        <button type="button" class="btn google-login-btn" data-auth-google-context="register" aria-describedby="register-google-feedback">
+          <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="22" height="22" alt="" loading="lazy">
+          <span data-auth-label data-i18n="auth-google-button">Continuar con Google</span>
+        </button>
+        <p id="register-google-feedback" class="google-auth-fallback" data-auth-google-fallback role="status" aria-live="polite" hidden></p>
+        <div class="divider"><hr><span data-i18n="auth-divider">o continúa con</span><hr></div>
+        <div class="form-group"><label for="register-email"><i class="fas fa-envelope" aria-hidden="true"></i><span data-i18n="auth-email-label">Correo electrónico</span></label><input type="email" id="register-email" name="email" autocomplete="email" placeholder="tu@email.com" data-i18n-placeholder="auth-email-placeholder" required inputmode="email"></div>
+        <div class="form-group"><label for="register-password"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="auth-password-label">Contraseña</span></label><input type="password" id="register-password" name="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" data-i18n-placeholder="auth-new-password-placeholder" minlength="8" required></div>
+        <div class="form-group"><label class="checkbox-label"><input type="checkbox" id="accept-terms" name="terms" required><span><span data-i18n="auth-accept-prefix">Acepto los</span> <a href="/terms.html" target="_blank" rel="noopener" data-i18n="auth-terms-link">Términos y condiciones</a> <span data-i18n="auth-and">y la</span> <a href="/privacy.html" target="_blank" rel="noopener" data-i18n="auth-privacy-link">Política de privacidad</a></span></label></div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-rocket" aria-hidden="true"></i><span data-i18n="auth-register-button">Crear mi tienda gratis</span></button>
+        <p class="auth-switch"><span data-i18n="auth-have-account">¿Ya tienes cuenta?</span> <button type="button" class="button-link" id="show-login"><span data-i18n="auth-sign-in">Iniciar sesión</span> →</button></p>
+      </form>
+      <form id="login-form" class="hidden" autocomplete="on">
+        <button type="button" class="btn google-login-btn" data-auth-google-context="login" aria-describedby="login-google-feedback">
+          <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="22" height="22" alt="" loading="lazy">
+          <span data-auth-label data-i18n="auth-google-button">Continuar con Google</span>
+        </button>
+        <p id="login-google-feedback" class="google-auth-fallback" data-auth-google-fallback role="status" aria-live="polite" hidden></p>
+        <div class="divider"><hr><span data-i18n="auth-divider">o continúa con</span><hr></div>
+        <div class="form-group"><label for="login-email"><i class="fas fa-envelope" aria-hidden="true"></i><span data-i18n="auth-email-label">Correo electrónico</span></label><input type="email" id="login-email" name="email" autocomplete="email" placeholder="tu@email.com" data-i18n-placeholder="auth-email-placeholder" required inputmode="email"></div>
+        <div class="form-group"><label for="login-password"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="auth-password-label">Contraseña</span></label><input type="password" id="login-password" name="password" autocomplete="current-password" placeholder="Tu contraseña" data-i18n-placeholder="auth-current-password-placeholder" required></div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-sign-in-alt" aria-hidden="true"></i><span data-i18n="auth-sign-in">Iniciar sesión</span></button>
+        <p class="auth-forgot"><button type="button" class="button-link" id="forgot-password" data-i18n="auth-forgot-password">¿Olvidaste tu contraseña?</button></p>
+        <p class="auth-switch"><span data-i18n="auth-no-account">¿No tienes cuenta?</span> <button type="button" class="button-link" id="show-register"><span data-i18n="auth-create-account">Crear una cuenta gratis</span> →</button></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/error-suppressor.js" defer></script>
+  <script src="/js/landing-runtime.js" defer></script>
+  <script src="/js/landing-template-gallery.js" defer></script>
+  <script src="/js/toast.js" defer></script>
+  <script src="/js/landing-scrollfx.js" defer></script>
+</body>
+
+</html>

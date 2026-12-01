@@ -1,0 +1,14 @@
+/* humans.txt */
+
+/* TEAM */
+Site: MiniTiendAI (minitiendai.com)
+Made in: México
+
+/* SITE */
+Purpose: Web platform to create editable online stores and digital menus with AI, with catalog, cart, and WhatsApp orders.
+Languages: es-MX (root), en (/en/), pt-BR (/pt/)
+Stack: Static HTML + vanilla JS on Vercel, Firebase (Firestore/Auth/Storage), Stripe, Mercado Pago, PayPal
+Pricing: No platform subscription; optional integrated payments carry a 1% fee plus provider fees (pilot: Mexico, MXN)
+Analytics: Optional; disabled until the visitor accepts (Consent Mode v2, cookieless by default)
+Standards: HTML5, CSS, WCAG-minded markup
+Last updated: 2026-09-18

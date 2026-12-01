@@ -1,0 +1,37 @@
+  <!-- QR Code Modal -->
+  <div id="qr-code-modal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-labelledby="qr-code-modal-title" inert>
+    <div class="modal-content qr-modal-content">
+      <div class="modal-header">
+        <h2 id="qr-code-modal-title"><i class="fas fa-qrcode"></i> Código QR de tu Tienda</h2>
+        <button type="button" class="close-modal" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body qr-modal-body">
+        <div class="qr-preview-container">
+          <div id="qr-code-display" class="qr-code-display"></div>
+          <div class="qr-store-info">
+            <h3 id="qr-store-name">Mi Tienda</h3>
+            <p id="qr-store-url" class="qr-url"></p>
+          </div>
+        </div>
+        <div class="qr-instructions">
+          <i class="fas fa-mobile-alt"></i>
+          <span>Escanea este código con la cámara de cualquier teléfono para abrir tu tienda</span>
+        </div>
+      </div>
+      <div class="modal-footer qr-modal-footer">
+        <button class="btn btn-outline" data-action="copyStoreUrl">
+          <i class="fas fa-copy"></i>
+          Copiar URL
+        </button>
+        <button class="btn btn-secondary" data-action="downloadQRCode">
+          <i class="fas fa-download"></i>
+          Descargar QR
+        </button>
+        <button class="btn btn-primary" data-action="shareQRCode">
+          <i class="fas fa-share-alt"></i>
+          Compartir
+        </button>
+      </div>
+    </div>
+  </div>

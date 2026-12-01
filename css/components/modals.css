@@ -1,0 +1,276 @@
+/* Components: Modals — shared modal/dialog styles */
+
+/* --- Overlay (backdrop) --- */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay-dark);
+  backdrop-filter: var(--overlay-blur);
+  -webkit-backdrop-filter: var(--overlay-blur);
+  /* One --z-modal layer: toasts (--z-toast) must render ABOVE open modals,
+     which --z-fullscreen (9999) made impossible (ui-audit 2026-10-17 P5). */
+  z-index: var(--z-modal, 1000);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: var(--space-5);
+  padding-block: max(var(--space-5), var(--safe-area-inset-top)) max(var(--space-5), var(--safe-area-inset-bottom));
+  padding-inline: max(var(--space-5), var(--safe-area-inset-left)) max(var(--space-5), var(--safe-area-inset-right));
+  opacity: 0;
+  transition: opacity var(--transition-medium) var(--easing);
+}
+
+.modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.modal.hidden {
+  display: none !important;
+}
+
+body.modal-open #floating-sales-cta,
+body.modal-open .mt-wa-widget {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+/* --- Content panel --- */
+.modal-content {
+  background: var(--bg-surface);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 520px;
+  max-height: calc(100vh - var(--space-5) - var(--space-5));
+  max-height: calc(100dvh - max(var(--space-5), var(--safe-area-inset-top)) - max(var(--space-5), var(--safe-area-inset-bottom)));
+  min-height: 0;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  position: relative;
+  box-shadow: var(--shadow-2xl), 0 0 80px color-mix(in oklch, #000 10%, transparent);
+  border: 1px solid var(--border-color);
+  transform: scale(0.9) translateY(20px);
+  opacity: 0;
+  transition:
+    transform var(--transition-slow) var(--easing-bounce),
+    opacity var(--transition-medium) var(--easing);
+  display: flex;
+  flex-direction: column;
+}
+
+.modal.show .modal-content {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+/* --- Header --- */
+.modal-header {
+  min-height: calc(var(--control-min-size) + var(--space-4) + var(--space-4));
+  padding: var(--space-6) calc(var(--space-8) + var(--control-min-size) + var(--space-3)) var(--space-6) var(--space-8);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, var(--bg-surface), var(--bg-body));
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.modal-header h2 {
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.modal-header > :not(.close-modal) {
+  min-width: 0;
+}
+
+/* Direct-form modals (for example coupon/lifecycle) use the same fixed shell. */
+.modal-content > form {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* --- Body --- */
+.modal-body {
+  padding: var(--space-8);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  flex: 1 1 auto;
+  min-height: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+}
+
+/* --- Footer --- */
+.modal-footer {
+  padding: var(--space-6) var(--space-8);
+  border-top: 1px solid var(--border-color);
+  background: var(--bg-body);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-4);
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+  flex-shrink: 0;
+}
+
+/* --- Close button --- */
+.close-modal {
+  position: absolute;
+  top: var(--space-5);
+  right: var(--space-5);
+  width: var(--control-min-size);
+  height: var(--control-min-size);
+  min-width: var(--control-min-size);
+  min-height: var(--control-min-size);
+  border-radius: var(--radius-full);
+  background: var(--tint-black-5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: var(--text-xl);
+  cursor: pointer;
+  transition: var(--transition-base);
+  z-index: var(--z-float);
+  line-height: 1;
+  border: none;
+  padding: 0;
+}
+
+.modal-header > .close-modal {
+  top: 50%;
+  right: var(--space-5);
+  transform: translateY(-50%);
+}
+
+.close-modal:hover {
+  background: var(--error-dark);
+  color: white;
+  transform: rotate(90deg);
+}
+
+.modal-header > .close-modal:hover {
+  transform: translateY(-50%) rotate(90deg);
+}
+
+.close-modal:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* --- Dark theme --- */
+[data-theme="dark"] .modal-content {
+  background: var(--bg-dark-surface);
+  border-color: var(--dark-border);
+}
+
+[data-theme="dark"] .modal-header {
+  background: linear-gradient(to right, var(--bg-dark-surface), var(--dark-surface-solid));
+  border-bottom-color: var(--dark-border);
+}
+
+[data-theme="dark"] .modal-header h2 {
+  color: var(--text-dark-heading);
+}
+
+[data-theme="dark"] .modal-footer {
+  background: var(--dark-surface-solid);
+  border-top-color: var(--dark-border);
+}
+
+[data-theme="dark"] .close-modal {
+  background: var(--dark-border);
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .close-modal:hover {
+  background: var(--error-dark);
+  color: white;
+}
+
+/* --- Responsive: tablet & below --- */
+@media (max-width: 768px) {
+  .modal {
+    padding: var(--space-4);
+    padding-block: max(var(--space-4), var(--safe-area-inset-top)) max(var(--space-4), var(--safe-area-inset-bottom));
+    padding-inline: max(var(--space-4), var(--safe-area-inset-left)) max(var(--space-4), var(--safe-area-inset-right));
+  }
+
+  .modal-content {
+    max-width: 100%;
+    max-height: calc(100vh - var(--space-4) - var(--space-4));
+    max-height: calc(100dvh - max(var(--space-4), var(--safe-area-inset-top)) - max(var(--space-4), var(--safe-area-inset-bottom)));
+    border-radius: var(--radius-lg);
+  }
+
+  .modal-header {
+    padding: var(--space-5) calc(var(--space-6) + var(--control-min-size) + var(--space-3)) var(--space-5) var(--space-6);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  }
+
+  .modal-header h2 { font-size: var(--text-xl); }
+  .modal-body { padding: var(--space-6); }
+
+  .modal-footer {
+    padding: var(--space-5) var(--space-6);
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  }
+
+  .modal-header > .close-modal { top: 50%; right: var(--space-3); }
+}
+
+/* --- Reduced motion --- */
+@media (prefers-reduced-motion: reduce) {
+  .modal,
+  .modal-content {
+    transition: none;
+    transform: scale(1) translateY(0);
+  }
+
+  .modal.show .modal-content {
+    opacity: 1;
+  }
+
+  .close-modal {
+    transition: none;
+  }
+
+  body.modal-open #floating-sales-cta,
+  body.modal-open .mt-wa-widget {
+    transition: none;
+  }
+
+  .close-modal:hover {
+    transform: none;
+  }
+
+  .modal-header > .close-modal,
+  .modal-header > .close-modal:hover {
+    transform: translateY(-50%);
+  }
+}
+
+/* --- Responsive: small mobile --- */
+@media (max-width: 480px) {
+  .modal-content { width: 100%; border-radius: var(--radius-md); }
+  .modal-header { border-radius: var(--radius-md) var(--radius-md) 0 0; }
+  .modal-footer { border-radius: 0 0 var(--radius-md) var(--radius-md); }
+}

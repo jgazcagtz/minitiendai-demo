@@ -1,0 +1,425 @@
+{
+  "id": "ecommerce-mexico-2026",
+  "publishedAt": "2026-09-26",
+  "updatedAt": "2026-10-18",
+  "reviewedAt": "2026-10-18",
+  "category": "ecommerce-best-practices",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "what-to-sell-whatsapp",
+    "buen-fin-2026-guide"
+  ],
+  "starter": {
+    "topic": "product-selection",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  },
+  "translations": {
+    "es": {
+      "slug": "ecommerce-mexico-2026-cifras",
+      "title": "E-commerce en México 2026: cifras, tendencias y qué significan para tu negocio",
+      "description": "Las cifras del comercio electrónico en México y la región para 2026: mercado, compradores, brecha digital de las microempresas y tendencias de WhatsApp e IA, con fuentes.",
+      "summary": "El comercio electrónico minorista en México alcanzó 941 mil millones de pesos en 2025 con crecimiento de 19.2% anual, y 88.2% de los internautas mexicanos ya compra en línea. Al mismo tiempo, solo una pequeña fracción de las microempresas vende en internet. Esa distancia entre demanda y oferta es la oportunidad que este artículo explica con cifras y fuentes.",
+      "cta": "Abrir mi tienda en este mercado",
+      "sections": [
+        {
+          "heading": "El mercado mexicano: tamaño y crecimiento",
+          "paragraphs": [
+            "El comercio electrónico minorista en México alcanzó 941 mil millones de pesos mexicanos en 2025, un crecimiento de 19.2% frente al año anterior, según el Estudio de Venta Online 2026 de AMVO. Con esa cifra, el país entró al top 10 mundial del canal y el comercio electrónico representó 17.7% del total del comercio minorista.",
+            "El lado del comprador confirma la tendencia: AMVO reporta 77.2 millones de personas comprando en línea, y el propio estudio destaca que 88.2% de los internautas mexicanos ya compra en internet. La demanda ya no es el obstáculo; el obstáculo está del lado de la oferta pequeña.",
+            "Ese crecimiento también se ve en los eventos: durante el Buen Fin 2025 las ventas en línea sumaron 45.9 mil millones de pesos, 31% más que en 2024, y ya representan alrededor de una quinta parte del total del evento según la AMVO. El desglose por edición está en las cifras del Buen Fin 2026."
+          ],
+          "bullets": [
+            "941 mil millones de MXN en venta minorista en línea (2025)",
+            "+19.2% de crecimiento anual",
+            "17.7% del comercio minorista total ya ocurre en línea",
+            "77.2 millones de compradores digitales",
+            "Fuente: AMVO, Estudio de Venta Online 2026"
+          ]
+        },
+        {
+          "heading": "La brecha: pocas microempresas venden en línea",
+          "paragraphs": [
+            "Mientras la demanda crece a doble dígito, la oferta pequeña se queda atrás. Según cifras del INEGI, apenas alrededor de 4 de cada 100 microempresas en México venden en línea, frente a cerca de 30% del total de las pymes. La mayoría de los negocios de barrio sigue operando solo en mostrador y en mensajería directa.",
+            "Esa brecha explica por qué el mercado sigue concentrado: buena parte del comercio electrónico mexicano pasa por un par de marketplaces, según reportes del sector. Para un negocio pequeño, la lectura es directa: la demanda existe, está centralizada en pocas vitrinas, y abrir una vitrina propia es lo que todavía la mayoría no ha hecho."
+          ],
+          "bullets": [
+            "Microempresas que venden en línea: ~4% (INEGI)",
+            "Pymes en general que venden en línea: ~30%",
+            "La venta en línea se concentra fuertemente en marketplaces",
+            "El eslabón perdido es el negocio de barrio sin catálogo propio"
+          ]
+        },
+        {
+          "heading": "La región confirma la dirección",
+          "paragraphs": [
+            "México no es un caso aislado. En Brasil, la asociación del sector (hoy ABIACOM, antes ABComm) reportó ingresos de e-commerce de aproximadamente 235 mil millones de reales en 2025 y proyecciones cercanas a 258 mil millones para 2026. En toda Latinoamérica, el comercio electrónico crece a tasas de dos dígitos con una base enorme de pequeños negocios que aún no tienen presencia propia en internet.",
+            "Para quien vende en la región, el mensaje es el mismo en cada país: el comprador ya está en línea, la competencia pequeña todavía no. Llegar temprano a una plaza donde la demanda crece y la oferta local es escasa es la ventaja clásica del que se anima primero."
+          ],
+          "bullets": [
+            "Brasil: ~R$235 mil millones (2025), proyección ~R$258 mil millones (2026)",
+            "Fuentes: ABIACOM (antes ABComm) y prensa del sector",
+            "Patrón regional: demanda digital creciente, oferta local escasa"
+          ]
+        },
+        {
+          "heading": "Tendencia 1: WhatsApp como mostrador digital",
+          "paragraphs": [
+            "La primera tendencia es la que ya vives: la venta conversacional. Millones de negocios de la región atienden por WhatsApp sin catálogo propio, y el comprador cada vez más pide ver productos, precios y existencias por mensaje antes de ir o de transferir.",
+            "La evolución natural es pasar del chat improvisado a un flujo ordenado: catálogo con carrito en un enlace propio, pedido estructurado que llega al chat y confirmación humana como siempre. El canal no se reemplaza; se le pone orden."
+          ]
+        },
+        {
+          "heading": "Tendencia 2: la IA baja la barrera de entrada",
+          "paragraphs": [
+            "La segunda tendencia explica por qué la brecha empieza a cerrarse: la inteligencia artificial eliminó la parte más cara de abrir canal propio. Lo que antes requería diseñador, programador o semanas de configuración, hoy empieza con una descripción de tu negocio y una base editable generada en minutos.",
+            "El costo de probar se desplomó: crear y publicar una tienda puede ser gratis, y la inversión real se concentra donde siempre debió estar, en el producto y la atención. Para la mayoría de los micro negocios, la pregunta dejó de ser si puede pagar una tienda y pasó a ser qué productos publicar primero."
+          ],
+          "links": [
+            {
+              "href": "/blog/crear-tienda-online-con-ia/",
+              "label": "Cómo crear tu tienda con IA paso a paso"
+            }
+          ]
+        },
+        {
+          "heading": "Tendencia 3: el cobro se ajusta al negocio pequeño",
+          "paragraphs": [
+            "La tercera tendencia es la flexibilidad de cobro. El modelo dominante del pequeño vendedor sigue siendo transferencia y efectivo contra entrega, y funciona. Los pagos integrados avanzan por etapas: en MiniTiendAI son opcionales, con 1% por pago confirmado más la tarifa del proveedor, y el piloto está limitado a México con cuentas verificadas.",
+            "La recomendación práctica no cambia con las tendencias: cobra como cobras hoy, ordena tu catálogo y tus pedidos primero, y adopta medios de pago nuevos cuando el volumen los justifique."
+          ]
+        },
+        {
+          "heading": "Qué hacer con estas cifras: el plan de una semana",
+          "paragraphs": [
+            "Las cifras solo valen si se convierten en decisiones. El plan mínimo para un negocio de barrio: elegir los 10 a 20 productos de mayor rotación, armar el catálogo con foto y precio, publicar una tienda propia gratis con pedidos por WhatsApp, y compartir el enlace donde ya hay clientes: biografía, estados, grupos, empaques.",
+            "Después, medir lo simple: qué productos preguntan más, cuáles se agregan juntos, qué dudas se repiten. Con esa información se corrigen descripciones y precios. El mercado crece a doble dígito; la pregunta no es si el canal va a seguir creciendo, sino si tu vitrina va a estar lista cuando tu cliente busque."
+          ],
+          "links": [
+            {
+              "href": "/blog/que-vender-por-whatsapp/",
+              "label": "25 ideas de qué vender por WhatsApp"
+            },
+            {
+              "href": "/blog/cuanto-cuesta-tienda-online-mexico/",
+              "label": "Cuánto cuesta empezar (en pesos)"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Ver tiendas que ya están publicadas"
+            },
+            {
+              "href": "/blog/buen-fin-2026-cifras-ventas-online/",
+              "label": "Buen Fin 2026: cifras de ventas online por edición"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo está el comercio electrónico en México para 2026?",
+          "answer": "En crecimiento sostenido: 941 mil millones de pesos de venta minorista en línea en 2025 con alza de 19.2% anual, 17.7% del comercio minorista total y 77.2 millones de compradores digitales, según el Estudio de Venta Online 2026 de AMVO. La brecha está en la oferta: solo cerca de 4% de las microempresas vende en línea según INEGI."
+        },
+        {
+          "question": "¿Vale la pena abrir tienda online si ya vendo por WhatsApp?",
+          "answer": "Sí, y no reemplaza tu chat: lo ordena. Una tienda con catálogo y carrito le permite al cliente ver productos y armar su pedido sin preguntar artículo por artículo, y a ti te llega el pedido estructurado para confirmar. La demanda crece y la oferta pequeña aún es escasa, lo que hace barato entrar ahora."
+        },
+        {
+          "question": "¿Los marketplaces no se quedan con todas las ventas?",
+          "answer": "Concentran una parte grande del canal, y eso es exactamente la oportunidad: fuera de los marketplaces hay millones de compradores que atienden por cercanía, recompra y confianza en el negocio de barrio, un terreno donde un catálogo propio con pedidos por WhatsApp compite mejor que cualquier tienda genérica."
+        },
+        {
+          "question": "¿Qué necesito para aprovechar la tendencia de IA en e-commerce?",
+          "answer": "Solo la descripción de tu negocio. Herramientas como MiniTiendAI generan una base de tienda editable con catálogo y carrito; tú la corriges con tus productos y precios reales y publicas gratis. La edición posterior es ilimitada, así que la prueba no cuesta suscripción ni desarrollo."
+        }
+      ],
+      "answer": "El e-commerce mexicano llegó a 941 mil millones de pesos en 2025 (+19.2% anual) con 77.2 millones de compradores (AMVO), mientras solo ~4% de las microempresas vende en línea (INEGI): la demanda crece y la oferta de barrio falta, y la IA bajó el costo de abrir vitrina propia a cero, con catálogo y pedidos por WhatsApp.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online 2026"
+        },
+        {
+          "href": "https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2025/EAP_MIPYMES_25.pdf",
+          "label": "INEGI, datos de MIPYMES"
+        },
+        {
+          "href": "https://abiacom.org/",
+          "label": "ABIACOM (antes ABComm), cifras del e-commerce brasileño"
+        }
+      ]
+    },
+    "en": {
+      "slug": "ecommerce-in-mexico-2026-statistics",
+      "title": "E-commerce in Mexico 2026: numbers, trends, and what they mean for your business",
+      "description": "The numbers behind Mexican and regional e-commerce for 2026: market size, digital buyers, the digital gap among microbusinesses, and the WhatsApp and AI trends, with sources.",
+      "summary": "Retail e-commerce in Mexico reached 941 billion pesos in 2025, up 19.2% year over year, and 88.2% of Mexican internet users already shop online. At the same time, only a small fraction of microbusinesses sell over the internet. That distance between demand and supply is the opportunity this article explains with numbers and sources.",
+      "cta": "Open my store in this market",
+      "sections": [
+        {
+          "heading": "The Mexican market: size and growth",
+          "paragraphs": [
+            "Retail e-commerce in Mexico reached 941 billion Mexican pesos in 2025, growing 19.2% over the previous year, according to AMVO's Estudio de Venta Online 2026. With that figure the country entered the global top 10 of the channel, and e-commerce accounted for 17.7% of total retail.",
+            "The buyer side confirms the trend: AMVO reports 77.2 million people shopping online, and the study highlights that 88.2% of Mexican internet users already buy online. Demand is no longer the obstacle; the obstacle sits on the small-supplier side.",
+            "Events show the same growth: during Buen Fin 2025 — Mexico's Black Friday — online sales totaled 45.9 billion pesos, 31% more than in 2024, already about one fifth of the event's total per AMVO. The edition-by-edition breakdown is in the Buen Fin 2026 figures."
+          ],
+          "bullets": [
+            "941 billion MXN in online retail sales (2025)",
+            "+19.2% year-over-year growth",
+            "17.7% of total retail now happens online",
+            "77.2 million digital buyers",
+            "Source: AMVO, Estudio de Venta Online 2026"
+          ]
+        },
+        {
+          "heading": "The gap: very few microbusinesses sell online",
+          "paragraphs": [
+            "While demand grows at double digits, small supply lags behind. According to INEGI figures, only about 4 out of 100 microbusinesses in Mexico sell online, versus roughly 30% of SMEs overall. Most neighborhood businesses still operate only at the counter and through direct messages.",
+            "That gap explains why the market stays concentrated: a large share of Mexican e-commerce flows through a couple of marketplaces, according to sector reports. For a small business the reading is direct: demand exists, it is centralized in a few storefronts, and opening your own storefront is what most competitors still have not done."
+          ],
+          "bullets": [
+            "Microbusinesses selling online: ~4% (INEGI)",
+            "SMEs overall selling online: ~30%",
+            "Online sales concentrate heavily in marketplaces",
+            "The missing link is the neighborhood business without its own catalog"
+          ]
+        },
+        {
+          "heading": "The region confirms the direction",
+          "paragraphs": [
+            "Mexico is not an isolated case. In Brazil, the sector association (today ABIACOM, formerly ABComm) reported e-commerce revenue of roughly 235 billion reais in 2025 with projections near 258 billion for 2026. Across Latin America, e-commerce grows at double-digit rates on top of an enormous base of small businesses that still have no web presence of their own.",
+            "For anyone selling in the region the message is the same in every country: the buyer is already online, and small-scale competition is not. Arriving early in a market where demand grows and local supply is scarce is the classic advantage of whoever moves first."
+          ],
+          "bullets": [
+            "Brazil: ~R$235 billion (2025), ~R$258 billion projected (2026)",
+            "Sources: ABIACOM (formerly ABComm) and sector press",
+            "Regional pattern: growing digital demand, scarce local supply"
+          ]
+        },
+        {
+          "heading": "Trend 1: WhatsApp as the digital counter",
+          "paragraphs": [
+            "The first trend is one you already live: conversational selling. Millions of businesses in the region serve customers through WhatsApp without their own catalog, and buyers increasingly ask to see products, prices, and stock by message before visiting or transferring money.",
+            "The natural evolution is moving from improvised chat to an ordered flow: a catalog with a cart on your own link, a structured order arriving in your chat, and human confirmation as always. The channel is not replaced; it gets organized."
+          ]
+        },
+        {
+          "heading": "Trend 2: AI lowers the entry barrier",
+          "paragraphs": [
+            "The second trend explains why the gap is starting to close: artificial intelligence removed the most expensive part of opening your own channel. What used to require a designer, a developer, or weeks of setup now starts with a description of your business and an editable base generated in minutes.",
+            "The cost of testing collapsed: creating and publishing a store can be free, and the real investment concentrates where it always should have, on the product and the service. For most micro businesses, the question is no longer whether they can afford a store but which products to publish first."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/create-online-store-with-ai/",
+              "label": "How to create your store with AI, step by step"
+            }
+          ]
+        },
+        {
+          "heading": "Trend 3: payments adapt to the small business",
+          "paragraphs": [
+            "The third trend is payment flexibility. The dominant model among small sellers remains transfer and cash on delivery, and it works. Integrated payments advance in stages: on MiniTiendAI they are optional, with 1% per confirmed payment plus the provider fee, and the pilot is limited to Mexico with verified accounts.",
+            "The practical advice does not change with trends: charge the way you charge today, organize your catalog and orders first, and adopt new payment methods when volume justifies them."
+          ]
+        },
+        {
+          "heading": "What to do with these numbers: the one-week plan",
+          "paragraphs": [
+            "Numbers only matter if they become decisions. The minimum plan for a neighborhood business: pick your 10 to 20 highest-turnover products, build the catalog with photo and price, publish your own store for free with WhatsApp orders, and share the link where customers already are: bio, statuses, groups, packaging.",
+            "Then measure the simple things: which products get the most questions, which get added together, which doubts repeat. Use that to fix descriptions and prices. The market grows at double digits; the question is not whether the channel keeps growing, but whether your storefront will be ready when your customer looks."
+          ],
+          "links": [
+            {
+              "href": "/en/blog/what-to-sell-on-whatsapp/",
+              "label": "25 ideas for what to sell on WhatsApp"
+            },
+            {
+              "href": "/en/blog/how-much-does-an-online-store-cost/",
+              "label": "What it costs to start (in pesos)"
+            },
+            {
+              "href": "/tiendas",
+              "label": "See stores already published"
+            },
+            {
+              "href": "/en/blog/buen-fin-2026-online-sales-figures/",
+              "label": "Buen Fin 2026: online sales figures by edition"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How is e-commerce in Mexico shaping up for 2026?",
+          "answer": "In sustained growth: 941 billion pesos in online retail sales in 2025 with 19.2% year-over-year growth, 17.7% of total retail, and 77.2 million digital buyers, according to AMVO's Estudio de Venta Online 2026. The gap is on the supply side: only about 4% of microbusinesses sell online per INEGI."
+        },
+        {
+          "question": "Is an online store worth it if I already sell on WhatsApp?",
+          "answer": "Yes, and it does not replace your chat: it organizes it. A store with a catalog and cart lets the customer see products and build the order without asking item by item, while you receive the structured order to confirm. Demand grows while small supply stays scarce, which makes entering now cheap."
+        },
+        {
+          "question": "Don't marketplaces capture all the sales?",
+          "answer": "They capture a large share of the channel, and that is exactly the opportunity: outside marketplaces there are millions of buyers who choose by proximity, repurchase, and trust in a neighborhood business, ground where your own catalog with WhatsApp orders competes better than any generic storefront."
+        },
+        {
+          "question": "What do I need to take advantage of the AI trend in e-commerce?",
+          "answer": "Only a description of your business. Tools like MiniTiendAI generate an editable store base with catalog and cart; you correct it with your real products and prices and publish for free. Later editing is unlimited, so the test costs neither a subscription nor development."
+        }
+      ],
+      "answer": "Mexican e-commerce reached 941 billion pesos in 2025 (+19.2% year over year) with 77.2 million buyers (AMVO), while only ~4% of microbusinesses sell online (INEGI): demand grows, neighborhood supply is missing, and AI dropped the cost of opening your own storefront to zero, with a catalog and WhatsApp orders.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online 2026"
+        },
+        {
+          "href": "https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2025/EAP_MIPYMES_25.pdf",
+          "label": "INEGI, MSME data"
+        },
+        {
+          "href": "https://abiacom.org/",
+          "label": "ABIACOM (formerly ABComm), Brazilian e-commerce figures"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "ecommerce-no-mexico-2026-dados",
+      "title": "E-commerce no México 2026: dados, tendências e o que significam para o seu negócio",
+      "description": "Os números do comércio eletrônico no México e na região para 2026: mercado, compradores, déficit digital das microempresas e tendências de WhatsApp e IA, com fontes.",
+      "summary": "O e-commerce de varejo no México alcançou 941 bilhões de pesos em 2025, com crescimento de 19,2% no ano, e 88,2% dos internautas mexicanos já compram online. Ao mesmo tempo, apenas uma pequena fração das microempresas vende na internet. Essa distância entre demanda e oferta é a oportunidade que este artigo explica com números e fontes.",
+      "cta": "Abrir minha loja neste mercado",
+      "sections": [
+        {
+          "heading": "O mercado mexicano: tamanho e crescimento",
+          "paragraphs": [
+            "O e-commerce de varejo no México alcançou 941 bilhões de pesos mexicanos em 2025, crescimento de 19,2% sobre o ano anterior, segundo o Estudio de Venta Online 2026 da AMVO. Com esse número, o país entrou no top 10 mundial do canal, e o comércio eletrônico representou 17,7% do varejo total.",
+            "O lado do comprador confirma a tendência: a AMVO reporta 77,2 milhões de pessoas comprando online, e o próprio estudo destaca que 88,2% dos internautas mexicanos já compram na internet. A demanda não é mais o obstáculo; o obstáculo está do lado da oferta pequena.",
+            "O crescimento também aparece nos eventos: no Buen Fin 2025 — a Black Friday mexicana — as vendas online somaram 45,9 bilhões de pesos, 31% mais que em 2024, já cerca de um quinto do total do evento segundo a AMVO. O detalhamento por edição está nos números do Buen Fin 2026."
+          ],
+          "bullets": [
+            "941 bilhões de MXN em venda de varejo online (2025)",
+            "+19,2% de crescimento anual",
+            "17,7% do varejo total já acontece online",
+            "77,2 milhões de compradores digitais",
+            "Fonte: AMVO, Estudio de Venta Online 2026"
+          ]
+        },
+        {
+          "heading": "A diferença: poucas microempresas vendem online",
+          "paragraphs": [
+            "Enquanto a demanda cresce a dois dígitos, a oferta pequena fica para trás. Segundo dados do INEGI, apenas cerca de 4 em cada 100 microempresas no México vendem online, contra aproximadamente 30% do total das pequenas e médias empresas. A maioria dos negócios de bairro segue operando só no balcão e por mensagem direta.",
+            "Essa diferença explica por que o mercado segue concentrado: boa parte do e-commerce mexicano passa por um ou dois marketplaces, conforme reportagens do setor. Para um negócio pequeno, a leitura é direta: a demanda existe, está centralizada em poucas vitrines, e abrir a sua própria vitrine é o que a maioria dos concorrentes ainda não fez."
+          ],
+          "bullets": [
+            "Microempresas que vendem online: ~4% (INEGI)",
+            "Pequenas e médias empresas que vendem online: ~30%",
+            "A venda online se concentra fortemente em marketplaces",
+            "O elo perdido é o negócio de bairro sem catálogo próprio"
+          ]
+        },
+        {
+          "heading": "A região confirma a direção",
+          "paragraphs": [
+            "O México não é um caso isolado. No Brasil, a associação do setor (hoje ABIACOM, antes ABComm) reportou receita de e-commerce de aproximadamente 235 bilhões de reais em 2025 e projeções perto de 258 bilhões para 2026. Em toda a América Latina, o comércio eletrônico cresce a taxas de dois dígitos sobre uma base enorme de pequenos negócios que ainda não têm presença própria na internet.",
+            "Para quem vende na região, a mensagem é a mesma em cada país: o comprador já está online e a concorrência pequena ainda não. Chegar cedo em uma praça onde a demanda cresce e a oferta local é escassa é a vantagem clássica de quem se mexe primeiro."
+          ],
+          "bullets": [
+            "Brasil: ~R$235 bilhões (2025), projeção ~R$258 bilhões (2026)",
+            "Fontes: ABIACOM (antes ABComm) e imprensa do setor",
+            "Padrão regional: demanda digital crescente, oferta local escassa"
+          ]
+        },
+        {
+          "heading": "Tendência 1: WhatsApp como balcão digital",
+          "paragraphs": [
+            "A primeira tendência é uma que você já vive: a venda conversacional. Milhões de negócios da região atendem pelo WhatsApp sem catálogo próprio, e o comprador cada vez mais pede para ver produtos, preços e estoque por mensagem antes de ir ou de transferir.",
+            "A evolução natural é sair do chat improvisado para um fluxo organizado: catálogo com carrinho em um link próprio, pedido estruturado que chega no chat e confirmação humana como sempre. O canal não é substituído; ele ganha ordem."
+          ]
+        },
+        {
+          "heading": "Tendência 2: a IA derruba a barreira de entrada",
+          "paragraphs": [
+            "A segunda tendência explica por que a diferença começa a diminuir: a inteligência artificial eliminou a parte mais cara de abrir um canal próprio. O que antes exigia designer, programador ou semanas de configuração hoje começa com uma descrição do seu negócio e uma base editável gerada em minutos.",
+            "O custo de testar desabou: criar e publicar uma loja pode ser grátis, e o investimento real se concentra onde sempre deveria estar, no produto e no atendimento. Para a maioria dos micro negócios, a pergunta deixou de ser se pode pagar uma loja e passou a ser quais produtos publicar primeiro."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/criar-loja-online-com-ia/",
+              "label": "Como criar sua loja com IA passo a passo"
+            }
+          ]
+        },
+        {
+          "heading": "Tendência 3: o recebimento se ajusta ao negócio pequeno",
+          "paragraphs": [
+            "A terceira tendência é a flexibilidade de recebimento. O modelo dominante do pequeno vendedor segue sendo transferência e dinheiro na entrega, e funciona. Os pagamentos integrados avançam por etapas: no MiniTiendAI são opcionais, com 1% por pagamento confirmado mais a tarifa do provedor, e o piloto está limitado ao México com contas verificadas.",
+            "A recomendação prática não muda com as tendências: receba como recebe hoje, organize catálogo e pedidos primeiro, e adote meios de pagamento novos quando o volume justificar."
+          ]
+        },
+        {
+          "heading": "O que fazer com esses números: o plano de uma semana",
+          "paragraphs": [
+            "Os números só valem se virarem decisão. O plano mínimo para um negócio de bairro: escolher os 10 a 20 produtos de maior giro, montar o catálogo com foto e preço, publicar uma loja própria grátis com pedidos pelo WhatsApp, e divulgar o link onde já existem clientes: biografia, status, grupos, embalagens.",
+            "Depois, medir o simples: quais produtos geram mais perguntas, quais são adicionados juntos, quais dúvidas se repetem. Com essa informação, corrija descrições e preços. O mercado cresce a dois dígitos; a pergunta não é se o canal vai continuar crescendo, e sim se a sua vitrine vai estar pronta quando o seu cliente procurar."
+          ],
+          "links": [
+            {
+              "href": "/pt/blog/o-que-vender-pelo-whatsapp/",
+              "label": "25 ideias do que vender pelo WhatsApp"
+            },
+            {
+              "href": "/pt/blog/quanto-custa-loja-virtual/",
+              "label": "Quanto custa começar (em pesos)"
+            },
+            {
+              "href": "/tiendas",
+              "label": "Ver lojas já publicadas"
+            },
+            {
+              "href": "/pt/blog/buen-fin-2026-numeros-vendas-online/",
+              "label": "Buen Fin 2026: números das vendas online"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Como está o e-commerce no México para 2026?",
+          "answer": "Em crescimento sustentado: 941 bilhões de pesos de venda de varejo online em 2025, alta de 19,2% no ano, 17,7% do varejo total e 77,2 milhões de compradores digitais, segundo o Estudio de Venta Online 2026 da AMVO. A diferença está na oferta: só cerca de 4% das microempresas vende online, segundo o INEGI."
+        },
+        {
+          "question": "Vale a pena abrir loja online se eu já vendo pelo WhatsApp?",
+          "answer": "Sim, e ela não substitui o seu chat: organiza. Uma loja com catálogo e carrinho permite ao cliente ver produtos e montar o pedido sem perguntar item por item, e você recebe o pedido estruturado para confirmar. A demanda cresce e a oferta pequena ainda é escassa, o que torna barato entrar agora."
+        },
+        {
+          "question": "Os marketplaces não ficam com todas as vendas?",
+          "answer": "Eles concentram uma parte grande do canal, e é exatamente aí que está a oportunidade: fora dos marketplaces há milhões de compradores que escolhem por proximidade, recompra e confiança no negócio de bairro, um terreno onde um catálogo próprio com pedidos pelo WhatsApp compete melhor que qualquer loja genérica."
+        },
+        {
+          "question": "Do que preciso para aproveitar a tendência de IA no e-commerce?",
+          "answer": "Só da descrição do seu negócio. Ferramentas como o MiniTiendAI geram uma base de loja editável com catálogo e carrinho; você corrige com seus produtos e preços reais e publica grátis. A edição posterior é ilimitada, então o teste não custa assinatura nem desenvolvimento."
+        }
+      ],
+      "answer": "O e-commerce mexicano chegou a 941 bilhões de pesos em 2025 (+19,2% no ano) com 77,2 milhões de compradores (AMVO), enquanto só ~4% das microempresas vendem online (INEGI): a demanda cresce e falta oferta de bairro, e a IA derrubou o custo de abrir vitrine própria a zero, com catálogo e pedidos pelo WhatsApp.",
+      "sources": [
+        {
+          "href": "https://amvo.org.mx/",
+          "label": "AMVO, Estudio de Venta Online 2026"
+        },
+        {
+          "href": "https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2025/EAP_MIPYMES_25.pdf",
+          "label": "INEGI, dados de MIPYMES"
+        },
+        {
+          "href": "https://abiacom.org/",
+          "label": "ABIACOM (antes ABComm), números do e-commerce brasileiro"
+        }
+      ]
+    }
+  }
+}

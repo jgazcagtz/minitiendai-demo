@@ -1,0 +1,29 @@
+{
+  "id": "orders-customers",
+  "category": "sales",
+  "updatedAt": "2026-08-31",
+  "destination": "orders",
+  "translations": {
+    "es": {
+      "title": "Revisar pedidos y clientes",
+      "summary": "Consulta los pedidos de la tienda seleccionada y usa los datos del cliente solo para atender esa compra.",
+      "body": ["Un mensaje o comprobante del cliente no confirma por sí solo un pago. Valida el pago en el proveedor correspondiente antes de entregar y limita el acceso a los datos del pedido."],
+      "steps": ["Selecciona la tienda y abre Pedidos.", "Abre un pedido para revisar artículos, entrega y método indicado.", "Confirma cualquier pago fuera de MiniTiendAI con el proveedor correspondiente.", "Actualiza el estado del pedido conforme avance la atención."],
+      "keywords": ["pedidos", "clientes", "ventas", "detalle del pedido", "confirmar pago"]
+    },
+    "en": {
+      "title": "Review orders and customers",
+      "summary": "View orders for the selected store and use customer data only to fulfill that purchase.",
+      "body": ["A customer message or receipt does not confirm payment by itself. Verify payment with the relevant provider before delivery and limit access to order data."],
+      "steps": ["Select the store and open Orders.", "Open an order to review items, delivery, and the stated method.", "Confirm any payment outside MiniTiendAI with the relevant provider.", "Update the order status as fulfillment progresses."],
+      "keywords": ["orders", "customers", "sales", "order details", "confirm payment"]
+    },
+    "pt": {
+      "title": "Revise pedidos e clientes",
+      "summary": "Consulte pedidos da loja selecionada e use os dados do cliente apenas para atender essa compra.",
+      "body": ["Uma mensagem ou comprovante do cliente não confirma o pagamento por si só. Verifique o pagamento no provedor correspondente antes da entrega e limite o acesso aos dados do pedido."],
+      "steps": ["Selecione a loja e abra Pedidos.", "Abra um pedido para revisar itens, entrega e método informado.", "Confirme pagamentos externos ao MiniTiendAI no provedor correspondente.", "Atualize o status do pedido conforme o atendimento avança."],
+      "keywords": ["pedidos", "clientes", "vendas", "detalhes do pedido", "confirmar pagamento"]
+    }
+  }
+}

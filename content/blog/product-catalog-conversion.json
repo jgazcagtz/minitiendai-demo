@@ -1,0 +1,449 @@
+{
+  "id": "product-catalog-conversion",
+  "publishedAt": "2026-08-26",
+  "updatedAt": "2026-09-05",
+  "category": "ecommerce-best-practices",
+  "translations": {
+    "es": {
+      "slug": "crear-catalogo-productos-que-convierte",
+      "title": "Cómo crear un catálogo de productos que convierte visitas en ventas",
+      "description": "Guía práctica para ordenar categorías, escribir fichas claras, elegir fotos útiles y reducir dudas antes de que el cliente haga un pedido.",
+      "summary": "Un catálogo efectivo no presiona al visitante: le ayuda a encontrar, comparar y elegir con información suficiente para avanzar con confianza.",
+      "cta": "Crear mi catálogo online",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-es.png",
+            "alt": "Catálogo de la demostración de abarrotes de MiniTiendAI con productos, precios y existencias de ejemplo.",
+            "caption": "Captura real de la interfaz de demostración de abarrotes de MiniTiendAI, utilizada como ilustración. Los precios y las existencias son datos de ejemplo; no representan resultados de un comercio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Aplica estas mejoras en tu catálogo de MiniTiendAI",
+          "paragraphs": [
+            "Selecciona tu tienda en el dashboard antes de editar. Abre Categorías y crea nombres claros; después, en Productos, revisa nombre, precio, categoría, disponibilidad e imagen de cada artículo. Si ya tienes una hoja de cálculo, abre Importar y descarga o consulta el formato antes de subir el CSV. Revisa la vista previa del archivo y corrige los errores antes de guardar. Comprueba el resultado en el enlace público y en una pantalla pequeña; un catálogo importado también necesita revisión editorial y fotos propias."
+          ],
+          "links": [
+            {
+              "href": "/kb.html#help-products-categories",
+              "label": "Ver los pasos en el centro de ayuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=es",
+              "label": "Probar la demostración"
+            }
+          ]
+        },
+        {
+          "heading": "Define para quién compras tiempo y claridad",
+          "paragraphs": [
+            "Un catálogo no es solo una lista de existencias. Es una herramienta de decisión para una persona que quizá todavía no conoce tu negocio. Antes de cargar productos, describe al comprador principal, la situación que lo trae a la tienda y las preguntas que necesita resolver. Alguien que busca un regalo rápido necesita filtros, disponibilidad y fecha de entrega; quien compra un ingrediente especializado necesita presentación, origen, uso y conservación.",
+            "Elige una acción principal: agregar al carrito, solicitar cotización, reservar o iniciar un pedido. Después revisa cada elemento desde esa meta. Una promoción llamativa no ayuda si oculta categorías; una descripción extensa no sirve si omite la medida decisiva. Tu catálogo puede atender compras distintas, pero cada página debe dejar claro qué se ofrece y cuál es el siguiente paso."
+          ],
+          "bullets": [
+            "Comprador principal y motivo de visita",
+            "Dudas que detienen la decisión",
+            "Información necesaria antes de pedir",
+            "Una acción principal por producto"
+          ]
+        },
+        {
+          "heading": "Construye categorías según la forma de comprar",
+          "paragraphs": [
+            "Organiza los productos con palabras que tu cliente reconoce. Una tienda de ropa puede separar mujer, hombre, infantil y accesorios, o agrupar por ocasión si así compra su público. Una panadería quizá funcione mejor con panes, pasteles, cajas para regalo y productos de temporada. La estructura correcta es la que permite predecir dónde estará un artículo sin conocer tu inventario."
+          ],
+          "bullets": [
+            "Entre cuatro y ocho categorías iniciales",
+            "Nombres familiares para el comprador",
+            "Diferencias claras entre secciones",
+            "Recorrido corto desde la portada"
+          ]
+        },
+        {
+          "heading": "Escribe nombres que identifiquen el producto",
+          "paragraphs": [
+            "El nombre debe ayudar a distinguir el artículo dentro de una cuadrícula, una búsqueda o un mensaje de pedido. “Vela aromática Lavanda 200 g” comunica más que “Momento especial”. Puedes conservar nombres creativos como parte de la marca, pero acompáñalos con el tipo de producto, variante o tamaño que la persona necesita para comparar.",
+            "Mantén un patrón consistente: tipo, característica principal y presentación. No llenes el título con todas las especificaciones ni repitas palabras para intentar aparecer en búsquedas. Si dos productos tienen nombres casi iguales, revisa si realmente son variantes de una misma ficha. La consistencia también ayuda en la operación: el cliente y quien prepara el pedido pueden referirse al mismo artículo sin interpretar apodos o códigos diferentes."
+          ],
+          "bullets": [
+            "Tipo de producto reconocible",
+            "Atributo que diferencia la opción",
+            "Tamaño o cantidad cuando importe",
+            "Mismo patrón en todo el catálogo"
+          ]
+        },
+        {
+          "heading": "Convierte la descripción en una respuesta útil",
+          "paragraphs": [
+            "Comienza con una frase que explique qué es el producto y qué necesidad cubre. Después agrega los datos que cambian la decisión: material, medidas, ingredientes, compatibilidad, contenido, cuidados o tiempo de preparación. Coloca primero lo esencial y usa listas para especificaciones que se puedan escanear. Evita afirmaciones absolutas, beneficios que no puedes sostener y párrafos que solo repiten “calidad” o “increíble”.",
+            "Incluye lo que podría causar una devolución o una conversación frustrante. Si el color varía por iluminación, la pieza es artesanal, el alimento contiene alérgenos o la talla tiene una medida particular, dilo antes de la compra. También explica qué no incluye el precio cuando una foto muestra elementos decorativos. Una descripción honesta puede reducir algunas ventas equivocadas y, precisamente por eso, mejorar la calidad de los pedidos que sí recibes."
+          ],
+          "bullets": [
+            "Beneficio concreto sin exageraciones",
+            "Especificaciones que afectan la elección",
+            "Cuidados, restricciones o compatibilidad",
+            "Contenido incluido y no incluido"
+          ]
+        },
+        {
+          "heading": "Usa imágenes para mostrar, no para decorar",
+          "paragraphs": [
+            "La primera imagen debe permitir reconocer el producto de inmediato. Usa luz uniforme, un fondo limpio y suficiente resolución para ver detalles sin publicar archivos innecesariamente pesados. Mantén encuadres y proporciones parecidas entre artículos. La consistencia ayuda a comparar y evita que la cuadrícula parezca una colección de anuncios de negocios distintos.",
+            "Agrega vistas secundarias solo cuando respondan una pregunta: escala, textura, parte posterior, empaque, uso real o contenido del conjunto. Si editas brillo o color, procura que el resultado siga representando lo que llegará. No tomes imágenes de otros comercios ni uses fotografías que no correspondan a tu versión. Revisa las fotos desde un teléfono y añade texto alternativo descriptivo cuando la plataforma lo permita para apoyar a personas que no pueden verlas."
+          ],
+          "bullets": [
+            "Foto principal fácil de reconocer",
+            "Vista de escala o detalle relevante",
+            "Color y contenido representados con honestidad",
+            "Archivos optimizados y texto alternativo"
+          ]
+        },
+        {
+          "heading": "Presenta precio, variantes y disponibilidad sin sorpresas",
+          "paragraphs": [
+            "Muestra el precio que corresponde a la presentación visible. Si existe un precio “desde”, explica qué opción lo obtiene y cuánto cuestan las demás. Nombra variantes con valores claros —500 ml, talla M, azul marino— en lugar de “opción 1”. Cuando una variante está agotada, desactívala o indícalo antes de que el cliente intente completar el pedido."
+          ],
+          "bullets": [
+            "Precio asociado a una presentación concreta",
+            "Variantes legibles y seleccionables",
+            "Costos adicionales explicados a tiempo",
+            "Promociones con condiciones y vigencia"
+          ]
+        },
+        {
+          "heading": "Mide fricciones y mantén el catálogo vivo",
+          "paragraphs": [
+            "Antes de publicar, pide a tres personas que encuentren un producto específico, comparen dos opciones y armen un pedido sin ayuda. Observa dónde regresan, qué términos no entienden y qué información buscan fuera de la ficha. No les expliques durante la prueba; sus dudas muestran tareas que el catálogo debería resolver. Repite en teléfono y computadora, dando prioridad al dispositivo que más usa tu público.",
+            "Después del lanzamiento, registra preguntas repetidas, artículos agotados, errores de preparación y motivos de cancelación. Revisa productos vistos sin pedido con cuidado: quizá falte información, pero también puede tratarse de precio, disponibilidad o una visita sin intención inmediata. Actualiza primero los puntos respaldados por evidencia. Define una revisión semanal para stock y precios, y otra mensual para fotos, categorías y descripciones. Un catálogo confiable se mantiene, no se termina."
+          ],
+          "bullets": [
+            "Pruebas de búsqueda y comparación",
+            "Dudas reales recibidas por atención",
+            "Control frecuente de precio y stock",
+            "Cambios pequeños con resultado observable"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "¿Cuántos productos debe tener un catálogo online?",
+          "answer": "No existe un mínimo universal. Publica una selección que puedas fotografiar, describir, actualizar y entregar correctamente. Un catálogo pequeño pero completo suele ser más útil que uno grande con precios viejos, categorías confusas o artículos que ya no existen."
+        },
+        {
+          "question": "¿Es mejor poner toda la información o una descripción corta?",
+          "answer": "Pon toda la información necesaria para decidir, organizada de forma breve y escaneable. Abre con beneficio y datos esenciales; usa listas para especificaciones y deja condiciones detalladas en una sección visible. Breve no debe significar incompleto."
+        },
+        {
+          "question": "¿Debo mostrar el precio o pedir que me contacten?",
+          "answer": "Muestra el precio cuando el producto y sus opciones permiten calcularlo. Eso facilita comparar y filtra conversaciones. Para trabajos realmente personalizados, explica qué incluye la cotización, qué datos necesitas y el tiempo de respuesta, en vez de dejar solo un botón sin contexto."
+        }
+      ],
+      "answer": "Un catálogo efectivo no presiona al visitante: le ayuda a encontrar, comparar y elegir con información suficiente para avanzar con confianza.",
+      "sources": [
+        {
+          "href": "/kb.html#help-products-categories",
+          "label": "Guía de MiniTiendAI revisada con el flujo del producto"
+        }
+      ]
+    },
+    "en": {
+      "slug": "build-product-catalog-that-converts",
+      "title": "How to build a product catalog that turns visits into sales",
+      "description": "A practical guide to structuring categories, writing clear product pages, choosing useful images, and removing doubt before an order.",
+      "summary": "An effective catalog does not pressure visitors. It helps them find, compare, and choose with enough information to move forward confidently.",
+      "cta": "Build my online catalog",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-en.png",
+            "alt": "MiniTiendAI grocery demo catalog with sample products, prices and stock.",
+            "caption": "Actual screenshot of the MiniTiendAI grocery demo interface, used as an illustration. Prices and stock are sample data and do not represent merchant results.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Apply these improvements in your MiniTiendAI catalog",
+          "paragraphs": [
+            "Select the correct store in the dashboard before editing. Open Categories and create clear names; then review every item’s name, price, category, availability and picture in Products. If you already use a spreadsheet, open Import and check the expected format before uploading a CSV. Review the file preview and fix errors before saving. Check the public result on a small screen; an imported catalog still needs editorial review and your own accurate pictures."
+          ],
+          "links": [
+            {
+              "href": "/en/kb.html#help-products-categories",
+              "label": "See the steps in the help center"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=en",
+              "label": "Try the demonstration"
+            }
+          ]
+        },
+        {
+          "heading": "Decide whose time and uncertainty you are reducing",
+          "paragraphs": [
+            "A catalog is more than an inventory list. It is a decision tool for someone who may not know your business yet. Before adding products, describe the primary buyer, what brought that person to the store, and which questions must be answered. A customer seeking a last-minute gift needs filters, availability, and delivery timing; someone buying a specialty ingredient needs package size, origin, uses, and storage guidance.",
+            "Choose the primary next step: add to cart, request a quote, reserve, or start an order. Review every element against that goal. A striking promotion does not help when it hides the categories, and a long description fails when it omits the deciding measurement. Your catalog can serve several shopping situations, but each product page should make the offer and the next action unmistakable."
+          ],
+          "bullets": [
+            "Primary buyer and reason for visiting",
+            "Questions that prevent a decision",
+            "Information required before ordering",
+            "One primary action for each product"
+          ]
+        },
+        {
+          "heading": "Create categories around the way people shop",
+          "paragraphs": [
+            "Organize products with language your customers recognize. A clothing shop might use women, men, kids, and accessories, or group items by occasion if that reflects how its audience buys. A bakery may work better with breads, cakes, gift boxes, and seasonal items. The right structure lets a new visitor predict where a product belongs without understanding your inventory system."
+          ],
+          "bullets": [
+            "Four to eight initial categories",
+            "Labels familiar to the customer",
+            "Clear differences between sections",
+            "A short path from home to product"
+          ]
+        },
+        {
+          "heading": "Write names that identify the product",
+          "paragraphs": [
+            "A product name should distinguish the item in a grid, a search result, and an order message. “Lavender Scented Candle, 200 g” communicates more than “Special Moment.” Creative collection names can still support the brand, but pair them with the product type, option, or size that a customer needs in order to compare.",
+            "Use a consistent pattern such as type, main attribute, and package size. Do not stuff every specification into the title or repeat phrases in an attempt to rank in search. When two products have nearly identical names, consider whether they are options within one page instead. Consistent naming also improves fulfillment because the buyer and the person preparing the order can refer to the same item without translating nicknames or internal codes."
+          ],
+          "bullets": [
+            "A recognizable product type",
+            "The attribute that separates this option",
+            "Size or quantity when it matters",
+            "The same naming pattern throughout"
+          ]
+        },
+        {
+          "heading": "Turn the description into a useful answer",
+          "paragraphs": [
+            "Open with a sentence that explains what the product is and which need it addresses. Follow with details that change the decision: material, dimensions, ingredients, compatibility, contents, care, or preparation time. Put essential facts first and use scannable lists for specifications. Avoid absolute promises, unsupported benefits, and paragraphs that only repeat words such as “quality” or “amazing.”",
+            "Include information that could otherwise cause a return or a frustrating chat. If color changes under different lighting, the handmade finish varies, the food contains allergens, or the sizing follows unusual measurements, say so before purchase. Explain what is not included when a photo contains display accessories. An honest description may prevent some unsuitable purchases, which is exactly how it improves the quality of the orders you do receive."
+          ],
+          "bullets": [
+            "A concrete benefit without exaggeration",
+            "Specifications that influence the choice",
+            "Care, restrictions, or compatibility",
+            "What the purchase includes and excludes"
+          ]
+        },
+        {
+          "heading": "Use images to demonstrate, not decorate",
+          "paragraphs": [
+            "The first image should make the product immediately recognizable. Use even light, an uncluttered background, and enough resolution to show detail without publishing unnecessarily heavy files. Keep framing and proportions reasonably consistent across products. Consistency makes comparison easier and prevents the catalog grid from looking like a collection of unrelated advertisements.",
+            "Add secondary views only when they answer a question: scale, texture, back, packaging, use, or everything included in a set. If you adjust brightness or color, keep the result representative of what customers will receive. Do not copy another store’s images or use a photo of a different version. Review images on a phone, and provide concise descriptive alternative text when the platform supports it so people who cannot see the image still receive useful context."
+          ],
+          "bullets": [
+            "An easy-to-recognize primary photo",
+            "A relevant scale or detail view",
+            "Honest representation of color and contents",
+            "Optimized files and descriptive alternative text"
+          ]
+        },
+        {
+          "heading": "Show price, options, and availability without surprises",
+          "paragraphs": [
+            "Display the price for the version currently shown. If you use “starting at,” identify the option that receives that price and show what other choices cost. Give options clear values such as 500 ml, size M, or navy instead of “option 1.” When one option is unavailable, disable it or disclose the status before the customer tries to place the order."
+          ],
+          "bullets": [
+            "A price tied to a specific package",
+            "Readable and selectable options",
+            "Additional costs explained at the right time",
+            "Promotions with terms and dates"
+          ]
+        },
+        {
+          "heading": "Measure friction and keep the catalog current",
+          "paragraphs": [
+            "Before launch, ask three people to find a particular product, compare two options, and assemble an order without help. Watch where they backtrack, which terms are unclear, and what information they seek outside the product page. Do not coach them during the exercise; their questions reveal jobs the catalog should handle. Repeat the check on phone and desktop, prioritizing the device your audience uses most.",
+            "After launch, record recurring questions, unavailable items, fulfillment mistakes, and cancellation reasons. Treat product views without orders carefully: missing information is one possibility, but price, availability, or low purchase intent may explain them. Prioritize changes supported by evidence. Schedule a weekly check for inventory and price, plus a monthly review of categories, images, and descriptions. A trustworthy catalog is maintained over time; it is never simply finished."
+          ],
+          "bullets": [
+            "Find-and-compare usability checks",
+            "Real questions received by support",
+            "Frequent inventory and price control",
+            "Small changes with observable outcomes"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "How many products should an online catalog contain?",
+          "answer": "There is no universal minimum. Publish a selection you can photograph, describe, update, and fulfill correctly. A small, complete catalog is often more useful than a large one with old prices, confusing categories, or unavailable items."
+        },
+        {
+          "question": "Should I include every detail or keep descriptions short?",
+          "answer": "Include everything needed for a decision, organized in a concise, scannable way. Lead with the benefit and essential facts, use lists for specifications, and place detailed terms in a visible section. Short should not mean incomplete."
+        },
+        {
+          "question": "Should I show the price or ask visitors to contact me?",
+          "answer": "Show the price when the product and its options make calculation possible. It supports comparison and improves the quality of inquiries. For genuinely custom work, explain what the quote includes, which details you need, and when you will respond instead of offering an unexplained contact button."
+        }
+      ],
+      "answer": "An effective catalog does not pressure visitors. It helps them find, compare, and choose with enough information to move forward confidently.",
+      "sources": [
+        {
+          "href": "/en/kb.html#help-products-categories",
+          "label": "MiniTiendAI guide reviewed against the product workflow"
+        }
+      ]
+    },
+    "pt": {
+      "slug": "criar-catalogo-produtos-que-converte",
+      "title": "Como criar um catálogo de produtos que transforma visitas em vendas",
+      "description": "Guia prático para organizar categorias, escrever páginas claras, escolher fotos úteis e reduzir dúvidas antes de um pedido.",
+      "summary": "Um catálogo eficiente não pressiona o visitante. Ele ajuda a encontrar, comparar e escolher com informações suficientes para avançar com confiança.",
+      "cta": "Criar meu catálogo online",
+      "sections": [
+        {
+          "image": {
+            "src": "/assets/images/guides/grocery-pt.png",
+            "alt": "Catálogo da demonstração de mercadinho do MiniTiendAI com produtos, preços e estoque de exemplo.",
+            "caption": "Captura real da interface de demonstração de mercadinho do MiniTiendAI, usada como ilustração. Preços e estoque são dados de exemplo e não representam resultados de um negócio.",
+            "width": 1280,
+            "height": 900
+          },
+          "heading": "Aplique as melhorias no catálogo do MiniTiendAI",
+          "paragraphs": [
+            "Selecione a loja correta no painel antes de editar. Abra Categorias e crie nomes claros; depois, em Produtos, revise nome, preço, categoria, disponibilidade e imagem de cada item. Se já tiver uma planilha, abra Importar e confira o formato esperado antes de enviar o CSV. Revise a prévia do arquivo e corrija os erros antes de salvar. Confira o resultado no link público e em uma tela pequena; um catálogo importado também precisa de revisão e fotos fiéis aos produtos."
+          ],
+          "links": [
+            {
+              "href": "/pt/kb.html#help-products-categories",
+              "label": "Veja os passos na central de ajuda"
+            },
+            {
+              "href": "/store.html?demo=boutique&lang=pt",
+              "label": "Testar a demonstração"
+            }
+          ]
+        },
+        {
+          "heading": "Defina para quem você economiza tempo e incerteza",
+          "paragraphs": [
+            "Um catálogo é mais do que uma lista de estoque. Ele funciona como ferramenta de decisão para alguém que talvez ainda não conheça seu negócio. Antes de cadastrar produtos, descreva o comprador principal, a situação que o levou à loja e as perguntas que precisam ser respondidas. Quem busca um presente de última hora precisa de filtros, disponibilidade e prazo; quem compra um ingrediente especial precisa de quantidade, origem, uso e conservação.",
+            "Escolha a próxima ação principal: adicionar ao carrinho, pedir orçamento, reservar ou iniciar um pedido. Avalie cada elemento com base nessa meta. Uma promoção chamativa não ajuda quando esconde categorias, e uma descrição longa falha quando não informa a medida decisiva. Seu catálogo pode atender situações diferentes, mas cada página deve deixar evidente o que está sendo oferecido e como avançar."
+          ],
+          "bullets": [
+            "Comprador principal e motivo da visita",
+            "Dúvidas que impedem a decisão",
+            "Informações necessárias antes do pedido",
+            "Uma ação principal por produto"
+          ]
+        },
+        {
+          "heading": "Crie categorias conforme a forma de comprar",
+          "paragraphs": [
+            "Organize produtos com palavras reconhecidas pelos clientes. Uma loja de roupas pode usar feminino, masculino, infantil e acessórios, ou agrupar por ocasião se isso refletir o comportamento do público. Uma padaria talvez funcione melhor com pães, bolos, caixas para presente e itens sazonais. A estrutura certa permite prever onde um artigo estará sem conhecer seu sistema de estoque."
+          ],
+          "bullets": [
+            "Entre quatro e oito categorias iniciais",
+            "Nomes familiares para o comprador",
+            "Diferenças claras entre seções",
+            "Caminho curto da capa ao produto"
+          ]
+        },
+        {
+          "heading": "Escreva nomes que identifiquem o produto",
+          "paragraphs": [
+            "O nome deve diferenciar o item em uma grade, uma busca e uma mensagem de pedido. “Vela Aromática de Lavanda 200 g” comunica mais do que “Momento Especial”. Nomes criativos podem continuar fazendo parte da marca, mas devem vir acompanhados pelo tipo de produto, variação ou tamanho necessário para a comparação.",
+            "Use um padrão coerente, como tipo, principal característica e apresentação. Não coloque todas as especificações no título nem repita termos tentando aparecer em buscas. Quando dois produtos têm nomes quase idênticos, avalie se na verdade são opções dentro da mesma página. A consistência também facilita a separação do pedido, pois comprador e responsável pelo preparo se referem ao mesmo item sem traduzir apelidos ou códigos."
+          ],
+          "bullets": [
+            "Tipo de produto reconhecível",
+            "Característica que diferencia a opção",
+            "Tamanho ou quantidade quando relevante",
+            "Mesmo padrão em todo o catálogo"
+          ]
+        },
+        {
+          "heading": "Transforme a descrição em uma resposta útil",
+          "paragraphs": [
+            "Abra com uma frase que explique o que é o produto e qual necessidade atende. Depois inclua detalhes que alteram a decisão: material, medidas, ingredientes, compatibilidade, conteúdo, cuidados ou tempo de preparo. Apresente primeiro as informações essenciais e use listas para especificações. Evite promessas absolutas, benefícios sem fundamento e parágrafos que apenas repetem palavras como “qualidade” ou “incrível”.",
+            "Informe aquilo que poderia causar devolução ou conversa frustrante. Se a cor muda conforme a luz, o acabamento artesanal varia, o alimento contém alergênicos ou o tamanho segue medidas específicas, avise antes da compra. Explique também o que não está incluído quando a foto apresenta itens decorativos. Uma descrição honesta pode evitar algumas compras inadequadas e, justamente por isso, melhorar a qualidade dos pedidos recebidos."
+          ],
+          "bullets": [
+            "Benefício concreto sem exageros",
+            "Especificações que influenciam a escolha",
+            "Cuidados, restrições ou compatibilidade",
+            "Conteúdo incluído e não incluído"
+          ]
+        },
+        {
+          "heading": "Use imagens para demonstrar, não apenas decorar",
+          "paragraphs": [
+            "A primeira imagem deve permitir o reconhecimento imediato do produto. Use luz uniforme, fundo sem distrações e resolução suficiente para exibir detalhes sem publicar arquivos pesados demais. Mantenha enquadramento e proporções semelhantes entre os itens. A consistência facilita a comparação e impede que a grade pareça uma coleção de anúncios sem relação.",
+            "Adicione outras vistas somente quando responderem a uma dúvida: escala, textura, parte traseira, embalagem, uso ou conteúdo do conjunto. Ao ajustar brilho e cor, mantenha o resultado fiel ao que o cliente receberá. Não copie imagens de outras lojas nem mostre uma versão diferente. Confira as fotos pelo celular e adicione texto alternativo descritivo quando a plataforma permitir, oferecendo contexto a quem não consegue enxergá-las."
+          ],
+          "bullets": [
+            "Foto principal fácil de reconhecer",
+            "Vista relevante de escala ou detalhe",
+            "Representação honesta de cor e conteúdo",
+            "Arquivos otimizados e texto alternativo"
+          ]
+        },
+        {
+          "heading": "Mostre preço, variações e disponibilidade sem surpresas",
+          "paragraphs": [
+            "Exiba o preço da apresentação mostrada. Se usar “a partir de”, identifique qual opção recebe esse valor e quanto custam as outras. Dê nomes claros às variações —500 ml, tamanho M, azul-marinho— em vez de “opção 1”. Quando uma variação estiver indisponível, desative-a ou informe a situação antes da tentativa de pedido."
+          ],
+          "bullets": [
+            "Preço ligado a uma apresentação concreta",
+            "Variações legíveis e selecionáveis",
+            "Custos adicionais explicados no momento certo",
+            "Promoções com condições e datas"
+          ]
+        },
+        {
+          "heading": "Meça o atrito e mantenha o catálogo atualizado",
+          "paragraphs": [
+            "Antes de lançar, peça a três pessoas para encontrar um produto específico, comparar duas opções e montar um pedido sem ajuda. Observe onde elas voltam, quais termos não entendem e quais informações procuram fora da página. Não dê orientações durante a atividade; as dúvidas revelam tarefas que o catálogo deveria resolver. Repita no celular e no computador, priorizando o dispositivo mais usado pelo público.",
+            "Depois do lançamento, registre perguntas recorrentes, itens indisponíveis, erros de separação e motivos de cancelamento. Analise com cuidado produtos vistos sem pedido: falta de informação é uma hipótese, mas preço, disponibilidade ou baixa intenção também explicam o comportamento. Priorize mudanças apoiadas por evidências. Faça uma revisão semanal de estoque e preço e outra mensal de categorias, fotos e descrições. Um catálogo confiável é mantido ao longo do tempo; ele nunca fica simplesmente pronto."
+          ],
+          "bullets": [
+            "Testes de busca e comparação",
+            "Dúvidas reais recebidas no atendimento",
+            "Controle frequente de estoque e preço",
+            "Mudanças pequenas com resultado observável"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quantos produtos um catálogo online deve ter?",
+          "answer": "Não existe um mínimo universal. Publique uma seleção que você consiga fotografar, descrever, atualizar e entregar corretamente. Um catálogo pequeno e completo costuma ser mais útil do que outro grande com preços antigos, categorias confusas ou itens indisponíveis."
+        },
+        {
+          "question": "É melhor colocar todos os detalhes ou escrever uma descrição curta?",
+          "answer": "Inclua tudo o que a pessoa precisa para decidir, organizado de forma breve e fácil de consultar. Comece pelo benefício e pelos dados essenciais, use listas para especificações e deixe as condições detalhadas em uma seção visível. Curto não deve significar incompleto."
+        },
+        {
+          "question": "Devo mostrar o preço ou pedir para o visitante entrar em contato?",
+          "answer": "Mostre o preço quando o produto e suas opções permitirem o cálculo. Isso facilita a comparação e melhora as perguntas recebidas. Para trabalhos realmente personalizados, explique o que o orçamento inclui, quais dados você precisa e em quanto tempo responderá, em vez de deixar apenas um botão sem contexto."
+        }
+      ],
+      "answer": "Um catálogo eficiente não pressiona o visitante. Ele ajuda a encontrar, comparar e escolher com informações suficientes para avançar com confiança.",
+      "sources": [
+        {
+          "href": "/pt/kb.html#help-products-categories",
+          "label": "Guia do MiniTiendAI revisado com o fluxo do produto"
+        }
+      ]
+    }
+  },
+  "reviewedAt": "2026-09-05",
+  "author": {
+    "name": "MiniTiendAI",
+    "url": "/kb.html"
+  },
+  "relatedIds": [
+    "product-selection",
+    "electronics-laptop-store"
+  ],
+  "starter": {
+    "topic": "catalog",
+    "templateId": "fashion-women",
+    "method": "ai",
+    "storeType": "store"
+  }
+}

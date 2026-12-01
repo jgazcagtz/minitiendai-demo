@@ -1,0 +1,30 @@
+/* Dashboard — modal deltas layered on the shared base in
+   css/components/modals.css (always loaded first on pages that load this
+   file). Keep this file to dashboard-specific overrides only: the backdrop,
+   panel shell, header/footer, close button, responsive and reduced-motion
+   rules all come from the shared component. */
+
+/* Dashboard modals run wider than the shared 520px default. */
+.modal-content {
+  max-width: 650px;
+  /* Hairline ring on top of the shared shadow, tokenized so dark mode works. */
+  box-shadow: var(--shadow-2xl), 0 0 0 1px var(--border-color);
+}
+
+.close-modal {
+  background: var(--bg-muted);
+}
+
+/* Specific modals fixes */
+#payment-access-modal .modal-content,
+#domain-purchase-modal .modal-content {
+  max-width: 500px;
+  text-align: center;
+  padding: 0;
+  /* content has padding */
+}
+
+#payment-access-modal .upgrade-cta-price,
+#domain-purchase-modal .upgrade-cta-price {
+  justify-content: center;
+}
